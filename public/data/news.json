@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-19T20:13:56.395Z",
+  "generatedAt": "2026-12-20T06:13:25.015Z",
   "items": [
+    {
+      "id": "pinknews:https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/",
+      "title": "Strictly Come Dancing 2026 winner revealed after nail-biting three-way tie in the final",
+      "link": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/",
+      "publishedAt": "2026-12-19T21:08:28.000Z",
+      "sourceId": "pinknews",
+      "sourceName": "PinkNews"
+    },
+    {
+      "id": "pinknews:https://www.thepinknews.com/2026/12/19/strictly-final-scores-2026/",
+      "title": "Strictly Come Dancing final ends in three-way tie as Craig’s nines spark fan fury",
+      "link": "https://www.thepinknews.com/2026/12/19/strictly-final-scores-2026/",
+      "publishedAt": "2026-12-19T20:45:47.000Z",
+      "sourceId": "pinknews",
+      "sourceName": "PinkNews"
+    },
+    {
+      "id": "pinknews:https://www.thepinknews.com/2026/12/19/carey-hart-nyc-tattoo-2026/",
+      "title": "Carey Hart gets giant skull tattoo with his kids’ names amid divorce from Pink",
+      "link": "https://www.thepinknews.com/2026/12/19/carey-hart-nyc-tattoo-2026/",
+      "publishedAt": "2026-12-19T20:17:25.000Z",
+      "sourceId": "pinknews",
+      "sourceName": "PinkNews"
+    },
+    {
+      "id": "pinknews:https://www.thepinknews.com/2026/12/19/channing-wilroy-death-2026/",
+      "title": "Pink Flamingos star Channing Wilroy, John Waters Dreamlander, dies aged 86",
+      "link": "https://www.thepinknews.com/2026/12/19/channing-wilroy-death-2026/",
+      "publishedAt": "2026-12-19T20:16:40.000Z",
+      "sourceId": "pinknews",
+      "sourceName": "PinkNews"
+    },
     {
       "id": "pinknews:https://www.thepinknews.com/2026/12/19/princess-eugenie-dubai-2026/",
       "title": "Princess Eugenie reportedly moving to Dubai ‘imminently’ as Andrew fallout rumbles on",
@@ -206,38 +238,6 @@
       "title": "Greg Davies confirms he’s in The Inbetweeners 3: ‘I wasn’t allowed to say for ages’",
       "link": "https://www.thepinknews.com/2026/12/19/greg-davies-inbetweeners-3/",
       "publishedAt": "2026-12-19T09:44:26.000Z",
-      "sourceId": "pinknews",
-      "sourceName": "PinkNews"
-    },
-    {
-      "id": "pinknews:https://www.thepinknews.com/2026/12/19/april-x-review-2026/",
-      "title": "Connor Storrie’s April X is now on HBO Max – but one critic says ‘skip it’",
-      "link": "https://www.thepinknews.com/2026/12/19/april-x-review-2026/",
-      "publishedAt": "2026-12-19T09:43:30.000Z",
-      "sourceId": "pinknews",
-      "sourceName": "PinkNews"
-    },
-    {
-      "id": "pinknews:https://www.thepinknews.com/2026/12/19/letitia-wright-fight-scenes/",
-      "title": "Letitia Wright says ‘hella fight scenes were cut’ from Avengers: Doomsday",
-      "link": "https://www.thepinknews.com/2026/12/19/letitia-wright-fight-scenes/",
-      "publishedAt": "2026-12-19T09:42:19.000Z",
-      "sourceId": "pinknews",
-      "sourceName": "PinkNews"
-    },
-    {
-      "id": "pinknews:https://www.thepinknews.com/2026/12/19/avengers-doomsday-toilet-breaks-2026/",
-      "title": "Avengers: Doomsday toilet breaks: the safest times to nip out of the 151-minute film",
-      "link": "https://www.thepinknews.com/2026/12/19/avengers-doomsday-toilet-breaks-2026/",
-      "publishedAt": "2026-12-19T09:40:22.000Z",
-      "sourceId": "pinknews",
-      "sourceName": "PinkNews"
-    },
-    {
-      "id": "pinknews:https://www.thepinknews.com/2026/12/19/strictly-final-vote-2025/",
-      "title": "Strictly Come Dancing final 2026: start time, how to vote and who’s favourite to win",
-      "link": "https://www.thepinknews.com/2026/12/19/strictly-final-vote-2025/",
-      "publishedAt": "2026-12-19T09:39:45.000Z",
       "sourceId": "pinknews",
       "sourceName": "PinkNews"
     },
@@ -690,14 +690,6 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQTJJRm1qQ2cxSjdKdzdMS0hpWThfWFNXMXRsSC0zalF3ZUZGOTllMWxFZk5tRU1vN3A0QkQtN3lmcEZ2UHhmSVRHYVJQcGZSU0lkUWlkd0hnMjVrOE9jempGRlhQbm5PcXRmQkFPajVOYW9mZ3RWYXRTSFFMOGM?oc=5",
-      "title": "张耀光同志逝世 - 人民日报",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQTJJRm1qQ2cxSjdKdzdMS0hpWThfWFNXMXRsSC0zalF3ZUZGOTllMWxFZk5tRU1vN3A0QkQtN3lmcEZ2UHhmSVRHYVJQcGZSU0lkUWlkd0hnMjVrOE9jempGRlhQbm5PcXRmQkFPajVOYW9mZ3RWYXRTSFFMOGM?oc=5",
-      "publishedAt": "2026-12-13T01:20:45.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OakZGNUxSQjlFejBVdVBrODNBWVN3T0UwRTF1TGx5SkVSS0FaVkoyTTRkdGNKVFk0eDB0eklLSkdGTnZKYnFrMWo5VUlsQ3JPMk5XVTJsODAyUlJqa3c?oc=5",
       "title": "公交服务中心开展向“最美司机”吴斌同志学习活动 - 中国石油大学（华东）",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OakZGNUxSQjlFejBVdVBrODNBWVN3T0UwRTF1TGx5SkVSS0FaVkoyTTRkdGNKVFk0eDB0eklLSkdGTnZKYnFrMWo5VUlsQ3JPMk5XVTJsODAyUlJqa3c?oc=5",
@@ -778,14 +770,6 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMif0FVX3lxTE91UUNBOU5vMkJDanpHY0hGQnlLZFpUakVwd0hxdDF5dFVYWjEtbktHblE1TUNsUXJDWU43RnVtMG1PRG1GRXdEampDM296T21HaHBGYzZEakZBNkh4WWtheXRpRmw3MnFoNGRwdkJnOWdvcVpUUmZ5ZU5KajhVN3M?oc=5",
-      "title": "马驰同志逝世 - 人民日报",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91UUNBOU5vMkJDanpHY0hGQnlLZFpUakVwd0hxdDF5dFVYWjEtbktHblE1TUNsUXJDWU43RnVtMG1PRG1GRXdEampDM296T21HaHBGYzZEakZBNkh4WWtheXRpRmw3MnFoNGRwdkJnOWdvcVpUUmZ5ZU5KajhVN3M?oc=5",
-      "publishedAt": "2026-12-13T00:06:45.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXkFVX3lxTE81Z1ltX0VUdk5xMF9QaDc1U2xuWDdwVHE5YlVlcjBveGdsUUR3dDRUcUpvQjFpMkI4emgxREtIYkdmeFdUT29hMzJsenQ0M0xwYVJWM2NBV3cxZG5YMUE?oc=5",
       "title": "老同志畅谈建国60年沧桑变化 - 中国石油大学（华东）",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81Z1ltX0VUdk5xMF9QaDc1U2xuWDdwVHE5YlVlcjBveGdsUUR3dDRUcUpvQjFpMkI4emgxREtIYkdmeFdUT29hMzJsenQ0M0xwYVJWM2NBV3cxZG5YMUE?oc=5",
@@ -826,10 +810,10 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aT01NajRFQkk4bFhTaTVlU3I3TDBNdG5QVTBleWtMQnRkV19HZ2dPU28xU0VIZUZEakVSazhZWWRHUV9JYnZxTWRPQTZSR0xHNDZmT0JCLTdZcW5o?oc=5",
-      "title": "离退休工作部联合校医院开展面对面健康问诊活动 - 人大新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aT01NajRFQkk4bFhTaTVlU3I3TDBNdG5QVTBleWtMQnRkV19HZ2dPU28xU0VIZUZEakVSazhZWWRHUV9JYnZxTWRPQTZSR0xHNDZmT0JCLTdZcW5o?oc=5",
-      "publishedAt": "2026-12-16T02:56:26.000Z",
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMVQ0UDYzVmU5NjdGM1B0MUNYVXJmS29oUUI5YjB4TGVvajZVNE1JLXEtMEF0X09QZ2ZtVDRlYTdUbjhMTzlUU2ZFclo?oc=5",
+      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMVQ0UDYzVmU5NjdGM1B0MUNYVXJmS29oUUI5YjB4TGVvajZVNE1JLXEtMEF0X09QZ2ZtVDRlYTdUbjhMTzlUU2ZFclo?oc=5",
+      "publishedAt": "2026-12-19T14:08:35.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -882,6 +866,14 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMic0FVX3lxTE9MN0RRbmwtcE9Tbnlab19pZTlFSTQ2Zjl6SDVIb2JZNUIzUkVLN2sxZTB4eGVGNmpoaEg4MGJydWJacTNyT3c3UkV1MHJlQmIwZHI0NDBaak0zdlQyaGQxYVI1Vm12UEk2MTlLWFJ4bWdqQWs?oc=5",
+      "title": "王录卫同志任辽宁省委秘书长 - 潮新闻客户端",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MN0RRbmwtcE9Tbnlab19pZTlFSTQ2Zjl6SDVIb2JZNUIzUkVLN2sxZTB4eGVGNmpoaEg4MGJydWJacTNyT3c3UkV1MHJlQmIwZHI0NDBaak0zdlQyaGQxYVI1Vm12UEk2MTlLWFJ4bWdqQWs?oc=5",
+      "publishedAt": "2026-12-20T04:21:41.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiYEFVX3lxTFBremw4cUFzMVFZaGdvb3JjNEw4VGpkTElRYlcyc1NnTm5RMmJnX1luWVlCS2lBWTZuZ0UyV0JrbC1UT19TQVg1bU1iZnh2TUNZWG9DVnhDdXRESHlVYmRSZQ?oc=5",
       "title": "吴炯同志，在天津安详离世 - ThePaper.cn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBremw4cUFzMVFZaGdvb3JjNEw4VGpkTElRYlcyc1NnTm5RMmJnX1luWVlCS2lBWTZuZ0UyV0JrbC1UT19TQVg1bU1iZnh2TUNZWG9DVnhDdXRESHlVYmRSZQ?oc=5",
@@ -922,22 +914,6 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5NzVNRG9MTFZOWE5KZlNHVE5iRy00MXg2dzVTTGpDR0FPTFJlSDJFY1JUclc0clYxbk1nZ1VWNFRVOXVCQW9nRUVHVE1HZw?oc=5",
-      "title": "阿坝州任免一批干部，张雄任州互联网信息办公室主任 - 川观新闻",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5NzVNRG9MTFZOWE5KZlNHVE5iRy00MXg2dzVTTGpDR0FPTFJlSDJFY1JUclc0clYxbk1nZ1VWNFRVOXVCQW9nRUVHVE1HZw?oc=5",
-      "publishedAt": "2026-12-18T04:09:00.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UHZZNUx2eFlZNHJJV083bVJVUHVfVUFBMWVSUGdGQk5LTmNOX0pEaVN0Q0JlMFNiU2w4bS1ud0ZCdDRGS0dVU3g2dGw1c1ZCcGh1bXMzWnVaOTFhOGc?oc=5",
-      "title": "徐翔鸿同志任北京体育大学校长 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UHZZNUx2eFlZNHJJV083bVJVUHVfVUFBMWVSUGdGQk5LTmNOX0pEaVN0Q0JlMFNiU2w4bS1ud0ZCdDRGS0dVU3g2dGw1c1ZCcGh1bXMzWnVaOTFhOGc?oc=5",
-      "publishedAt": "2026-12-14T08:18:45.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMibEFVX3lxTE55X2FBMFhMMVNjTjJZWk8yRjIxOEJXelRELXhQYkxOVWxuNEFPenQ5b2ZORDZRRWhHenRBWWRLUUh2b2kzMHlNblVUYWZmSXRwYmROckkyYjNXRFU2eldGZDYzN2Ffa19IY2dCWA?oc=5",
       "title": "广东多地市委书记密集履新，首站调研关注啥 - https://www.gdlgb.gov.cn/",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55X2FBMFhMMVNjTjJZWk8yRjIxOEJXelRELXhQYkxOVWxuNEFPenQ5b2ZORDZRRWhHenRBWWRLUUh2b2kzMHlNblVUYWZmSXRwYmROckkyYjNXRFU2eldGZDYzN2Ffa19IY2dCWA?oc=5",
@@ -946,18 +922,26 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa3BfbThOZkEyYVFUYjRob0NQZkVKdGxiNWFxRGdUVl84VWp0SzFqbnlkZElzUkJ0Wm4wSGN3bGVkV3d2ak9PS3hnZnVIS203UEZNMlNKdDUwTXRZWnc?oc=5",
-      "title": "中共中央批准：于立军同志不再担任中共四川省委副书记 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa3BfbThOZkEyYVFUYjRob0NQZkVKdGxiNWFxRGdUVl84VWp0SzFqbnlkZElzUkJ0Wm4wSGN3bGVkV3d2ak9PS3hnZnVIS203UEZNMlNKdDUwTXRZWnc?oc=5",
-      "publishedAt": "2026-12-15T01:42:27.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pVHdyWnhOeFBraWJVT0R5QzdBTU5pWHJDRnpIc1AwWmVkWVhJWERIdHdUNXNuSTNkQ29fR1RLZDgwRURtU3g3YmxIM0Y5c2xVc1E?oc=5",
       "title": "阮新疆大将对党、国家和军队原领导同志表达感恩之情 - cn.qdnd.vn",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pVHdyWnhOeFBraWJVT0R5QzdBTU5pWHJDRnpIc1AwWmVkWVhJWERIdHdUNXNuSTNkQ29fR1RLZDgwRURtU3g3YmxIM0Y5c2xVc1E?oc=5",
       "publishedAt": "2026-12-19T09:45:00.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5NzVNRG9MTFZOWE5KZlNHVE5iRy00MXg2dzVTTGpDR0FPTFJlSDJFY1JUclc0clYxbk1nZ1VWNFRVOXVCQW9nRUVHVE1HZw?oc=5",
+      "title": "阿坝州任免一批干部，张雄任州互联网信息办公室主任 - 川观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5NzVNRG9MTFZOWE5KZlNHVE5iRy00MXg2dzVTTGpDR0FPTFJlSDJFY1JUclc0clYxbk1nZ1VWNFRVOXVCQW9nRUVHVE1HZw?oc=5",
+      "publishedAt": "2026-12-18T04:09:00.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa3BfbThOZkEyYVFUYjRob0NQZkVKdGxiNWFxRGdUVl84VWp0SzFqbnlkZElzUkJ0Wm4wSGN3bGVkV3d2ak9PS3hnZnVIS203UEZNMlNKdDUwTXRZWnc?oc=5",
+      "title": "中共中央批准：于立军同志不再担任中共四川省委副书记 - 京报网",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wa3BfbThOZkEyYVFUYjRob0NQZkVKdGxiNWFxRGdUVl84VWp0SzFqbnlkZElzUkJ0Wm4wSGN3bGVkV3d2ak9PS3hnZnVIS203UEZNMlNKdDUwTXRZWnc?oc=5",
+      "publishedAt": "2026-12-15T01:42:27.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -974,14 +958,6 @@
       "title": "追寻红色航迹永葆银发初心——市委老干部局机关离退休老同志赴“两航起义”展馆开展红色研学活动 - https://www.tjlgbj.gov.cn/",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xME1OQ3BoSXhFM3hqUlg0Q01nTlNqUFp1c3J6ekVNcFB3ellxeF8taVFiaU9YaDFoekFYbXVNYmFHRnRscXZuN3o2VlYyZ0JqbEtHTTlHX21TbnVhM2hLbWRjRVhkLTYwYnIyNVdOUHNETTg?oc=5",
       "publishedAt": "2026-12-17T09:57:25.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMVQ0UDYzVmU5NjdGM1B0MUNYVXJmS29oUUI5YjB4TGVvajZVNE1JLXEtMEF0X09QZ2ZtVDRlYTdUbjhMTzlUU2ZFclo?oc=5",
-      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMVQ0UDYzVmU5NjdGM1B0MUNYVXJmS29oUUI5YjB4TGVvajZVNE1JLXEtMEF0X09QZ2ZtVDRlYTdUbjhMTzlUU2ZFclo?oc=5",
-      "publishedAt": "2026-12-19T18:16:44.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1026,30 +1002,6 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXFLQTk2aTAxYzlBa2J1dlBHRWwwX0V4YkZVSXNFTDB6NnB3RHYxanZ1b19JSXMtZm9SX21xaHYxM0NuZElkSTQ5VTJjYzRWN2dTTzVNN3YxdmdYd2ZGZ2VKeW11eERPNnpXcGhKT1RkTDV1cTQycGZoSDJCR2x2Q0t1bHdPTWZm?oc=5",
-      "title": "延安市最新干部任免 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXFLQTk2aTAxYzlBa2J1dlBHRWwwX0V4YkZVSXNFTDB6NnB3RHYxanZ1b19JSXMtZm9SX21xaHYxM0NuZElkSTQ5VTJjYzRWN2dTTzVNN3YxdmdYd2ZGZ2VKeW11eERPNnpXcGhKT1RkTDV1cTQycGZoSDJCR2x2Q0t1bHdPTWZm?oc=5",
-      "publishedAt": "2026-12-16T03:19:30.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiX0FVX3lxTE53cWxDX2FvSktGcTZ0bkZJaEtjUTBOQ2MyWjc4SXZDdXE0R3FrZW01cW1rZi00NzkwUjNSNGg4WHp0elpBUTc0WjRoUHZlYlB4OGhlMFlHOGpiUkZ0Tk9Z?oc=5",
-      "title": "政协安顺市委员会关于接受杨华昌等同志请辞政协安顺市第五届委员会委员的决定 - https://www.gzastv.cn/",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53cWxDX2FvSktGcTZ0bkZJaEtjUTBOQ2MyWjc4SXZDdXE0R3FrZW01cW1rZi00NzkwUjNSNGg4WHp0elpBUTc0WjRoUHZlYlB4OGhlMFlHOGpiUkZ0Tk9Z?oc=5",
-      "publishedAt": "2026-12-17T11:19:00.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uNnk0MUEtbHI0S0pmdEVlUFFfSUVXVWJnaENHYjhiZ3JxZUc1OWRIb0dRQ1UxNWxNMlVZWGEwWml5R2hldnJRZTRLSEQ0OThoQTc5UVhn?oc=5",
-      "title": "刘国光同志逝世 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uNnk0MUEtbHI0S0pmdEVlUFFfSUVXVWJnaENHYjhiZ3JxZUc1OWRIb0dRQ1UxNWxNMlVZWGEwWml5R2hldnJRZTRLSEQ0OThoQTc5UVhn?oc=5",
-      "publishedAt": "2026-12-16T09:18:39.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNko5blNVY1JOcGd2TzcwXzkyYzltVHdQWFJENVBXMXh1a0VhSE5ESlpYd3FhQVBjS0FONjlrdDBtOW02NE92UHhYVy04TUNGMUdTd2Z0MEJlR1M0S1l2ODNpVTVIQmZyR1IzdWRMaGR3R1RaWDVjZE8yWVpOX0xuaUpTb2NCdW9Z?oc=5",
       "title": "送别！刘冬生同志在西安逝世 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNko5blNVY1JOcGd2TzcwXzkyYzltVHdQWFJENVBXMXh1a0VhSE5ESlpYd3FhQVBjS0FONjlrdDBtOW02NE92UHhYVy04TUNGMUdTd2Z0MEJlR1M0S1l2ODNpVTVIQmZyR1IzdWRMaGR3R1RaWDVjZE8yWVpOX0xuaUpTb2NCdW9Z?oc=5",
@@ -1058,10 +1010,18 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXFLQTk2aTAxYzlBa2J1dlBHRWwwX0V4YkZVSXNFTDB6NnB3RHYxanZ1b19JSXMtZm9SX21xaHYxM0NuZElkSTQ5VTJjYzRWN2dTTzVNN3YxdmdYd2ZGZ2VKeW11eERPNnpXcGhKT1RkTDV1cTQycGZoSDJCR2x2Q0t1bHdPTWZm?oc=5",
+      "title": "延安市最新干部任免 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXFLQTk2aTAxYzlBa2J1dlBHRWwwX0V4YkZVSXNFTDB6NnB3RHYxanZ1b19JSXMtZm9SX21xaHYxM0NuZElkSTQ5VTJjYzRWN2dTTzVNN3YxdmdYd2ZGZ2VKeW11eERPNnpXcGhKT1RkTDV1cTQycGZoSDJCR2x2Q0t1bHdPTWZm?oc=5",
+      "publishedAt": "2026-12-16T03:19:30.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSHYtdEh3WWpxa2ttNXFKRE9kaGhrMnpwTEt4cVJoQU1pNzV3dE9KanNfT3ZueFhFOEtKSzNvN2lsSk15dThZU2UzdzFRdmkzb3F3LVp2ZVVyWV9oa3c?oc=5",
       "title": "广东省原省长卢瑞华同志逝世 - 证券时报",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSHYtdEh3WWpxa2ttNXFKRE9kaGhrMnpwTEt4cVJoQU1pNzV3dE9KanNfT3ZueFhFOEtKSzNvN2lsSk15dThZU2UzdzFRdmkzb3F3LVp2ZVVyWV9oa3c?oc=5",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1074,10 +1034,26 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYm12eWQxc3dZRjVCZWlrcEdNOXlLWG1aeGpDdy0zUEVfWmU0endfcExoSHB3RWNxeGhCdUJyLV9ma1Y0ZkUxdEEyNThxdzF1TGVqZ2xFUGdSczN4THltZ2ZuZ0FVVDdsWUhtbUZB?oc=5",
-      "title": "退变性颈椎滑脱与节段性不稳对退变性颈椎脊髓病患者术前严重程度及术后结局的影响：系统评价与探索性Meta分析 - 生物通",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYm12eWQxc3dZRjVCZWlrcEdNOXlLWG1aeGpDdy0zUEVfWmU0endfcExoSHB3RWNxeGhCdUJyLV9ma1Y0ZkUxdEEyNThxdzF1TGVqZ2xFUGdSczN4THltZ2ZuZ0FVVDdsWUhtbUZB?oc=5",
-      "publishedAt": "2026-12-18T23:58:20.000Z",
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiYkFVX3lxTE85cmJBOHR3OVlDam5kQkM3UGc1VDFRb0ZIM0EyaVU3SGw1eDNydFVhdGNVbXVRMEM2Um14RHJydjlSdFlUSk0yalg5Z2hramxGcERkcFFJV0EzMFk5Q2tPUURB0gFnQVVfeXFMUEJLWXA1SHFjUEIya05rQUYzT3BFUktLSHkxQVYteEpHczJaeHpXa3ljdm00OTlaWURJa0I0UFBPajM1TElDeFV5T2tqLUVhOWRnMk1hMVBtUGwwUmI5eHJERmczV0RHbw?oc=5",
+      "title": "跨性別學生禁用女子設施 加州總檢長起訴學區 - 大紀元",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85cmJBOHR3OVlDam5kQkM3UGc1VDFRb0ZIM0EyaVU3SGw1eDNydFVhdGNVbXVRMEM2Um14RHJydjlSdFlUSk0yalg5Z2hramxGcERkcFFJV0EzMFk5Q2tPUURB0gFnQVVfeXFMUEJLWXA1SHFjUEIya05rQUYzT3BFUktLSHkxQVYteEpHczJaeHpXa3ljdm00OTlaWURJa0I0UFBPajM1TElDeFV5T2tqLUVhOWRnMk1hMVBtUGwwUmI5eHJERmczV0RHbw?oc=5",
+      "publishedAt": "2026-12-19T03:46:00.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiVkFVX3lxTE50Qmtsd21LMVZja0o5UGpaVjM5VXFIbXkyeDd2UHBfN2Q4VXBPZUllWU5VTmY2YzB3bDJyeldxM0M4U2lKZVJhaHRmRHdmUEdoRXQxU3ZR?oc=5",
+      "title": "陈澎就《政府工作报告》征求老同志、代表委员和党外人士意见建议 - 腾讯新闻",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50Qmtsd21LMVZja0o5UGpaVjM5VXFIbXkyeDd2UHBfN2Q4VXBPZUllWU5VTmY2YzB3bDJyeldxM0M4U2lKZVJhaHRmRHdmUEdoRXQxU3ZR?oc=5",
+      "publishedAt": "2026-12-18T14:05:29.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PMjUxMFY2ZjVEU2diOG83bnhBc1ByUHVPVFgzMHZ5cVloRmhGeS16NGs0bkZnQ2o5WEJrOXBUOS1wN24teVpZdTR6d2M?oc=5",
+      "title": "刘国光同志逝世 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PMjUxMFY2ZjVEU2diOG83bnhBc1ByUHVPVFgzMHZ5cVloRmhGeS16NGs0bkZnQ2o5WEJrOXBUOS1wN24teVpZdTR6d2M?oc=5",
+      "publishedAt": "2026-12-16T09:56:50.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1086,14 +1062,6 @@
       "title": "陕西一市发布干部任免通知 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82TUMtOXJ0NkxPVmV0VnQ5eTdSb080ZHF4Q0x1WnF6LWtvYzF5c2R6TzBoWmduazVRV0N2aEw2RW9DMDBoczlUUEZwT084dUZBcmc?oc=5",
       "publishedAt": "2026-12-16T03:04:16.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zc2k0V216X3I2RjUxdXFLTHpNWXVfZHVuMVNRNGJpNGRLUVV1VTBCSl9ZWHd4c0pOYlU2eHdJZ1RIbjc2NHVGY09TSFc?oc=5",
-      "title": "刘国光同志逝世 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zc2k0V216X3I2RjUxdXFLTHpNWXVfZHVuMVNRNGJpNGRLUVV1VTBCSl9ZWHd4c0pOYlU2eHdJZ1RIbjc2NHVGY09TSFc?oc=5",
-      "publishedAt": "2026-12-16T09:55:00.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1114,18 +1082,18 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RdkI2RUs1NE81MVlueDZ1Skp4QWcxSkgxYWtrak50SG51N1N3TGFsRnJYRlRNNUdDQ01jZ2JfQVhzMW1rZWNmZHBJVzU?oc=5",
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE1scTJxVlVZZ09zakxJMTdxZHNacTNrLXFyVXoxX0VJOFY2blpSNWcwYUtnZ05XQjJXQzhmc3VfcEtvTEdxaUs3b0V5T3U?oc=5",
       "title": "白英同志任辽宁省委宣传部部长 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RdkI2RUs1NE81MVlueDZ1Skp4QWcxSkgxYWtrak50SG51N1N3TGFsRnJYRlRNNUdDQ01jZ2JfQVhzMW1rZWNmZHBJVzU?oc=5",
-      "publishedAt": "2026-12-19T08:27:38.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1scTJxVlVZZ09zakxJMTdxZHNacTNrLXFyVXoxX0VJOFY2blpSNWcwYUtnZ05XQjJXQzhmc3VfcEtvTEdxaUs3b0V5T3U?oc=5",
+      "publishedAt": "2026-12-19T14:15:00.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRVGpxM3FReEtxNFhiOTF2c2I1enVhM295cEFkQndBQTBQQl85YXdLaVlra3VLVnYwU0VCbUgwVDljelluUjJhNlFKVno?oc=5",
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RdkI2RUs1NE81MVlueDZ1Skp4QWcxSkgxYWtrak50SG51N1N3TGFsRnJYRlRNNUdDQ01jZ2JfQVhzMW1rZWNmZHBJVzU?oc=5",
       "title": "白英同志任辽宁省委宣传部部长 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRVGpxM3FReEtxNFhiOTF2c2I1enVhM295cEFkQndBQTBQQl85YXdLaVlra3VLVnYwU0VCbUgwVDljelluUjJhNlFKVno?oc=5",
-      "publishedAt": "2026-12-19T07:40:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RdkI2RUs1NE81MVlueDZ1Skp4QWcxSkgxYWtrak50SG51N1N3TGFsRnJYRlRNNUdDQ01jZ2JfQVhzMW1rZWNmZHBJVzU?oc=5",
+      "publishedAt": "2026-12-19T08:27:38.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1146,24 +1114,8 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ybkZCaDEwczgxZE4yd1c0TEhKSTVKeUZVWjhkcmZNbzRzR1Y0NjJzejBONTM4SHZ3OGVaRHhZYXByY0libFFtRmkxcE8?oc=5",
-      "title": "江西一地任命多名领导干部 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ybkZCaDEwczgxZE4yd1c0TEhKSTVKeUZVWjhkcmZNbzRzR1Y0NjJzejBONTM4SHZ3OGVaRHhZYXByY0libFFtRmkxcE8?oc=5",
-      "publishedAt": "2026-12-17T07:43:03.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMibkFVX3lxTE02WnFYT3M2bDM5eExPN3dOYml6US1NTGtoVXk5eWFyMW1BUEJpR3A0akhPV3l0cHhqNGNKdVN2Ry1RYzRsYmJhdlJ3czZid2tpYUd4U3BPMzNqTlpybUVFUjBqSl92bDh5RmtfbG1R?oc=5",
-      "title": "黏度敏感近红外-II荧光成像实现肝脂肪变性快速定量评估及肝活检预筛查 - 生物通",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02WnFYT3M2bDM5eExPN3dOYml6US1NTGtoVXk5eWFyMW1BUEJpR3A0akhPV3l0cHhqNGNKdVN2Ry1RYzRsYmJhdlJ3czZid2tpYUd4U3BPMzNqTlpybUVFUjBqSl92bDh5RmtfbG1R?oc=5",
-      "publishedAt": "2026-12-18T02:11:56.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiVkFVX3lxTE90OGpYdWJjb2ppQXNoX2thVm42UkFHQ1hEbzhKWndud09yeURCSHRuclpqZ29qVXk0OC1RTy0telh3Y3dTVmNVVDdkb2VMdHBCS3NncUZn?oc=5",
-      "title": "辽宁省委书记许昆林：省委常委同志要坚决反对特权思想、特权行为 - 腾讯新闻",
+      "title": "辽宁省委书记许昆林：省委常委同志要坚决反对特权思想、特权行为 - QQ News",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90OGpYdWJjb2ppQXNoX2thVm42UkFHQ1hEbzhKWndud09yeURCSHRuclpqZ29qVXk0OC1RTy0telh3Y3dTVmNVVDdkb2VMdHBCS3NncUZn?oc=5",
       "publishedAt": "2026-12-19T11:38:28.000Z",
       "sourceId": "gnews-zh-cn",
@@ -1178,10 +1130,26 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ybkZCaDEwczgxZE4yd1c0TEhKSTVKeUZVWjhkcmZNbzRzR1Y0NjJzejBONTM4SHZ3OGVaRHhZYXByY0libFFtRmkxcE8?oc=5",
+      "title": "江西一地任命多名领导干部 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ybkZCaDEwczgxZE4yd1c0TEhKSTVKeUZVWjhkcmZNbzRzR1Y0NjJzejBONTM4SHZ3OGVaRHhZYXByY0libFFtRmkxcE8?oc=5",
+      "publishedAt": "2026-12-17T07:43:03.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0ckVkOVp0bmctaHU5SkZSRUZPTmhrQU9jT3FPNkMwN1hBSmlsX1EtME9iWGJlNmt0WldJb190bnVBNzV4YzdZa3ZHYVo?oc=5",
       "title": "刘国光同志逝世 - 凤凰网",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0ckVkOVp0bmctaHU5SkZSRUZPTmhrQU9jT3FPNkMwN1hBSmlsX1EtME9iWGJlNmt0WldJb190bnVBNzV4YzdZa3ZHYVo?oc=5",
       "publishedAt": "2026-12-16T10:43:48.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkUnhzdnQtSjJVSDZ4ZFBCTlNYbHhaR1hkVFpqZXdtWG8teU9XNGZZRWNyVEZOaEQxa283S1BYRWRhRXRQVG1rLXVTUHA?oc=5",
+      "title": "于立军同志不再担任中共四川省委副书记 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkUnhzdnQtSjJVSDZ4ZFBCTlNYbHhaR1hkVFpqZXdtWG8teU9XNGZZRWNyVEZOaEQxa283S1BYRWRhRXRQVG1rLXVTUHA?oc=5",
+      "publishedAt": "2026-12-15T03:10:32.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1226,6 +1194,14 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYm12eWQxc3dZRjVCZWlrcEdNOXlLWG1aeGpDdy0zUEVfWmU0endfcExoSHB3RWNxeGhCdUJyLV9ma1Y0ZkUxdEEyNThxdzF1TGVqZ2xFUGdSczN4THltZ2ZuZ0FVVDdsWUhtbUZB?oc=5",
+      "title": "退变性颈椎滑脱与节段性不稳对退变性颈椎脊髓病患者术前严重程度及术后结局的影响：系统评价与探索性Meta分析 - 生物通",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BYm12eWQxc3dZRjVCZWlrcEdNOXlLWG1aeGpDdy0zUEVfWmU0endfcExoSHB3RWNxeGhCdUJyLV9ma1Y0ZkUxdEEyNThxdzF1TGVqZ2xFUGdSczN4THltZ2ZuZ0FVVDdsWUhtbUZB?oc=5",
+      "publishedAt": "2026-12-18T23:58:20.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMidkFVX3lxTFBPd1FFeEE1R1loQzF4TnhGdUlWaDU1MG1NMklWM25jVGRBUEtEbW1hdjlOcERSZnVHYVJVZ1UzaW1Pa2JvQ19zbDduUVN1WE02RmxwU2l2bnhLSlJ2MXF4X2E5dEFPY3hHN2JiOGhsempnRkU5Snc?oc=5",
       "title": "金国藩同志逝世 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPd1FFeEE1R1loQzF4TnhGdUlWaDU1MG1NMklWM25jVGRBUEtEbW1hdjlOcERSZnVHYVJVZ1UzaW1Pa2JvQ19zbDduUVN1WE02RmxwU2l2bnhLSlJ2MXF4X2E5dEFPY3hHN2JiOGhsempnRkU5Snc?oc=5",
@@ -1250,34 +1226,10 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkUnhzdnQtSjJVSDZ4ZFBCTlNYbHhaR1hkVFpqZXdtWG8teU9XNGZZRWNyVEZOaEQxa283S1BYRWRhRXRQVG1rLXVTUHA?oc=5",
-      "title": "于立军同志不再担任中共四川省委副书记 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkUnhzdnQtSjJVSDZ4ZFBCTlNYbHhaR1hkVFpqZXdtWG8teU9XNGZZRWNyVEZOaEQxa283S1BYRWRhRXRQVG1rLXVTUHA?oc=5",
-      "publishedAt": "2026-12-15T03:10:32.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEN3NPOW9lMGkzSXg2aXFDa0pCc3pvWDcyM3lDa1dEbXBmTFFkRjNMY2ZOZnE2NlhwdGZ3Q0hZbzFBMHJSX0puUmd6TzY?oc=5",
       "title": "白英同志任辽宁省委宣传部部长 - 凤凰网",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEN3NPOW9lMGkzSXg2aXFDa0pCc3pvWDcyM3lDa1dEbXBmTFFkRjNMY2ZOZnE2NlhwdGZ3Q0hZbzFBMHJSX0puUmd6TzY?oc=5",
       "publishedAt": "2026-12-19T08:15:16.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xdGQ1a08yeEJzZElQQThBcEJkQ0toTFpRZ0pQN2lsNTFhLVNFMVNNd0EzaEFtd1RtM0NNcUlPSDNKSXhqRWQ0b19HQks?oc=5",
-      "title": "白英同志任辽宁省委宣传部部长 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xdGQ1a08yeEJzZElQQThBcEJkQ0toTFpRZ0pQN2lsNTFhLVNFMVNNd0EzaEFtd1RtM0NNcUlPSDNKSXhqRWQ0b19HQks?oc=5",
-      "publishedAt": "2026-12-19T07:40:00.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0eElKVldNQ1lOMzJteWxqeV9RTW16ZjJFSzBYQWxUbldkOUt0RDRNajNIZC1HUEo0VHhyMmRueG82UzdST3AtazMtY1M?oc=5",
-      "title": "吴炯同志，在天津安详离世 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0eElKVldNQ1lOMzJteWxqeV9RTW16ZjJFSzBYQWxUbldkOUt0RDRNajNIZC1HUEo0VHhyMmRueG82UzdST3AtazMtY1M?oc=5",
-      "publishedAt": "2026-12-14T15:23:00.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1306,18 +1258,18 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMia0FVX3lxTE9vWkl3T3VNdEJncGpST3NEWkcweHlSNHpVTjZFLV9zNGFwczhvTlA5NkEwakFkaWhtUmM5T0hJa3hzV3ItX05Jei04OHJWYU5kLWh3N0I5X0Rncm9HRkpBaWtuTlFpdlM2enpF?oc=5",
-      "title": "英国LGBTQ+青少年心理健康求助行为与支持获取研究：社会人口学、心理及社会因素的横断面分析 - 生物通",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vWkl3T3VNdEJncGpST3NEWkcweHlSNHpVTjZFLV9zNGFwczhvTlA5NkEwakFkaWhtUmM5T0hJa3hzV3ItX05Jei04OHJWYU5kLWh3N0I5X0Rncm9HRkpBaWtuTlFpdlM2enpF?oc=5",
-      "publishedAt": "2026-12-19T16:04:43.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zcHBleXhYSXh5SXU2b0ZIVThaQkR1OVktdGF0b3hydU4xN21hQmZ5SzdVQ0NENHE4Zi1UQWxEOGwzVl8zMEJMYmp6SGw?oc=5",
       "title": "陈孝英同志在西安逝世 - 凤凰网",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zcHBleXhYSXh5SXU2b0ZIVThaQkR1OVktdGF0b3hydU4xN21hQmZ5SzdVQ0NENHE4Zi1UQWxEOGwzVl8zMEJMYmp6SGw?oc=5",
       "publishedAt": "2026-12-14T07:29:11.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSDdNVmRhRHFJQWQ1a3V2Y3h5eXNQQXc2OU9LZHllMENlcXNhSUJ0akxKek5mVWVzeFNuYjFES1pCazNZcnNrQzVEQmZRVC1vVnBTRGt5TWJCOGRac3BjMEoxUmc3Z1ZuMldmcmRkZjFtTXdWNVE?oc=5",
+      "title": "王旭丽同志全票当选齐齐哈尔市昂昂溪区人民法院院长！齐齐哈尔市昂昂溪区人民法院工作报告获全票通过！ - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSDdNVmRhRHFJQWQ1a3V2Y3h5eXNQQXc2OU9LZHllMENlcXNhSUJ0akxKek5mVWVzeFNuYjFES1pCazNZcnNrQzVEQmZRVC1vVnBTRGt5TWJCOGRac3BjMEoxUmc3Z1ZuMldmcmRkZjFtTXdWNVE?oc=5",
+      "publishedAt": "2026-12-18T05:54:04.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1330,10 +1282,26 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0eElKVldNQ1lOMzJteWxqeV9RTW16ZjJFSzBYQWxUbldkOUt0RDRNajNIZC1HUEo0VHhyMmRueG82UzdST3AtazMtY1M?oc=5",
+      "title": "吴炯同志，在天津安详离世 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0eElKVldNQ1lOMzJteWxqeV9RTW16ZjJFSzBYQWxUbldkOUt0RDRNajNIZC1HUEo0VHhyMmRueG82UzdST3AtazMtY1M?oc=5",
+      "publishedAt": "2026-12-14T15:23:00.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGstVzJvYzMzMUFSQ1hSaTdhS2VzcFhOcVVYMnpUYkR2SC1fSGh2OWZCSnNEX2pDS2NFTXloYVRuVFdXS3ZfT1Zua04yb1EtTU8wb05GMExIeGxJN2c1N2xnUGtYaUYzdDJJdHpac054UFVrUHN4aWx4Q0FTQ2FocjJJUkc?oc=5",
       "title": "桃源县人民代表大会常务委员会决定任命名单 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGstVzJvYzMzMUFSQ1hSaTdhS2VzcFhOcVVYMnpUYkR2SC1fSGh2OWZCSnNEX2pDS2NFTXloYVRuVFdXS3ZfT1Zua04yb1EtTU8wb05GMExIeGxJN2c1N2xnUGtYaUYzdDJJdHpac054UFVrUHN4aWx4Q0FTQ2FocjJJUkc?oc=5",
       "publishedAt": "2026-12-14T11:46:40.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ydE9zdjNnczRMNHdYVjVueWtQUllYR3lSbGt1MHpUbF90Y0J0dzA0b08yelMzcFk0MkJUTzN5U1JsVldVRzRZdTB3dVk?oc=5",
+      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ydE9zdjNnczRMNHdYVjVueWtQUllYR3lSbGt1MHpUbF90Y0J0dzA0b08yelMzcFk0MkJUTzN5U1JsVldVRzRZdTB3dVk?oc=5",
+      "publishedAt": "2026-12-15T08:50:11.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1358,14 +1326,6 @@
       "title": "同志，该增加磁场了！2027年是充满知识点的一年，高考、考研、考公的同学请听考点 - 腾讯新闻",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QQ0RaVWxSVmI1ZjgwNHdELTlMNzlWQmpPNVFHOHJlSjRTLVF6NzlhR2llTi14U3cyMTJyMko0ZWxSYXZwZjY1aEs3QmRKdzZ6dFRkYXFR?oc=5",
       "publishedAt": "2026-12-15T10:55:28.000Z",
-      "sourceId": "gnews-zh-cn",
-      "sourceName": "Google 新闻（中文-综合）"
-    },
-    {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFpDejlqVXRERGtBYUNNeGlfVnNQckhLQktEWFpIc214T2ZpQ2tOdTNhczM1SnJFR2tQZ2RhZWlhZldMeXRmNEVaaVFZdTd0bUp6bm9VM0xkLVk1bExEeHVJMWxfbXBUdW0tZEdTYlVCTV8wY01WcERVczZibjVCWFIyZlc?oc=5",
-      "title": "区委主要负责同志调研老街住房安全和居住环境 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFpDejlqVXRERGtBYUNNeGlfVnNQckhLQktEWFpIc214T2ZpQ2tOdTNhczM1SnJFR2tQZ2RhZWlhZldMeXRmNEVaaVFZdTd0bUp6bm9VM0xkLVk1bExEeHVJMWxfbXBUdW0tZEdTYlVCTV8wY01WcERVczZibjVCWFIyZlc?oc=5",
-      "publishedAt": "2026-12-14T11:35:47.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1418,10 +1378,42 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMikAFBVV95cUxPckx4dTFBaEZkWEJEX0xhUDZvMXlLRklHeEJvYS1YdzQ2dV9PYWN5X2U2dktJV3dwcEFYbWJLTExfZmJMZ1RKRDJEZ09XbzZLc3NHUW1yTXFRNk5iUHJuWmczNHhVTU1hNnM4LUVNdnhrWmNTQUQybWwyYWViX0dHWm13UjlYOWRrWmtoMG5ja1o?oc=5",
+      "title": "LGBT Carnaval 2027 QX - www.riotur.rio",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckx4dTFBaEZkWEJEX0xhUDZvMXlLRklHeEJvYS1YdzQ2dV9PYWN5X2U2dktJV3dwcEFYbWJLTExfZmJMZ1RKRDJEZ09XbzZLc3NHUW1yTXFRNk5iUHJuWmczNHhVTU1hNnM4LUVNdnhrWmNTQUQybWwyYWViX0dHWm13UjlYOWRrWmtoMG5ja1o?oc=5",
+      "publishedAt": "2026-12-19T12:45:14.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
       "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qQ3pxOXIwX3F2VnZ6ODhBZnN2eXc0RE1LZmRGY01QSWQ0UkIzN21wYXA3X3NXdWpscXMyNVNjbDQ1Y05UeHVNUkljSE0?oc=5",
       "title": "儋州市市场监督管理局负责同志本周四将做客《党风政风热线》，期待您的参与 - 凤凰网",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qQ3pxOXIwX3F2VnZ6ODhBZnN2eXc0RE1LZmRGY01QSWQ0UkIzN21wYXA3X3NXdWpscXMyNVNjbDQ1Y05UeHVNUkljSE0?oc=5",
       "publishedAt": "2026-12-15T13:30:00.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qSFczNGhsM3hCd0FwNjh4Y29aaXRhWl9MNVY0b0dkZDJDMlMxelZJbmxzcE81U1NjNkl6V2NaME82TG84anRfQ05ESXg3WHVrQU16X05B?oc=5",
+      "title": "女同志必练五首歌让你成为人群中的麦霸 - QQ News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qSFczNGhsM3hCd0FwNjh4Y29aaXRhWl9MNVY0b0dkZDJDMlMxelZJbmxzcE81U1NjNkl6V2NaME82TG84anRfQ05ESXg3WHVrQU16X05B?oc=5",
+      "publishedAt": "2026-12-17T07:49:13.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMibkFVX3lxTE14V3Q5dTFsa1dTdWV6bmtKWnZfQUpXNjhnVEZYRWlScnBvOEI2eV9QajlIQ0JkQzRncUxDSHZPaldKcXAyVjYwTGRaVEhRZnRVaUJNZXJjRFhaTHRsN2dyUmZac2lUcmpLd3NVN2pB?oc=5",
+      "title": "英国LGBTQ+青少年心理健康求助行为与支持获取研究：社会人口学、心理及社会因素的横断面分析 - 生物通",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14V3Q5dTFsa1dTdWV6bmtKWnZfQUpXNjhnVEZYRWlScnBvOEI2eV9QajlIQ0JkQzRncUxDSHZPaldKcXAyVjYwTGRaVEhRZnRVaUJNZXJjRFhaTHRsN2dyUmZac2lUcmpLd3NVN2pB?oc=5",
+      "publishedAt": "2026-12-19T16:04:43.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkZwcFFGaHBJUjMxbDNScmFGS2ZyRlFyVmQ4NWRtcElXMHpNeHR0UExBSXJXRlNpc3A1Xy1Ja2h3MlJic2UwTm1FWC1CYWo4My11QmJ0c0tRRnpyNGIxdUdTb1AzU1ZSS1UwSXBUbEt3SmJMOUF4RHhpbXI0eFAweVp0TzVLQzc2YzBmaw?oc=5",
+      "title": "王录卫同志任辽宁省委秘书长 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkZwcFFGaHBJUjMxbDNScmFGS2ZyRlFyVmQ4NWRtcElXMHpNeHR0UExBSXJXRlNpc3A1Xy1Ja2h3MlJic2UwTm1FWC1CYWo4My11QmJ0c0tRRnpyNGIxdUdTb1AzU1ZSS1UwSXBUbEt3SmJMOUF4RHhpbXI0eFAweVp0TzVLQzc2YzBmaw?oc=5",
+      "publishedAt": "2026-12-20T06:07:15.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1442,10 +1434,26 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzUjl4c1AtZ3NmWEszRjlIVWRVMzVQWHJraGphbmNIM2s1SW1mRW1iTlAxNXFQd1BXOFZVRllMNHVscUxqZE5OdXY3ZVA0V3ExQmUyR0l2Rk5EY0ROSnU1dEpubGhKb0Zp?oc=5",
-      "title": "斯大林同志，生日快乐 - 乌有之乡网刊",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzUjl4c1AtZ3NmWEszRjlIVWRVMzVQWHJraGphbmNIM2s1SW1mRW1iTlAxNXFQd1BXOFZVRllMNHVscUxqZE5OdXY3ZVA0V3ExQmUyR0l2Rk5EY0ROSnU1dEpubGhKb0Zp?oc=5",
-      "publishedAt": "2026-12-18T04:05:42.000Z",
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHhJQkhDWWdadkpWTmh1MG5zaVA5bFV1LVZmS0t4dGQtMTVuREJJc2VIQUVaTXZOQWRtVEU4ZWlSUzNxQm1nQV9jVjk2WEtMR200ZU0tUlFCWnNaT0l1dWxyOTBvVGV5VDhEbWJpdWF4RUd0VmticFBhbThoY2xWZGpwcmVqZW1NOHpiLQ?oc=5",
+      "title": "国际奥委会：2028年洛杉矶奥运会起，跨性别运动员不能参加女子组比赛。 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHhJQkhDWWdadkpWTmh1MG5zaVA5bFV1LVZmS0t4dGQtMTVuREJJc2VIQUVaTXZOQWRtVEU4ZWlSUzNxQm1nQV9jVjk2WEtMR200ZU0tUlFCWnNaT0l1dWxyOTBvVGV5VDhEbWJpdWF4RUd0VmticFBhbThoY2xWZGpwcmVqZW1NOHpiLQ?oc=5",
+      "publishedAt": "2026-12-20T01:27:14.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1QVFJaF9rYTFUUkxDQ2ZrQS1BZ0s5dUdrSFBzX1h0ckRKUFVVdUhUX2I3QlRZX2tfUWk0UWhtVDBsUzR5MFk2b3FoNFpzRGtwNUpRekNnaGgwQnd4dlFiendOMA?oc=5",
+      "title": "爱情能否有结果？塔罗牌下，同性恋与双性人的真姻缘时机|同性恋|双性人|真姻缘 - 手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1QVFJaF9rYTFUUkxDQ2ZrQS1BZ0s5dUdrSFBzX1h0ckRKUFVVdUhUX2I3QlRZX2tfUWk0UWhtVDBsUzR5MFk2b3FoNFpzRGtwNUpRekNnaGgwQnd4dlFiendOMA?oc=5",
+      "publishedAt": "2026-12-19T19:10:00.000Z",
+      "sourceId": "gnews-zh-cn",
+      "sourceName": "Google 新闻（中文-综合）"
+    },
+    {
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMibkFVX3lxTE1MZHNJTkxtcVpvX0dSRHdCMTFBb0FjRTVIaHpxUENCU3pFdVpfYjNLNjhVU2VaWUhiN1ptWndZNUIxVExpY2dWWlgwSjByLVltbHFwcmE0Vk9jZWtEOGx2bVpxZENlYlRLNzA2dTdn?oc=5",
+      "title": "基于像素级概率热图的年龄相关性黄斑变性地图状萎缩空间分布及外部验证 - 生物通",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MZHNJTkxtcVpvX0dSRHdCMTFBb0FjRTVIaHpxUENCU3pFdVpfYjNLNjhVU2VaWUhiN1ptWndZNUIxVExpY2dWWlgwSjByLVltbHFwcmE0Vk9jZWtEOGx2bVpxZENlYlRLNzA2dTdn?oc=5",
+      "publishedAt": "2026-12-19T21:54:15.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1466,10 +1474,10 @@
       "sourceName": "Google 新闻（中文-综合）"
     },
     {
-      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NODkybHUxUjZfVzd5WGZBc2J6Ql9wTFZtMi1MdktHZ192Q3czTk9XOEVGbWNzUVIweTQxNmtNcG1CQkRYSmxyMl9NMVNlV2dUTll5VnlsVkdpa0FDZG5FdUlzR3hqMFU?oc=5",
-      "title": "在钢铁与烈火中永生——写在斯大林同志诞辰之际，兼致那些狂吠的反共苍蝇 - 乌有之乡网刊",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NODkybHUxUjZfVzd5WGZBc2J6Ql9wTFZtMi1MdktHZ192Q3czTk9XOEVGbWNzUVIweTQxNmtNcG1CQkRYSmxyMl9NMVNlV2dUTll5VnlsVkdpa0FDZG5FdUlzR3hqMFU?oc=5",
-      "publishedAt": "2026-12-18T12:10:10.000Z",
+      "id": "gnews-zh-cn:https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZbmhyazZTTHdDeGJ3TTlWS2xUWFE3NU5nQ0FpcUI4MEM5QmtIRjZTYmNuaVNCSFBPX1BJejB3RndaSjhqNWdZZmFtbVJmX0RZeGJscnNqY3FtZw?oc=5",
+      "title": "深切缅怀中国篮球名人堂名将、 杰出教练员陈道宏同志 - 澳门法治报",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZbmhyazZTTHdDeGJ3TTlWS2xUWFE3NU5nQ0FpcUI4MEM5QmtIRjZTYmNuaVNCSFBPX1BJejB3RndaSjhqNWdZZmFtbVJmX0RZeGJscnNqY3FtZw?oc=5",
+      "publishedAt": "2026-12-14T09:01:00.000Z",
       "sourceId": "gnews-zh-cn",
       "sourceName": "Google 新闻（中文-综合）"
     },
@@ -1515,7 +1523,7 @@
     },
     {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rWmFTaERzZmR4Tk8xZlprR3RrbVV6cnZJdWVPTzhJb0dZMWJNWUVGQ2ozTXR6a2p0cWNCSkdwdDZhS2V0YVNUbmNVVGlQM0VP0gFWQVVfeXFMTmI1UnJaYl9Hc0VaZnBWSUVCZXF5cUo0UVFyQUcwVTZFODlBX1A2T3l6ZkdmOUdXV2V4cElaOS1yQlNLeDRjYlIwT2Y0em5UQnFKdjJ0MWc?oc=5",
-      "title": "MLB／場上不再有彩虹旗！大聯盟明令30隊禁止穿戴「同志元素」 - UDN",
+      "title": "MLB／場上不再有彩虹旗！大聯盟明令30隊禁止穿戴「同志元素」 - udn",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rWmFTaERzZmR4Tk8xZlprR3RrbVV6cnZJdWVPTzhJb0dZMWJNWUVGQ2ozTXR6a2p0cWNCSkdwdDZhS2V0YVNUbmNVVGlQM0VP0gFWQVVfeXFMTmI1UnJaYl9Hc0VaZnBWSUVCZXF5cUo0UVFyQUcwVTZFODlBX1A2T3l6ZkdmOUdXV2V4cElaOS1yQlNLeDRjYlIwT2Y0em5UQnFKdjJ0MWc?oc=5",
       "publishedAt": "2026-12-19T06:25:23.000Z",
       "sourceId": "gnews-zh-tw",
@@ -1554,18 +1562,18 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNDFVcmt3eld5cmtIVXN5Rm9CYVBveFVUeDFuUk1Sb3hyZ1NPMVU0VWhEM2hocWQ4MjZkSGpWRU5vczlfRi03VmM4RnU3V3VrazNKTzNpUQ?oc=5",
-      "title": "游錫堃突報平安「我出院了」 親向綠營同志致歉 - 東森新聞",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNDFVcmt3eld5cmtIVXN5Rm9CYVBveFVUeDFuUk1Sb3hyZ1NPMVU0VWhEM2hocWQ4MjZkSGpWRU5vczlfRi03VmM4RnU3V3VrazNKTzNpUQ?oc=5",
-      "publishedAt": "2026-12-13T08:54:00.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQU0ZQckxyOWEyQUVTRHZJT1RuTHVrOTQ2YzR1T1FLakJlTzAzV0haVWNGbXRVMDdjMnYtVDFQdGRiRElyaF81dmZKMUdlcVJHdGZKQmt1U3NMRHJYeGk0M0xsMXZ1ei1aNWFmT0VPUGxYeHNCc1pXTWFlMnNEaXpPX2tQYVUzNFF1LXpLTTg1OGRjVTlOSld6YUlGcW9KV0xpQmJsSGxPb1htT3NIdW5JbjJwNUZHbS1aeE5ZM2tMODV3clhISVBUa1owSEVYTW5wbDlxNC1zLWNpTEVLZU5xa0hOWXB3UW9udUU1Y1hCb2Q?oc=5",
       "title": "台灣首位公開出櫃的同志議員 - DW.com",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQU0ZQckxyOWEyQUVTRHZJT1RuTHVrOTQ2YzR1T1FLakJlTzAzV0haVWNGbXRVMDdjMnYtVDFQdGRiRElyaF81dmZKMUdlcVJHdGZKQmt1U3NMRHJYeGk0M0xsMXZ1ei1aNWFmT0VPUGxYeHNCc1pXTWFlMnNEaXpPX2tQYVUzNFF1LXpLTTg1OGRjVTlOSld6YUlGcW9KV0xpQmJsSGxPb1htT3NIdW5JbjJwNUZHbS1aeE5ZM2tMODV3clhISVBUa1owSEVYTW5wbDlxNC1zLWNpTEVLZU5xa0hOWXB3UW9udUU1Y1hCb2Q?oc=5",
       "publishedAt": "2026-12-14T12:03:00.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNDFVcmt3eld5cmtIVXN5Rm9CYVBveFVUeDFuUk1Sb3hyZ1NPMVU0VWhEM2hocWQ4MjZkSGpWRU5vczlfRi03VmM4RnU3V3VrazNKTzNpUQ?oc=5",
+      "title": "游錫堃突報平安「我出院了」 親向綠營同志致歉 - 東森新聞",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNDFVcmt3eld5cmtIVXN5Rm9CYVBveFVUeDFuUk1Sb3hyZ1NPMVU0VWhEM2hocWQ4MjZkSGpWRU5vczlfRi03VmM4RnU3V3VrazNKTzNpUQ?oc=5",
+      "publishedAt": "2026-12-13T08:54:00.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1594,6 +1602,14 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RWFMwLXVsOFFaa2JBa3Zyc1VubE5hX0RYXzh0U0R1eVNGWGF6VzVxUFRTbEsySDlVc21hZmhQT1lGMUZyLUhrT21kTEo?oc=5",
+      "title": "MLB「彩虹旗」走入歷史！全面禁同志之夜球衣 巨人風波成導火線 | MLB | 運動 - NOWnews今日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RWFMwLXVsOFFaa2JBa3Zyc1VubE5hX0RYXzh0U0R1eVNGWGF6VzVxUFRTbEsySDlVc21hZmhQT1lGMUZyLUhrT21kTEo?oc=5",
+      "publishedAt": "2026-12-19T13:02:16.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NR3RlcDZPUS1JM25FQjJfZlFfSWpka1lBR1BrZHVLcDlwYlpSaXFrNWNseGJndWxCV0pneDM5c2swaHhYYjZfZ3BNUVFvMjlTbTQxM1Rwd3A4VVRTN0HSAUtBVV95cUxPTnJPbWlaM21OVnJmeU85eTRfVHRWWHdiY2N6c044UEQtTkcyc3BRTFhiR2RiUzZ3aGNuUnpGRXJSN3I2Q3N5MHN1OEk?oc=5",
       "title": "曾獲選年度人物！荷蘭28歲跨性別者安樂死　海灘燦笑成最後身影 - ETtoday新聞雲",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NR3RlcDZPUS1JM25FQjJfZlFfSWpka1lBR1BrZHVLcDlwYlpSaXFrNWNseGJndWxCV0pneDM5c2swaHhYYjZfZ3BNUVFvMjlTbTQxM1Rwd3A4VVRTN0HSAUtBVV95cUxPTnJPbWlaM21OVnJmeU85eTRfVHRWWHdiY2N6c044UEQtTkcyc3BRTFhiR2RiUzZ3aGNuUnpGRXJSN3I2Q3N5MHN1OEk?oc=5",
@@ -1618,22 +1634,6 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xRDI3bHhYUGZ3ajcwRV9yaHZoVm4tMWVSd25DRjN2cnRfTTJwMExfYXpSb2d6VEdocUdHQWFlRjdoT21hcDNJb0VjUTBpQkRBbmpnZklvOGVPdC1BN2lyYmpUVQ?oc=5",
-      "title": "避免引發爭議！MLB宣布全面禁止球隊穿著「同志驕傲之夜」特別版球衣 - 民視運動網",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xRDI3bHhYUGZ3ajcwRV9yaHZoVm4tMWVSd25DRjN2cnRfTTJwMExfYXpSb2d6VEdocUdHQWFlRjdoT21hcDNJb0VjUTBpQkRBbmpnZklvOGVPdC1BN2lyYmpUVQ?oc=5",
-      "publishedAt": "2026-12-19T18:33:00.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RWFMwLXVsOFFaa2JBa3Zyc1VubE5hX0RYXzh0U0R1eVNGWGF6VzVxUFRTbEsySDlVc21hZmhQT1lGMUZyLUhrT21kTEo?oc=5",
-      "title": "MLB「彩虹旗」走入歷史！全面禁同志之夜球衣 巨人風波成導火線 | MLB | 運動 - NOWnews今日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RWFMwLXVsOFFaa2JBa3Zyc1VubE5hX0RYXzh0U0R1eVNGWGF6VzVxUFRTbEsySDlVc21hZmhQT1lGMUZyLUhrT21kTEo?oc=5",
-      "publishedAt": "2026-12-19T13:02:16.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVXlMU1V4N3Z0S0FTOEpOa1BfSXprb2tvdkstSWtxdnU2MkdCdTRmZnBLZE41SHRTLXA1TV84cUcwcWk2cExmMkJLNVpuM2ZRRVFSOUxRcEx3WWVtMjhuOWNISmVUakd3WnIxNWYtOV92aGxZc1dHT2s5SlBIWGRvbEdxamZYeFJ2NXJHMFdTYXVXcmo3V2sxOWpMUTVaTXJvNjU5SmJxZC1qMW55Y1JORi1yRzd0NWZNUGVfLTZOUEtuSy01c0I3U3VoTlNnUW56RUdWUm1qNVFGUF9odmZHN0Noa0NsekRUZXIyX2EwanRwNTljZndrZlFhYmNzR0xfNnFJTDdBaElrd21yNFExTXhWWXJGckV0TkpyRHJ6NzA4YnlXZEM0NEl3MDl3aDVjZTFNbndQN3NsT3gyejNXUDF4UmViMUpRdDF4dDFnT21ZZ3FSc2Y0Mmo0N2ZyVUhXcEdVTUJkeDZiMU84aXc?oc=5",
       "title": "美最高法院拒絕介入華盛頓州跨性別運動員參賽訴訟 - 巴士的報",
       "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVXlMU1V4N3Z0S0FTOEpOa1BfSXprb2tvdkstSWtxdnU2MkdCdTRmZnBLZE41SHRTLXA1TV84cUcwcWk2cExmMkJLNVpuM2ZRRVFSOUxRcEx3WWVtMjhuOWNISmVUakd3WnIxNWYtOV92aGxZc1dHT2s5SlBIWGRvbEdxamZYeFJ2NXJHMFdTYXVXcmo3V2sxOWpMUTVaTXJvNjU5SmJxZC1qMW55Y1JORi1yRzd0NWZNUGVfLTZOUEtuSy01c0I3U3VoTlNnUW56RUdWUm1qNVFGUF9odmZHN0Noa0NsekRUZXIyX2EwanRwNTljZndrZlFhYmNzR0xfNnFJTDdBaElrd21yNFExTXhWWXJGckV0TkpyRHJ6NzA4YnlXZEM0NEl3MDl3aDVjZTFNbndQN3NsT3gyejNXUDF4UmViMUpRdDF4dDFnT21ZZ3FSc2Y0Mmo0N2ZyVUhXcEdVTUJkeDZiMU84aXc?oc=5",
@@ -1650,10 +1650,18 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiT0FVX3lxTE40WWRkeVpLOTU3ZkdtSDh3UlBmY1VsY3A4RHJTcXlOWVlYWjl5bl9aOENuRkhNeTB0WVBZRHpIVFowQ1h2S0kwYy1oUzZrU28?oc=5",
-      "title": "荷蘭28歲跨性別者安樂死！生前發IG「我已離世」 曾獲選年度人物 - TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40WWRkeVpLOTU3ZkdtSDh3UlBmY1VsY3A4RHJTcXlOWVlYWjl5bl9aOENuRkhNeTB0WVBZRHpIVFowQ1h2S0kwYy1oUzZrU28?oc=5",
-      "publishedAt": "2026-12-18T07:20:00.000Z",
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMi7gJBVV95cUxQUjlPNEQzOUlhajlKa29QZENFWFN4RDBJdkxnSjlBd0NsVGtNb19ESFd3S1FLUjRPWG9WOHd5eHByT3lSc0hoZmc5VElENEJacFBFTVhpbnBpZlV2Q1o4WlktOUh3V0hNaV9zOXVQQm1EMWNwVkJsMXRZQmR0WlZTRUdySXRWLTQySkJhNFNuZzNzcnRLLXlHbnNId21KV25COHFtcWhpUllaMFdrSU9kSm1rOWV6ZFFJMWd2TEk2TkZXOEdKdFp4Q1hCTFd0aWdBSWdjNXhpWFdoM3RZSkV4YjJWSGlyZHRzRXBZZGdDTFd1cUlKWkRjUnRXcWMxdzVJd0tJRVhOaWNkMmpLM2Z3V3RhMVY5dzhZOXVTZXhmOHVxRWdfNHZIcWh5dDVFWkEyQ29oNy1PNjI2eng0bExscUNlUHhMcEE0VU0ydDJCZkNxdW5CNnZyaTZEeFU3N29QMUR0Vlo0dFFYM0xvYUE?oc=5",
+      "title": "俄亥俄州最高法院維持禁令 禁止向未成年跨性別者提供荷爾蒙治療 - 巴士的報",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQUjlPNEQzOUlhajlKa29QZENFWFN4RDBJdkxnSjlBd0NsVGtNb19ESFd3S1FLUjRPWG9WOHd5eHByT3lSc0hoZmc5VElENEJacFBFTVhpbnBpZlV2Q1o4WlktOUh3V0hNaV9zOXVQQm1EMWNwVkJsMXRZQmR0WlZTRUdySXRWLTQySkJhNFNuZzNzcnRLLXlHbnNId21KV25COHFtcWhpUllaMFdrSU9kSm1rOWV6ZFFJMWd2TEk2TkZXOEdKdFp4Q1hCTFd0aWdBSWdjNXhpWFdoM3RZSkV4YjJWSGlyZHRzRXBZZGdDTFd1cUlKWkRjUnRXcWMxdzVJd0tJRVhOaWNkMmpLM2Z3V3RhMVY5dzhZOXVTZXhmOHVxRWdfNHZIcWh5dDVFWkEyQ29oNy1PNjI2eng0bExscUNlUHhMcEE0VU0ydDJCZkNxdW5CNnZyaTZEeFU3N29QMUR0Vlo0dFFYM0xvYUE?oc=5",
+      "publishedAt": "2026-12-20T03:20:06.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xRDI3bHhYUGZ3ajcwRV9yaHZoVm4tMWVSd25DRjN2cnRfTTJwMExfYXpSb2d6VEdocUdHQWFlRjdoT21hcDNJb0VjUTBpQkRBbmpnZklvOGVPdC1BN2lyYmpUVQ?oc=5",
+      "title": "避免引發爭議！MLB宣布全面禁止球隊穿著「同志驕傲之夜」特別版球衣 - 民視運動網",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xRDI3bHhYUGZ3ajcwRV9yaHZoVm4tMWVSd25DRjN2cnRfTTJwMExfYXpSb2d6VEdocUdHQWFlRjdoT21hcDNJb0VjUTBpQkRBbmpnZklvOGVPdC1BN2lyYmpUVQ?oc=5",
+      "publishedAt": "2026-12-19T18:33:00.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1674,18 +1682,10 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YTnhDZlN2MFdoRkRlb2ZqZ0FlY2c1aGZzaGVQTEFSOTN2bzNuZzZPVTVwWlpTRWtXaWxHM3BxUEtFcDRaOFlRVXYzaTlmXzUyaGZ6TUhGaXFEUFd3c3RoaFEza3JwZw?oc=5",
-      "title": "缺席九合一助講！游錫堃致歉黨內同志 自揭坐骨神經治療剛出院 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YTnhDZlN2MFdoRkRlb2ZqZ0FlY2c1aGZzaGVQTEFSOTN2bzNuZzZPVTVwWlpTRWtXaWxHM3BxUEtFcDRaOFlRVXYzaTlmXzUyaGZ6TUhGaXFEUFd3c3RoaFEza3JwZw?oc=5",
-      "publishedAt": "2026-12-13T07:04:00.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aRm0xMFJ5UnlGTmE0TUFyTlBPUjJ6VklTa20tOWhWNW9fTmJpU3FzUG9pY3hsbEdLTU5BR0RYR1QtTUttM0Z1enl0SkxPMWNlcXRmWVdPSlNuOGkyZFFGMQ?oc=5",
-      "title": "當風吹來奈義町3／日本社會風氣保守難發聲 他盼性少數者「成為理所當然的存在」 - 鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aRm0xMFJ5UnlGTmE0TUFyTlBPUjJ6VklTa20tOWhWNW9fTmJpU3FzUG9pY3hsbEdLTU5BR0RYR1QtTUttM0Z1enl0SkxPMWNlcXRmWVdPSlNuOGkyZFFGMQ?oc=5",
-      "publishedAt": "2026-12-16T22:28:57.000Z",
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMie0FVX3lxTE5ocWU0ZjE2czExV2dzWnpWVmVTLVVCd0p4TEdMbVkwdlRTaHJDeGFiSmJheHJuNEtDUUw4OXg1cVhXdXQzalMyUzhreDg5Z2NidVk1WXpmZ0pwek5ac1JjX08xdDNsOVUzNlMxM3dPOUM5T211cnJ1aURFNA?oc=5",
+      "title": "MLB／場上不再有彩虹旗！大聯盟明令30隊禁止穿戴「同志元素」 | MLB | 運動 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ocWU0ZjE2czExV2dzWnpWVmVTLVVCd0p4TEdMbVkwdlRTaHJDeGFiSmJheHJuNEtDUUw4OXg1cVhXdXQzalMyUzhreDg5Z2NidVk1WXpmZ0pwek5ac1JjX08xdDNsOVUzNlMxM3dPOUM5T211cnJ1aURFNA?oc=5",
+      "publishedAt": "2026-12-19T06:25:23.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1694,6 +1694,14 @@
       "title": "迦納國會通過反LGBTQ法案 同性性行為改判2至3年監禁 - 民視新聞網",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94TnVHRF9BVlR1djExNmNmb28xcC1lbEk5blgya2hVNkFOdWhzdnZ0OGNWS1RYTUhLOUQtdi1pRmU0eDlzc0tBVzdpNGtkck9RRFFMQl8yZkxWRUFtdW1OdA?oc=5",
       "publishedAt": "2026-12-14T21:08:16.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiT0FVX3lxTE40WWRkeVpLOTU3ZkdtSDh3UlBmY1VsY3A4RHJTcXlOWVlYWjl5bl9aOENuRkhNeTB0WVBZRHpIVFowQ1h2S0kwYy1oUzZrU28?oc=5",
+      "title": "荷蘭28歲跨性別者安樂死！生前發IG「我已離世」 曾獲選年度人物 - TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40WWRkeVpLOTU3ZkdtSDh3UlBmY1VsY3A4RHJTcXlOWVlYWjl5bl9aOENuRkhNeTB0WVBZRHpIVFowQ1h2S0kwYy1oUzZrU28?oc=5",
+      "publishedAt": "2026-12-18T07:20:00.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1710,6 +1718,22 @@
       "title": "鄭麗文昨下令「吃裡扒外必祭黨紀」 許宇甄推測：指宜蘭部分黨內同志 - UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nbG41SzRiYnNhUzRHS1JkaXhwaFViTUxHeWFBbmxhazJWTnNnUEVab09aZTg4OFhJdHlVaVlrZ2lrN3VwMElCY0Z6WVFfazZp0gFWQVVfeXFMT0x1dVVMdmw0VzluSFNXeWkxc0doQ0xpSi12Rlc5VjREc1BYY0NWZDJ3elB5RTRSOFF0OW1oNmxmZFJyODQ4NS1WVnJoeUkxTW56Szdob0E?oc=5",
       "publishedAt": "2026-12-18T03:56:30.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5Vi1BY3A5N1JxTEFYaFZLLUhrazl1MElqM1NkRXBNajFUNE1aaG50S3I4dFlreXI0ekJRLVNzakZhNm9pdjRDc0Uwajg?oc=5",
+      "title": "MLB／大聯盟發函30隊禁穿同志驕傲之夜球衣球帽！道奇、巨人例外取消 - JUKSY 街星",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5Vi1BY3A5N1JxTEFYaFZLLUhrazl1MElqM1NkRXBNajFUNE1aaG50S3I4dFlreXI0ekJRLVNzakZhNm9pdjRDc0Uwajg?oc=5",
+      "publishedAt": "2026-12-19T15:40:48.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aRm0xMFJ5UnlGTmE0TUFyTlBPUjJ6VklTa20tOWhWNW9fTmJpU3FzUG9pY3hsbEdLTU5BR0RYR1QtTUttM0Z1enl0SkxPMWNlcXRmWVdPSlNuOGkyZFFGMQ?oc=5",
+      "title": "當風吹來奈義町3／日本社會風氣保守難發聲 他盼性少數者「成為理所當然的存在」 - 鏡週刊Mirror Media",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aRm0xMFJ5UnlGTmE0TUFyTlBPUjJ6VklTa20tOWhWNW9fTmJpU3FzUG9pY3hsbEdLTU5BR0RYR1QtTUttM0Z1enl0SkxPMWNlcXRmWVdPSlNuOGkyZFFGMQ?oc=5",
+      "publishedAt": "2026-12-16T22:28:57.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1754,14 +1778,6 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MNGtfYTAzZk15M3hab3RNaDNxREVCenNMNUNpaXZCMlcycE16UjNtOXNFd1NiczRvdVVHRVhIX2o3YnhUd1ZGRnpJSlE0R3F6aGhYWmZPSVA3UHRrNFdNWWdqTlE?oc=5",
-      "title": "「我出院了！」游錫堃先向民進黨同志致歉 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MNGtfYTAzZk15M3hab3RNaDNxREVCenNMNUNpaXZCMlcycE16UjNtOXNFd1NiczRvdVVHRVhIX2o3YnhUd1ZGRnpJSlE0R3F6aGhYWmZPSVA3UHRrNFdNWWdqTlE?oc=5",
-      "publishedAt": "2026-12-13T11:56:41.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUURMdFMxamRsWm13ZmFYVS1ZU0RZM25qY1RkV0l0eVZDT2hGV0VZMkRKRGlnSFpXM3QyaTJxSE9BeXUzLXVOb1BTUGJXY2lGRXNtSVRn?oc=5",
       "title": "立院黨團共同聲明決議…候選人和黨中央共提不分區名單國民黨回應| 2026九合一選舉 - UDN",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUURMdFMxamRsWm13ZmFYVS1ZU0RZM25qY1RkV0l0eVZDT2hGV0VZMkRKRGlnSFpXM3QyaTJxSE9BeXUzLXVOb1BTUGJXY2lGRXNtSVRn?oc=5",
@@ -1778,17 +1794,17 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nMjh1WHl0LVpQWGx5OFZXQzNWM3UxUWwtYnlHNFFwR0xES1JJa0w1SnZjYks1YjIwUnRMaWdtLXFTWVZwZFZtQ0d2bVo1b1AwejBtbGNqNUcyYk1XTUx6YmYtVU0?oc=5",
-      "title": "「妹妹，幫幫我們好嗎？」同志友人怕被抓走、先交出搜索影像 Grace吳靜怡《新聞放鞭炮》哽咽揭求助過程 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nMjh1WHl0LVpQWGx5OFZXQzNWM3UxUWwtYnlHNFFwR0xES1JJa0w1SnZjYks1YjIwUnRMaWdtLXFTWVZwZFZtQ0d2bVo1b1AwejBtbGNqNUcyYk1XTUx6YmYtVU0?oc=5",
-      "publishedAt": "2026-12-13T00:41:47.000Z",
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZjBaNnhGRjJZdHJPdG92bU9IREs0R0FTY1FVWFdSRDZOdEVtU0NtaGNyWnRXNmw0Y09JV0luc3RBQUtGajdMTXRGRWV6WERDTVdOMUd3?oc=5",
+      "title": "玩《魔獸世界：永恆》怕遇黑裝詐騙？避雷首選美服華人同志公會東方明珠 POTO！ - 洞見新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZjBaNnhGRjJZdHJPdG92bU9IREs0R0FTY1FVWFdSRDZOdEVtU0NtaGNyWnRXNmw0Y09JV0luc3RBQUtGajdMTXRGRWV6WERDTVdOMUd3?oc=5",
+      "publishedAt": "2026-12-19T06:06:46.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdXVicFZoLUR5RDRhUnIzdmhRRjVUR3VaUHBxN2FxbXJFQWZnaXJBYlpFZHV2WGxHQUIxLU5pTVZIVlNtSkRLSThPclZjVVhUQ0tn0gFYQVVfeXFMTkZMSi1hN1RkalJkS1l4VTdZZ1BUMUVldkRGdjRwbFNhbmx4WGJHbW1jb0xOX2p4ZnNlMHQ0MG41d1pHUXo0XzF4VTJ6OTYyd2NIVlBsZkhGUw?oc=5",
-      "title": "2028恐不被提名？黃健豪喊話黨中央：別把力氣浪費在打擊黨內同志 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdXVicFZoLUR5RDRhUnIzdmhRRjVUR3VaUHBxN2FxbXJFQWZnaXJBYlpFZHV2WGxHQUIxLU5pTVZIVlNtSkRLSThPclZjVVhUQ0tn0gFYQVVfeXFMTkZMSi1hN1RkalJkS1l4VTdZZ1BUMUVldkRGdjRwbFNhbmx4WGJHbW1jb0xOX2p4ZnNlMHQ0MG41d1pHUXo0XzF4VTJ6OTYyd2NIVlBsZkhGUw?oc=5",
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdXVicFZoLUR5RDRhUnIzdmhRRjVUR3VaUHBxN2FxbXJFQWZnaXJBYlpFZHV2WGxHQUIxLU5pTVZIVlNtSkRLSThPclZjVVhUQ0tn?oc=5",
+      "title": "2028恐不被提名？黃健豪喊話黨中央：別把力氣浪費在打擊黨內同志| 九合一選後焦點| 要聞 - udn",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdXVicFZoLUR5RDRhUnIzdmhRRjVUR3VaUHBxN2FxbXJFQWZnaXJBYlpFZHV2WGxHQUIxLU5pTVZIVlNtSkRLSThPclZjVVhUQ0tn?oc=5",
       "publishedAt": "2026-12-14T03:08:59.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
@@ -1810,34 +1826,10 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5Vi1BY3A5N1JxTEFYaFZLLUhrazl1MElqM1NkRXBNajFUNE1aaG50S3I4dFlreXI0ekJRLVNzakZhNm9pdjRDc0Uwajg?oc=5",
-      "title": "大聯盟發函30隊禁穿彩虹球帽！道奇、巨人特例全取消！ - JUKSY 街星",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5Vi1BY3A5N1JxTEFYaFZLLUhrazl1MElqM1NkRXBNajFUNE1aaG50S3I4dFlreXI0ekJRLVNzakZhNm9pdjRDc0Uwajg?oc=5",
-      "publishedAt": "2026-12-19T15:40:48.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZjBaNnhGRjJZdHJPdG92bU9IREs0R0FTY1FVWFdSRDZOdEVtU0NtaGNyWnRXNmw0Y09JV0luc3RBQUtGajdMTXRGRWV6WERDTVdOMUd3?oc=5",
-      "title": "玩《魔獸世界：永恆》怕遇黑裝詐騙？避雷首選美服華人同志公會東方明珠 POTO！ - 洞見新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZjBaNnhGRjJZdHJPdG92bU9IREs0R0FTY1FVWFdSRDZOdEVtU0NtaGNyWnRXNmw0Y09JV0luc3RBQUtGajdMTXRGRWV6WERDTVdOMUd3?oc=5",
-      "publishedAt": "2026-12-19T06:06:46.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMi7AJBVV95cUxPVHUzcVJPYmc5dU40bFZ3LU9QVXd3N2lEdGg0V3BhUVUxU1U1MG5RdHdUVUJJZ3hZTmlXOEZtUXlWVzk5MjljN284YUJ0bHdDTWI3WTRtYVZ5WmQyeXVpdWV6TGJNWmdMT1JOOEEwNzVDQS04aU4tYlJ5LVppcFZxdExuX1dkZWdtbDZkMmltSDZvRkpYSUVoQkFwS3FoM2hXX05xQ3dZemhldDg2WWlhbUVWLVQ3ZkJEa1hvTWMzQy1VSFl0NU5jQzJqQzJua2phaUI0aWRyWFNCWGpwanozeENyZ1hZdXVYRUFsZzVoVm1VbzhIVm9WRUIyOEZxUFZlMVlUN2xUYU96UGtxbU5DOXpMQnJtQjRvbjZ0VHVUdkRIQ0hUd0M1MnI2MDE4dy1DWjJzVFM5MTNCeERIVzN2LTVjMktSQzAtay1CanJEamdna1I2dU5SSmpYb2NHN196c25wUWpsT3ZZdGNV?oc=5",
       "title": "光電水、索羅斯、同志議題分眾攻擊李正皓在《新聞放鞭炮》剖析中共介選手法精進每個議題侵蝕一點選票累積成敗選關鍵 - Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPVHUzcVJPYmc5dU40bFZ3LU9QVXd3N2lEdGg0V3BhUVUxU1U1MG5RdHdUVUJJZ3hZTmlXOEZtUXlWVzk5MjljN284YUJ0bHdDTWI3WTRtYVZ5WmQyeXVpdWV6TGJNWmdMT1JOOEEwNzVDQS04aU4tYlJ5LVppcFZxdExuX1dkZWdtbDZkMmltSDZvRkpYSUVoQkFwS3FoM2hXX05xQ3dZemhldDg2WWlhbUVWLVQ3ZkJEa1hvTWMzQy1VSFl0NU5jQzJqQzJua2phaUI0aWRyWFNCWGpwanozeENyZ1hZdXVYRUFsZzVoVm1VbzhIVm9WRUIyOEZxUFZlMVlUN2xUYU96UGtxbU5DOXpMQnJtQjRvbjZ0VHVUdkRIQ0hUd0M1MnI2MDE4dy1DWjJzVFM5MTNCeERIVzN2LTVjMktSQzAtay1CanJEamdna1I2dU5SSmpYb2NHN196c25wUWpsT3ZZdGNV?oc=5",
       "publishedAt": "2026-12-17T05:37:15.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSkdHeFRmVThDR0RhRkdfRGJPQkJiNUM4T21lVkVxUVdWTVhtdlI3QnhzVEsza3RReDYtRm9LVTdqNXMxMmJsbUI5eFpvR0ZzNkE?oc=5",
-      "title": "國民黨市黨部舉辦感恩茶會 柯志恩稱重整隊伍並肩奮進 - 中華新聞雲／中華日報",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSkdHeFRmVThDR0RhRkdfRGJPQkJiNUM4T21lVkVxUVdWTVhtdlI3QnhzVEsza3RReDYtRm9LVTdqNXMxMmJsbUI5eFpvR0ZzNkE?oc=5",
-      "publishedAt": "2026-12-14T11:04:15.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1898,6 +1890,14 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MNGtfYTAzZk15M3hab3RNaDNxREVCenNMNUNpaXZCMlcycE16UjNtOXNFd1NiczRvdVVHRVhIX2o3YnhUd1ZGRnpJSlE0R3F6aGhYWmZPSVA3UHRrNFdNWWdqTlE?oc=5",
+      "title": "「我出院了！」游錫堃先向民進黨同志致歉 - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MNGtfYTAzZk15M3hab3RNaDNxREVCenNMNUNpaXZCMlcycE16UjNtOXNFd1NiczRvdVVHRVhIX2o3YnhUd1ZGRnpJSlE0R3F6aGhYWmZPSVA3UHRrNFdNWWdqTlE?oc=5",
+      "publishedAt": "2026-12-13T11:56:41.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiR0FVX3lxTE90cnJ1b1lYbmFZZkVxTVN2X0t2Q1Npb1A2cWFPc1BlMnM4QUNyclFNQzIzYklNWUFUeEpHMndOUTFESGFnelNN0gFLQVVfeXFMUHd1UklvY1FZcGthcExhTjZDRGJJOW81eEhiTmk1U2lnWlJ2N0NfUHlLOE44MURHMDFYNVhsN3lfVWFVV1JwYWdNbUdN?oc=5",
       "title": "瑋瑋事件　他有感：如果我是同性戀，你還會跟我做朋友嗎？ - 三立新聞",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90cnJ1b1lYbmFZZkVxTVN2X0t2Q1Npb1A2cWFPc1BlMnM4QUNyclFNQzIzYklNWUFUeEpHMndOUTFESGFnelNN0gFLQVVfeXFMUHd1UklvY1FZcGthcExhTjZDRGJJOW81eEhiTmk1U2lnWlJ2N0NfUHlLOE44MURHMDFYNVhsN3lfVWFVV1JwYWdNbUdN?oc=5",
@@ -1914,18 +1914,18 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMipANBVV95cUxNV1cxVFcybmNhSEQ4cE80cmVRWGtwMXVvS2xGOUZ5dFUzY3lqQVdZZlJ5dE9Pa0dHTmp2dy1jclhhUzR2eC1MaHVqTWoxX3JzSV96TVFMT1A4al9aRk4yY3Npa240aVRhb2xTc21uQXFSejYwa1pvVnAyUVEyNnhSQ3gxcEh6M05MTjBvaHlzM2VkZ29BYjRRQy1wTDNBczZ3Mjc5OUN1eDR2eXdIR0VzUlRWVElNVndpV0xnS0dfZHoyeU9LbGx2WmtKT2hLYjJOMWY4VlE0WGViTy1LT1QybC1WZ2VXTGFibnUyOXg5Q19ZOHo0ZEdqV0xsWG9qb0p2bE1XbzlRY1kxOF9tdWVsN1FUNENTN2lhTmxkMHhUdnJPbnRFdFBxUWlMZ2VQbmFkaXdHS05mLVR6blk1UVk5eE12ODZuWi1aSU1yWnp3bnNVQ0RhUWt2YWhUYTRNdDMwRVIyX2RwVU1VWGRWa19ubElqSVBaak8zTjdvY052U1J6eDhmUlFGcUJ2R18tb1gtVnBFXzFKSE9qWnBZVXJiNDdsbkI?oc=5",
-      "title": "巴基斯坦民間串聯推跨性別友善醫療 促官方設專屬病床與醫育改革 - LIFE 生活網",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNV1cxVFcybmNhSEQ4cE80cmVRWGtwMXVvS2xGOUZ5dFUzY3lqQVdZZlJ5dE9Pa0dHTmp2dy1jclhhUzR2eC1MaHVqTWoxX3JzSV96TVFMT1A4al9aRk4yY3Npa240aVRhb2xTc21uQXFSejYwa1pvVnAyUVEyNnhSQ3gxcEh6M05MTjBvaHlzM2VkZ29BYjRRQy1wTDNBczZ3Mjc5OUN1eDR2eXdIR0VzUlRWVElNVndpV0xnS0dfZHoyeU9LbGx2WmtKT2hLYjJOMWY4VlE0WGViTy1LT1QybC1WZ2VXTGFibnUyOXg5Q19ZOHo0ZEdqV0xsWG9qb0p2bE1XbzlRY1kxOF9tdWVsN1FUNENTN2lhTmxkMHhUdnJPbnRFdFBxUWlMZ2VQbmFkaXdHS05mLVR6blk1UVk5eE12ODZuWi1aSU1yWnp3bnNVQ0RhUWt2YWhUYTRNdDMwRVIyX2RwVU1VWGRWa19ubElqSVBaak8zTjdvY052U1J6eDhmUlFGcUJ2R18tb1gtVnBFXzFKSE9qWnBZVXJiNDdsbkI?oc=5",
-      "publishedAt": "2026-12-16T04:59:33.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMinANBVV95cUxQLU1TX2hvX0YzWHNEalBQc3hpRUlfbTZ4M0NFaEZxcEIwMXdnbS02YUJsSGdoUVZIQmlKczRNT0FUaFQtRDZFd0gtUWZmRm5zV0dsT2VNYkFPeXVyWkdsV3RxVEFmSlZKSDlxbHdfSnpFeGFweXJDdnNXcFd2WWZ2LWxsM19ORXJkWjlnY1VTeFVzdWZhNk5fTWc4S1FfVGxVUEYzUXMyeTlWdWRqcjRIZ0NMT2pSRkpMU29pdGVfZ3dRU2NQeVdkUDhudWZZZlNyNFQxQXNjS3JaMk1jb3R4LW4tQWNfdVBqNFljOVVZMU1IbHVsbFNiMkJuWGluNVI4SjdVRWZGWnhsaTFxbFlpOUtvRzRNT1VJVWh1UUttTjJuYXNxeG5uSXdtOTRRSlM3ai1DeGZyV0s0YTByVFB0WUgzajlnU0JmejhTM0ZoUVVBM0lDanBEWWJPcTNNWUF0d2prZVFNMXNRSk9LdGZRRXI1RWZCeGZKNzczUkZ5dTlIc1ROUHRVVXk1MHE4c2JLYUVxSDZYdVNKcTRv?oc=5",
       "title": "先批拜登政府、再推給貝森特 辱台部長國會作證政敵、同志都桶 唯一不變是辱台論調 - Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQLU1TX2hvX0YzWHNEalBQc3hpRUlfbTZ4M0NFaEZxcEIwMXdnbS02YUJsSGdoUVZIQmlKczRNT0FUaFQtRDZFd0gtUWZmRm5zV0dsT2VNYkFPeXVyWkdsV3RxVEFmSlZKSDlxbHdfSnpFeGFweXJDdnNXcFd2WWZ2LWxsM19ORXJkWjlnY1VTeFVzdWZhNk5fTWc4S1FfVGxVUEYzUXMyeTlWdWRqcjRIZ0NMT2pSRkpMU29pdGVfZ3dRU2NQeVdkUDhudWZZZlNyNFQxQXNjS3JaMk1jb3R4LW4tQWNfdVBqNFljOVVZMU1IbHVsbFNiMkJuWGluNVI4SjdVRWZGWnhsaTFxbFlpOUtvRzRNT1VJVWh1UUttTjJuYXNxeG5uSXdtOTRRSlM3ai1DeGZyV0s0YTByVFB0WUgzajlnU0JmejhTM0ZoUVVBM0lDanBEWWJPcTNNWUF0d2prZVFNMXNRSk9LdGZRRXI1RWZCeGZKNzczUkZ5dTlIc1ROUHRVVXk1MHE4c2JLYUVxSDZYdVNKcTRv?oc=5",
       "publishedAt": "2026-12-18T08:46:28.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMipANBVV95cUxNV1cxVFcybmNhSEQ4cE80cmVRWGtwMXVvS2xGOUZ5dFUzY3lqQVdZZlJ5dE9Pa0dHTmp2dy1jclhhUzR2eC1MaHVqTWoxX3JzSV96TVFMT1A4al9aRk4yY3Npa240aVRhb2xTc21uQXFSejYwa1pvVnAyUVEyNnhSQ3gxcEh6M05MTjBvaHlzM2VkZ29BYjRRQy1wTDNBczZ3Mjc5OUN1eDR2eXdIR0VzUlRWVElNVndpV0xnS0dfZHoyeU9LbGx2WmtKT2hLYjJOMWY4VlE0WGViTy1LT1QybC1WZ2VXTGFibnUyOXg5Q19ZOHo0ZEdqV0xsWG9qb0p2bE1XbzlRY1kxOF9tdWVsN1FUNENTN2lhTmxkMHhUdnJPbnRFdFBxUWlMZ2VQbmFkaXdHS05mLVR6blk1UVk5eE12ODZuWi1aSU1yWnp3bnNVQ0RhUWt2YWhUYTRNdDMwRVIyX2RwVU1VWGRWa19ubElqSVBaak8zTjdvY052U1J6eDhmUlFGcUJ2R18tb1gtVnBFXzFKSE9qWnBZVXJiNDdsbkI?oc=5",
+      "title": "巴基斯坦民間串聯推跨性別友善醫療 促官方設專屬病床與醫育改革 - LIFE 生活網",
+      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxNV1cxVFcybmNhSEQ4cE80cmVRWGtwMXVvS2xGOUZ5dFUzY3lqQVdZZlJ5dE9Pa0dHTmp2dy1jclhhUzR2eC1MaHVqTWoxX3JzSV96TVFMT1A4al9aRk4yY3Npa240aVRhb2xTc21uQXFSejYwa1pvVnAyUVEyNnhSQ3gxcEh6M05MTjBvaHlzM2VkZ29BYjRRQy1wTDNBczZ3Mjc5OUN1eDR2eXdIR0VzUlRWVElNVndpV0xnS0dfZHoyeU9LbGx2WmtKT2hLYjJOMWY4VlE0WGViTy1LT1QybC1WZ2VXTGFibnUyOXg5Q19ZOHo0ZEdqV0xsWG9qb0p2bE1XbzlRY1kxOF9tdWVsN1FUNENTN2lhTmxkMHhUdnJPbnRFdFBxUWlMZ2VQbmFkaXdHS05mLVR6blk1UVk5eE12ODZuWi1aSU1yWnp3bnNVQ0RhUWt2YWhUYTRNdDMwRVIyX2RwVU1VWGRWa19ubElqSVBaak8zTjdvY052U1J6eDhmUlFGcUJ2R18tb1gtVnBFXzFKSE9qWnBZVXJiNDdsbkI?oc=5",
+      "publishedAt": "2026-12-16T04:59:33.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -1962,14 +1962,6 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVUhwdU5GMXJjYUFhQS05eGlmSVhBdGxHdU5LWElFRG9sQW1zRnRQY1ZQZ0hqODlQNmNNWTR0UHJPbkhTa2g2d2N1M19TMmZmQlpHZU12eTlnY0swUWlUTThQSWhUT2s4UUQ4aEFB?oc=5",
-      "title": "羅智強稱2028綠營過半「土城相見」 林俊憲：恐嚇國民黨同志 - 中時新聞網",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVUhwdU5GMXJjYUFhQS05eGlmSVhBdGxHdU5LWElFRG9sQW1zRnRQY1ZQZ0hqODlQNmNNWTR0UHJPbkhTa2g2d2N1M19TMmZmQlpHZU12eTlnY0swUWlUTThQSWhUT2s4UUQ4aEFB?oc=5",
-      "publishedAt": "2026-12-17T08:41:10.000Z",
-      "sourceId": "gnews-zh-tw",
-      "sourceName": "Google 新聞（繁體-綜合）"
-    },
-    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0eW96dVUxQXJHYTJDZDJ1ZnVVaGJlbElMYkozLUoza2thMzBFcUNEeEI1Tm5mY1VzLWNhcUhYUHZ4M0F1QmRoOVQyYw?oc=5",
       "title": "台中閉門會談！鄭麗文不發一語盧秀燕微笑比讚：同志相見很愉快| NOW政治 - NOWnews今日新聞",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0eW96dVUxQXJHYTJDZDJ1ZnVVaGJlbElMYkozLUoza2thMzBFcUNEeEI1Tm5mY1VzLWNhcUhYUHZ4M0F1QmRoOVQyYw?oc=5",
@@ -1981,7 +1973,15 @@
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ydG45QVlIcnFyMEhKT1RfOU5DRGtzaGpZb3F0UTZqX1RhVGpxZ0V6M2M2alhoWTZJeTI3TDhKbVdWWFV4cll6a2FLZU5aM3dqeGc?oc=5",
       "title": "《魔獸世界：永恆》黑裝亂需頻傳！美服東方明珠 Pearl of the Orient F 揭開真相 - E創傳媒",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ydG45QVlIcnFyMEhKT1RfOU5DRGtzaGpZb3F0UTZqX1RhVGpxZ0V6M2M2alhoWTZJeTI3TDhKbVdWWFV4cll6a2FLZU5aM3dqeGc?oc=5",
-      "publishedAt": "2026-12-19T06:53:49.000Z",
+      "publishedAt": "2026-12-19T11:34:04.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMie0FVX3lxTE80VWx0a0tleDhfSHZJVjJJS3liSU04S2tUQTJRcHEzRWVoQzUyNVRqdVFrNDA5WmQyLVpWdXdYX2dTWjgwWWttV0dPaVYwc2dxa19DbGJwQXI4OTJLZmZHdUZQX0xNQTRwYmtObHkzS0lGR240RG1QXzZsMA?oc=5",
+      "title": "國際奧委會明確：將禁止跨性別女性參加女子組比賽 - 香港商报",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80VWx0a0tleDhfSHZJVjJJS3liSU04S2tUQTJRcHEzRWVoQzUyNVRqdVFrNDA5WmQyLVpWdXdYX2dTWjgwWWttV0dPaVYwc2dxa19DbGJwQXI4OTJLZmZHdUZQX0xNQTRwYmtObHkzS0lGR240RG1QXzZsMA?oc=5",
+      "publishedAt": "2026-12-20T02:32:00.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
@@ -2010,6 +2010,14 @@
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
+      "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVUhwdU5GMXJjYUFhQS05eGlmSVhBdGxHdU5LWElFRG9sQW1zRnRQY1ZQZ0hqODlQNmNNWTR0UHJPbkhTa2g2d2N1M19TMmZmQlpHZU12eTlnY0swUWlUTThQSWhUT2s4UUQ4aEFB?oc=5",
+      "title": "羅智強稱2028綠營過半「土城相見」 林俊憲：恐嚇國民黨同志 - 中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IVUhwdU5GMXJjYUFhQS05eGlmSVhBdGxHdU5LWElFRG9sQW1zRnRQY1ZQZ0hqODlQNmNNWTR0UHJPbkhTa2g2d2N1M19TMmZmQlpHZU12eTlnY0swUWlUTThQSWhUT2s4UUQ4aEFB?oc=5",
+      "publishedAt": "2026-12-17T08:41:10.000Z",
+      "sourceId": "gnews-zh-tw",
+      "sourceName": "Google 新聞（繁體-綜合）"
+    },
+    {
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSnRWX2pKeVhhbHJzM1lZSEpqWi1sY3JWenFPY013a2lmMEF6SnlvVDhVUDkycjc4aThFcUdVVnRPeGlsNjV0U3RTZnFLTy1TX0E?oc=5",
       "title": "《魔獸世界：永恆》華人最大同志公會Pearl of the Orient F 招生中！2026 - E創傳媒",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDSnRWX2pKeVhhbHJzM1lZSEpqWi1sY3JWenFPY013a2lmMEF6SnlvVDhVUDkycjc4aThFcUdVVnRPeGlsNjV0U3RTZnFLTy1TX0E?oc=5",
@@ -2029,15 +2037,15 @@
       "id": "gnews-zh-tw:https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3MFN5dGFhcklvY1pEMENqR3dSckZ3Vm9GSXR5cUxKNlpJWGE0NlN3UDJXYXVjdWphUEhzMHZJeW5RODRKZzNz0gFLQVVfeXFMUFdYemRjM2JQeldKNHhxb2VwME1LYkRCSU1xMDg4TUtPRDZ6UncxbHRQOHRlVC1BQ3liNlMxdFJwSnp5UmJQWnFuaTZJ?oc=5",
       "title": "來台挺同志大遊行！首位出櫃女優椎名空「當眾上演女女吻」 - 三立新聞",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3MFN5dGFhcklvY1pEMENqR3dSckZ3Vm9GSXR5cUxKNlpJWGE0NlN3UDJXYXVjdWphUEhzMHZJeW5RODRKZzNz0gFLQVVfeXFMUFdYemRjM2JQeldKNHhxb2VwME1LYkRCSU1xMDg4TUtPRDZ6UncxbHRQOHRlVC1BQ3liNlMxdFJwSnp5UmJQWnFuaTZJ?oc=5",
-      "publishedAt": "2026-12-15T18:32:39.000Z",
+      "publishedAt": "2026-12-18T15:42:00.000Z",
       "sourceId": "gnews-zh-tw",
       "sourceName": "Google 新聞（繁體-綜合）"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMibkFVX3lxTE5WYTRkSmtKUVdnM1FsSnZROUZzY21FaWkzQ2Rod0ZVYzhPdmEydUdMT1J3cGp6TmdYcG9nOThkU2RQU3JldE5ybmRhb2txODJlNFhlYmhheHJ5VEhzU2pjbXZjWkdud0ltY1p0T1pn?oc=5",
-      "title": "Mapping Attacks on LGBTQ Rights in U.S. State Legislatures in 2026 - American Civil Liberties Union",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WYTRkSmtKUVdnM1FsSnZROUZzY21FaWkzQ2Rod0ZVYzhPdmEydUdMT1J3cGp6TmdYcG9nOThkU2RQU3JldE5ybmRhb2txODJlNFhlYmhheHJ5VEhzU2pjbXZjWkdud0ltY1p0T1pn?oc=5",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMid0FVX3lxTFBIWDlPQmFIVHJ6QlB2VEdFbnJkdTc1Q0VwaU5Oa3E0U0Rhc3NLSTBNZlpidlJSSEREenBpYmI2SEVSc1pIWnJiLUpEMHg1LUJ5ZGFwcWRhRjdGRHJDZDExMlZvRVhZbHFHekUzR2lqbmZlaXgzVXdV?oc=5",
+      "title": "Opinion | Hollywood’s Gay Awakening - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIWDlPQmFIVHJ6QlB2VEdFbnJkdTc1Q0VwaU5Oa3E0U0Rhc3NLSTBNZlpidlJSSEREenBpYmI2SEVSc1pIWnJiLUpEMHg1LUJ5ZGFwcWRhRjdGRHJDZDExMlZvRVhZbHFHekUzR2lqbmZlaXgzVXdV?oc=5",
+      "publishedAt": "2026-12-14T10:03:49.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2046,14 +2054,6 @@
       "title": "Ghana: Harsh anti-LGBTQ Bill should not become law - Türk - ohchr",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUh5VHpWaUNVRmE4ZmxqaVVvbUhGbzZpZUV4OWdGczF4aVRuRUFyVV9QMC1jWjJKaWJ0b1RDNEZyei03VmRzVWNKUi1CTUxMRHNiSFhKbmwwZzBHS2hMOVdhRWIwN0tEQkg0cFppeVBDY3dPVWRaUXN6dUxUT2dua1pUSzZCenVfS0h1YlFuZW5mYXl1ZDVsZl9GNnVWTXFjc3E0Yw?oc=5",
       "publishedAt": "2026-12-16T15:15:41.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMid0FVX3lxTFBIWDlPQmFIVHJ6QlB2VEdFbnJkdTc1Q0VwaU5Oa3E0U0Rhc3NLSTBNZlpidlJSSEREenBpYmI2SEVSc1pIWnJiLUpEMHg1LUJ5ZGFwcWRhRjdGRHJDZDExMlZvRVhZbHFHekUzR2lqbmZlaXgzVXdV?oc=5",
-      "title": "Opinion | Hollywood’s Gay Awakening - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIWDlPQmFIVHJ6QlB2VEdFbnJkdTc1Q0VwaU5Oa3E0U0Rhc3NLSTBNZlpidlJSSEREenBpYmI2SEVSc1pIWnJiLUpEMHg1LUJ5ZGFwcWRhRjdGRHJDZDExMlZvRVhZbHFHekUzR2lqbmZlaXgzVXdV?oc=5",
-      "publishedAt": "2026-12-14T10:03:49.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2070,6 +2070,14 @@
       "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls - SCOTUSblog",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRUJtemt4czZjZlpQaFowTU1CQUpPcGVWb0tLYmZqSEhLdkxoVDdXVUVKam02ZnNjMUVrdFZmbmkyNXR0dzQyY3M3cDJPdVl5VUhpZE5Nbm5fNVJDNUFMdVFmQ2tMVVdmT2tyczRfWGpwMk9QNDc3b1B6MENXV1dIc0dfeDYwT2VadW5KUjlTOUtFOEl0VGNHbFE4dTZvMDY3Z0MtQ2ZyVDQwUXh2RG80dFZHNW1xbGd3Q01JV3J1VW9lWTY1M2ZacnM3RDg?oc=5",
       "publishedAt": "2026-12-16T00:14:14.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1ExXzlxNU44bHBKMUhLQWRzU1BlOTRxSzhOU2tDRVkwUUNyaXhGbWNueEtFQl8tRmUtRklVN2M0dTJVRVhHTkNLVk44ZU5IYlRLSGtrQV9xd0pNNGtmaG1hMFBHOWZFTUZfZzZab0V1VHBPemFIcFZaZWNJT2s4R1c1clpycHBtZzBWN0lTYjJMQjQyaDJR?oc=5",
+      "title": "Montana Court Strikes Down Anti-Transgender Bathroom Ban - American Civil Liberties Union",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1ExXzlxNU44bHBKMUhLQWRzU1BlOTRxSzhOU2tDRVkwUUNyaXhGbWNueEtFQl8tRmUtRklVN2M0dTJVRVhHTkNLVk44ZU5IYlRLSGtrQV9xd0pNNGtmaG1hMFBHOWZFTUZfZzZab0V1VHBPemFIcFZaZWNJT2s4R1c1clpycHBtZzBWN0lTYjJMQjQyaDJR?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2106,10 +2114,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzI3UlRYVjFDNnZWeUJ3Tm4xcmQxTEJWRmdkVDhzVThjMXp4Y2JrbVVJb19tZUlHVzhzaEFEMWZiem9HRVhKWmtEQW1LM3FsNl9Bbm9maW9IOEp3YnotXzVseV9VbVBkVVl5V0xHb0pxZHFoMHpBbUM2Nk9RMUdHSEotSzR6WVRZSllWSkozSDh4eFp2NTZTTDhVenhnUUNnZ2RXQ0VCMkhZMWhya3NnOUs5VGVuVzJZY0pIYkJpRjRBM2VaZlE?oc=5",
-      "title": "Transgender social worker alleges Catholic Charities violated Michigan civil rights law - Michigan Advance",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzI3UlRYVjFDNnZWeUJ3Tm4xcmQxTEJWRmdkVDhzVThjMXp4Y2JrbVVJb19tZUlHVzhzaEFEMWZiem9HRVhKWmtEQW1LM3FsNl9Bbm9maW9IOEp3YnotXzVseV9VbVBkVVl5V0xHb0pxZHFoMHpBbUM2Nk9RMUdHSEotSzR6WVRZSllWSkozSDh4eFp2NTZTTDhVenhnUUNnZ2RXQ0VCMkhZMWhya3NnOUs5VGVuVzJZY0pIYkJpRjRBM2VaZlE?oc=5",
-      "publishedAt": "2026-12-16T21:56:37.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaldjLXNZNE8xeV9HQlhZTnl0OF82RXUwZERoYUlSeTlHUzkzUlJkSnJ3VDFadFkzRnlRZF83Mmt1NW9NWjRiM1dFcktTQXQ1bEVNRXEwbTRpbUR1T3UyX1FDNkxIRGlsbGpmZHRDVDBpY0VpSTlsRVFBa1Y3Wk9teHViNXZjdzk1R3RUU19mSmphM3JWV2t6ekhIWk5WMzlVbnRZQ0RkTVRpZw?oc=5",
+      "title": "The young New Yorkers building a new generation of queer parties - The Fader",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaldjLXNZNE8xeV9HQlhZTnl0OF82RXUwZERoYUlSeTlHUzkzUlJkSnJ3VDFadFkzRnlRZF83Mmt1NW9NWjRiM1dFcktTQXQ1bEVNRXEwbTRpbUR1T3UyX1FDNkxIRGlsbGpmZHRDVDBpY0VpSTlsRVFBa1Y3Wk9teHViNXZjdzk1R3RUU19mSmphM3JWV2t6ekhIWk5WMzlVbnRZQ0RkTVRpZw?oc=5",
+      "publishedAt": "2026-12-15T16:41:35.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2118,6 +2126,14 @@
       "title": "SU Hosts Fourth Annual Transgender Health Equity Symposium - Salisbury University",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY3JZcjEzRUYwVFNCUnhYZVVfeTcwZ0E3eXVLQzZGbkJfQzNFY2QtcVNzS2VJaXd3ajNfOWVaWHJTdTdQLXQ4TVE1VkdjbFIzMl94ZnRtM09QRGNlOFdyeXp0bXdxc2tId3BrS2dEOGdWV2JTejZYem9Mekp6LWhsVkJOYjZ0TGwwZjBuVWwzOHNxT2pBczE2VnJRSmtJQlBXRU5xOFczTktzbkZw?oc=5",
       "publishedAt": "2026-12-17T08:00:00.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzI3UlRYVjFDNnZWeUJ3Tm4xcmQxTEJWRmdkVDhzVThjMXp4Y2JrbVVJb19tZUlHVzhzaEFEMWZiem9HRVhKWmtEQW1LM3FsNl9Bbm9maW9IOEp3YnotXzVseV9VbVBkVVl5V0xHb0pxZHFoMHpBbUM2Nk9RMUdHSEotSzR6WVRZSllWSkozSDh4eFp2NTZTTDhVenhnUUNnZ2RXQ0VCMkhZMWhya3NnOUs5VGVuVzJZY0pIYkJpRjRBM2VaZlE?oc=5",
+      "title": "Transgender social worker alleges Catholic Charities violated Michigan civil rights law - Michigan Advance",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzI3UlRYVjFDNnZWeUJ3Tm4xcmQxTEJWRmdkVDhzVThjMXp4Y2JrbVVJb19tZUlHVzhzaEFEMWZiem9HRVhKWmtEQW1LM3FsNl9Bbm9maW9IOEp3YnotXzVseV9VbVBkVVl5V0xHb0pxZHFoMHpBbUM2Nk9RMUdHSEotSzR6WVRZSllWSkozSDh4eFp2NTZTTDhVenhnUUNnZ2RXQ0VCMkhZMWhya3NnOUs5VGVuVzJZY0pIYkJpRjRBM2VaZlE?oc=5",
+      "publishedAt": "2026-12-16T21:56:37.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2154,10 +2170,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiogFBVV95cUxQYm5rU09pRGM4Ymg4eU44R3k0RFd6dk93a0dGdDByX2I2QjBNaGxOSm1yTGZiVU9rYlB4M290Rl9PbFZOdXB2bUpRVjVOcXVnWlBpWEMzTnJMVEF0Q21jNkd6b0NxcC1sQU5VVDl0YWIxZmNwWDl6TVVBSEFSaC00REg1eEpEQzMtUUhibXRzR01xdkV2cDR5dW5fMnNNZWtZRlE?oc=5",
-      "title": "Holy Honesty: Nine Years After Coming Out as a Gay Priest - New Ways Ministry",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYm5rU09pRGM4Ymg4eU44R3k0RFd6dk93a0dGdDByX2I2QjBNaGxOSm1yTGZiVU9rYlB4M290Rl9PbFZOdXB2bUpRVjVOcXVnWlBpWEMzTnJMVEF0Q21jNkd6b0NxcC1sQU5VVDl0YWIxZmNwWDl6TVVBSEFSaC00REg1eEpEQzMtUUhibXRzR01xdkV2cDR5dW5fMnNNZWtZRlE?oc=5",
-      "publishedAt": "2026-12-17T09:04:16.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiygJBVV95cUxNZ3YwaU02bGtsYTNTM0NNMXBGVU9LNTAxWmZfUlVLWHJfeHJpYzBjTEIzV2pzZXNnTHA2WWZzdkw3ZDJwNDNfczB6OWtza1dNQ2g3aXJ5WDlvSHRsWGtHdEdSVE5FYUk2dUE5ZF9QZ2tPNXNONVdKTzRKaURGWnZTMkViU3pQUnVtNkx3bEpGbkw2WVhhRnk2dlgwOVEzcmRjM1RULU5nal8zQnBXdTlOMGhIVzcyYWRRUDZUdmJCNkxTN014RDMwYmhlb3huZkhmanpaczd4ME1MRDlmQTFCS0ZuMUYwQ1pWNjdnbE4zV3hxUWppbklteUFIY3dkenBNbWxNX0dmcXJDTW5jSlMzTi1zV3BxY1k5ai1YVHFFNWl5eFc4LXBCUUxDcDRqcnNiZVRIMEk3Xy1iaFJDV3lVUTkyeXRRd2YtU0E?oc=5",
+      "title": "Removal of 'transgender refugee' homeless camp at Seattle park expected to start Thursday - KOMO",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZ3YwaU02bGtsYTNTM0NNMXBGVU9LNTAxWmZfUlVLWHJfeHJpYzBjTEIzV2pzZXNnTHA2WWZzdkw3ZDJwNDNfczB6OWtza1dNQ2g3aXJ5WDlvSHRsWGtHdEdSVE5FYUk2dUE5ZF9QZ2tPNXNONVdKTzRKaURGWnZTMkViU3pQUnVtNkx3bEpGbkw2WVhhRnk2dlgwOVEzcmRjM1RULU5nal8zQnBXdTlOMGhIVzcyYWRRUDZUdmJCNkxTN014RDMwYmhlb3huZkhmanpaczd4ME1MRDlmQTFCS0ZuMUYwQ1pWNjdnbE4zV3hxUWppbklteUFIY3dkenBNbWxNX0dmcXJDTW5jSlMzTi1zV3BxY1k5ai1YVHFFNWl5eFc4LXBCUUxDcDRqcnNiZVRIMEk3Xy1iaFJDV3lVUTkyeXRRd2YtU0E?oc=5",
+      "publishedAt": "2026-12-16T23:53:41.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2166,14 +2182,6 @@
       "title": "Supreme Court rules against high school wrestler who didn’t want to compete against transgender athletes - Scripps News",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNi1vRUtLeHdZSWNZU0FwQ1NaS01VV21xZGp2R3pvSUVFNGNDdmdUN29mY2hSWFM2MXdQdjh5NUZoT3NKVUthTmZfRWctUDVoTEMzcFdxemRUUjJBVGVoRUNLQTd3cTI0d3lTSjZkYkJzVTVHVGZrZlAtaE5IbTR4UF9RZDhJZlI3dDEyT3dMODdnWUlfT09tbFhxOWVmWDM5Ulo1R2lhclQ0S3hDajZKbFBvWFhSZUttdy1reHp3NzI3bXVRN3RNck01cENJdXdrTkItQ1dCd1JrM2VFV2pwdmZ3TUxnbXFFOEE?oc=5",
       "publishedAt": "2026-12-16T17:45:15.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1ExXzlxNU44bHBKMUhLQWRzU1BlOTRxSzhOU2tDRVkwUUNyaXhGbWNueEtFQl8tRmUtRklVN2M0dTJVRVhHTkNLVk44ZU5IYlRLSGtrQV9xd0pNNGtmaG1hMFBHOWZFTUZfZzZab0V1VHBPemFIcFZaZWNJT2s4R1c1clpycHBtZzBWN0lTYjJMQjQyaDJR?oc=5",
-      "title": "Montana Court Strikes Down Anti-Transgender Bathroom Ban - American Civil Liberties Union",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1ExXzlxNU44bHBKMUhLQWRzU1BlOTRxSzhOU2tDRVkwUUNyaXhGbWNueEtFQl8tRmUtRklVN2M0dTJVRVhHTkNLVk44ZU5IYlRLSGtrQV9xd0pNNGtmaG1hMFBHOWZFTUZfZzZab0V1VHBPemFIcFZaZWNJT2s4R1c1clpycHBtZzBWN0lTYjJMQjQyaDJR?oc=5",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2194,18 +2202,18 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEdJcGRCRmRoaF9iSHJDYjU1ZHU3STI3UEgxTXh0Z2pWRFdBbFlfRnBybDNtM2tWaHc2bXpWNWdocDlBYldkZ0JNbTZlYVFNam9LT2ZNY1lWM0M0YmhBdC14LUlyQWZ6cW9FUXMzZFYyZzFqaW92Q3NEWTFZbjlkMENWVjZaNFVQZFVMTXVEdEtORWRSQnUxUkcxUHBheXhUR2VQN2Ffd09KbENsbEZqXzYyZGZuUTQwTndid3l2ZmJDLW5NWkZOVzNJRXAydlk?oc=5",
-      "title": "'Harry Potter' stars gather for premiere as small group of transgender rights activists protest - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEdJcGRCRmRoaF9iSHJDYjU1ZHU3STI3UEgxTXh0Z2pWRFdBbFlfRnBybDNtM2tWaHc2bXpWNWdocDlBYldkZ0JNbTZlYVFNam9LT2ZNY1lWM0M0YmhBdC14LUlyQWZ6cW9FUXMzZFYyZzFqaW92Q3NEWTFZbjlkMENWVjZaNFVQZFVMTXVEdEtORWRSQnUxUkcxUHBheXhUR2VQN2Ffd09KbENsbEZqXzYyZGZuUTQwTndid3l2ZmJDLW5NWkZOVzNJRXAydlk?oc=5",
-      "publishedAt": "2026-12-17T03:39:00.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMixgFBVV95cUxNajBrTGJLeEloTnFrcGkwS3VyRVRBMDZTM09DVEg1MWttSTZaNGZjY0lwTWwtLUwwT0pRUU0wNWEtVU5fV3p4UVNaV2JmeXBVM1ZXR3otWmg4TVZJMVl4S1lLX21wLThxRk1CTElsbmdZc25Jb1o0djIyQTVncEdVZk1ROXlPLXVFelRXemd0SXEwR3plV2xZSjBRa2pzMjB5a0EyOV96VlUyZUs2dlFHWTFqMlBxMmt2Z0VXRHhxZnY0OG5SR3c?oc=5",
       "title": "US Supreme Court denies female high school wrestler's bid to avoid transgender opponents - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajBrTGJLeEloTnFrcGkwS3VyRVRBMDZTM09DVEg1MWttSTZaNGZjY0lwTWwtLUwwT0pRUU0wNWEtVU5fV3p4UVNaV2JmeXBVM1ZXR3otWmg4TVZJMVl4S1lLX21wLThxRk1CTElsbmdZc25Jb1o0djIyQTVncEdVZk1ROXlPLXVFelRXemd0SXEwR3plV2xZSjBRa2pzMjB5a0EyOV96VlUyZUs2dlFHWTFqMlBxMmt2Z0VXRHhxZnY0OG5SR3c?oc=5",
       "publishedAt": "2026-12-16T00:26:41.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEdJcGRCRmRoaF9iSHJDYjU1ZHU3STI3UEgxTXh0Z2pWRFdBbFlfRnBybDNtM2tWaHc2bXpWNWdocDlBYldkZ0JNbTZlYVFNam9LT2ZNY1lWM0M0YmhBdC14LUlyQWZ6cW9FUXMzZFYyZzFqaW92Q3NEWTFZbjlkMENWVjZaNFVQZFVMTXVEdEtORWRSQnUxUkcxUHBheXhUR2VQN2Ffd09KbENsbEZqXzYyZGZuUTQwTndid3l2ZmJDLW5NWkZOVzNJRXAydlk?oc=5",
+      "title": "'Harry Potter' stars gather for premiere as small group of transgender rights activists protest - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEdJcGRCRmRoaF9iSHJDYjU1ZHU3STI3UEgxTXh0Z2pWRFdBbFlfRnBybDNtM2tWaHc2bXpWNWdocDlBYldkZ0JNbTZlYVFNam9LT2ZNY1lWM0M0YmhBdC14LUlyQWZ6cW9FUXMzZFYyZzFqaW92Q3NEWTFZbjlkMENWVjZaNFVQZFVMTXVEdEtORWRSQnUxUkcxUHBheXhUR2VQN2Ffd09KbENsbEZqXzYyZGZuUTQwTndid3l2ZmJDLW5NWkZOVzNJRXAydlk?oc=5",
+      "publishedAt": "2026-12-17T03:39:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2234,26 +2242,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiygJBVV95cUxNZ3YwaU02bGtsYTNTM0NNMXBGVU9LNTAxWmZfUlVLWHJfeHJpYzBjTEIzV2pzZXNnTHA2WWZzdkw3ZDJwNDNfczB6OWtza1dNQ2g3aXJ5WDlvSHRsWGtHdEdSVE5FYUk2dUE5ZF9QZ2tPNXNONVdKTzRKaURGWnZTMkViU3pQUnVtNkx3bEpGbkw2WVhhRnk2dlgwOVEzcmRjM1RULU5nal8zQnBXdTlOMGhIVzcyYWRRUDZUdmJCNkxTN014RDMwYmhlb3huZkhmanpaczd4ME1MRDlmQTFCS0ZuMUYwQ1pWNjdnbE4zV3hxUWppbklteUFIY3dkenBNbWxNX0dmcXJDTW5jSlMzTi1zV3BxY1k5ai1YVHFFNWl5eFc4LXBCUUxDcDRqcnNiZVRIMEk3Xy1iaFJDV3lVUTkyeXRRd2YtU0E?oc=5",
-      "title": "Removal of 'transgender refugee' homeless camp at Seattle park expected to start Thursday - KOMO",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZ3YwaU02bGtsYTNTM0NNMXBGVU9LNTAxWmZfUlVLWHJfeHJpYzBjTEIzV2pzZXNnTHA2WWZzdkw3ZDJwNDNfczB6OWtza1dNQ2g3aXJ5WDlvSHRsWGtHdEdSVE5FYUk2dUE5ZF9QZ2tPNXNONVdKTzRKaURGWnZTMkViU3pQUnVtNkx3bEpGbkw2WVhhRnk2dlgwOVEzcmRjM1RULU5nal8zQnBXdTlOMGhIVzcyYWRRUDZUdmJCNkxTN014RDMwYmhlb3huZkhmanpaczd4ME1MRDlmQTFCS0ZuMUYwQ1pWNjdnbE4zV3hxUWppbklteUFIY3dkenBNbWxNX0dmcXJDTW5jSlMzTi1zV3BxY1k5ai1YVHFFNWl5eFc4LXBCUUxDcDRqcnNiZVRIMEk3Xy1iaFJDV3lVUTkyeXRRd2YtU0E?oc=5",
-      "publishedAt": "2026-12-16T23:53:41.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMimgFBVV95cUxQamROcEZaVUUwVEluT2wwdzBfQjA0VTVUeUFoU3BvRW9UZUVvMzd2MmRDTnh5cmRGQXhXRnZUdXN1bnQ2R3I4dk9sZ2dlU1hrTTk4bmd3NFhDZFNISVU5NG1CbUlzM0dwQjJoUmJtRWNvNjB5YmVUTTBpakJXREFuV0FzMXR6TVZBdy1jSFA1WHVlbFp4djlZd0tR?oc=5",
       "title": "My mother hired a private investigator to prove I was gay - LGBTQ Nation",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamROcEZaVUUwVEluT2wwdzBfQjA0VTVUeUFoU3BvRW9UZUVvMzd2MmRDTnh5cmRGQXhXRnZUdXN1bnQ2R3I4dk9sZ2dlU1hrTTk4bmd3NFhDZFNISVU5NG1CbUlzM0dwQjJoUmJtRWNvNjB5YmVUTTBpakJXREFuV0FzMXR6TVZBdy1jSFA1WHVlbFp4djlZd0tR?oc=5",
       "publishedAt": "2026-12-19T16:00:00.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGZvM19NZ05Ic2xIdnk3cjN5c01wR0t0TUNJYngtZ29sNGhTcUZDZW9nRjlfNG1RN3JuTEFZdW0yRVBBendjWjRKMS1EVURiNTNOdkxodDU3X2hOeEN6c25HNnkyM005M1pITjZEekN3NXRJemJ0WndHdGxTZGZsT1R3?oc=5",
-      "title": "Protesters Crash London’s ‘Harry Potter’ TV Premiere: “Transgender Blood on Your Hands” - Them",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGZvM19NZ05Ic2xIdnk3cjN5c01wR0t0TUNJYngtZ29sNGhTcUZDZW9nRjlfNG1RN3JuTEFZdW0yRVBBendjWjRKMS1EVURiNTNOdkxodDU3X2hOeEN6c25HNnkyM005M1pITjZEekN3NXRJemJ0WndHdGxTZGZsT1R3?oc=5",
-      "publishedAt": "2026-12-16T19:44:26.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2266,6 +2258,14 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBxMndzVmlubFdrWXhpMTJXYTlGdmFJMXNIMWxGb0NlU3NMbGNvSFJwck5sdUNwSktoTmVZUzJrWXpYd0hwRjBtaldNdzl0VG5rZW13a1E0dnladXlPaHhsMmlJSlllQmVNU2ZqOXNTZkpXVm1FZUZsaktmUUpBTEJkM25yXzdDWTBubWQxQWwzeWtyUHFUVHhvMmFkdXM?oc=5",
+      "title": "Queer Artists Are Rejecting Israel’s Pinkwashing — and Facing Backlash - Truthout",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBxMndzVmlubFdrWXhpMTJXYTlGdmFJMXNIMWxGb0NlU3NMbGNvSFJwck5sdUNwSktoTmVZUzJrWXpYd0hwRjBtaldNdzl0VG5rZW13a1E0dnladXlPaHhsMmlJSlllQmVNU2ZqOXNTZkpXVm1FZUZsaktmUUpBTEJkM25yXzdDWTBubWQxQWwzeWtyUHFUVHhvMmFkdXM?oc=5",
+      "publishedAt": "2026-12-19T14:36:37.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW1wSUp4V01Ua0s0WGltcmIydmxBRkduck5iazAtcWdzUm5YR2p6OW8yazlQaHZEQWpUS1RyWjFXR2tsXzJkOThFRTBaOFktcDlQSVRMQ05TOFFFTGFkb0tIbDc5b210dHVFVkVUbElOaUdOTHk0ZEtQWDdleS1iclB1V0dWX0huYkFxNmhtZGJyWFc4OThuNWN5TEx1V2NmVk53?oc=5",
       "title": "My mother hired a private investigator to prove I was gay - Washington Blade",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW1wSUp4V01Ua0s0WGltcmIydmxBRkduck5iazAtcWdzUm5YR2p6OW8yazlQaHZEQWpUS1RyWjFXR2tsXzJkOThFRTBaOFktcDlQSVRMQ05TOFFFTGFkb0tIbDc5b210dHVFVkVUbElOaUdOTHk0ZEtQWDdleS1iclB1V0dWX0huYkFxNmhtZGJyWFc4OThuNWN5TEx1V2NmVk53?oc=5",
@@ -2274,10 +2274,18 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMic0FVX3lxTE15UXJmWDJpSjY0ZV9ZbkFaQ3R4Vk81VzZDcHl1MzBhUHpScVBfQkVxUU5MYi13VzI3cHNFbHR6T3V4cDZBYThxLV8xbVVvUl85Y2FUdkhaV2E1SUJKNmtkRkVPNVlVQlFPLTVWZ21OWG5qd2M?oc=5",
-      "title": "Dutch prime minister Rob Jetten wants other gay couples to see they can be dads, too - Advocate.com",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15UXJmWDJpSjY0ZV9ZbkFaQ3R4Vk81VzZDcHl1MzBhUHpScVBfQkVxUU5MYi13VzI3cHNFbHR6T3V4cDZBYThxLV8xbVVvUl85Y2FUdkhaV2E1SUJKNmtkRkVPNVlVQlFPLTVWZ21OWG5qd2M?oc=5",
-      "publishedAt": "2026-12-16T20:59:34.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jenRfbkhhbU1KSVF5OU45R3FVamgzUTgtdWZ3MDljdElZZnpmMFFsbk04anZrZjd5SW55aVV2ekZrY3pKcXgxamNoejl1dDdadHpDZnJLajFja0k?oc=5",
+      "title": "Beloved queer bar closes amid ongoing financial woes - The 51st",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jenRfbkhhbU1KSVF5OU45R3FVamgzUTgtdWZ3MDljdElZZnpmMFFsbk04anZrZjd5SW55aVV2ekZrY3pKcXgxamNoejl1dDdadHpDZnJLajFja0k?oc=5",
+      "publishedAt": "2026-12-16T20:49:24.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
+      "title": "US judge says transgender troops can't be forced to serve in their 'birth sex' - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
+      "publishedAt": "2026-12-17T18:54:03.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2306,14 +2314,6 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jenRfbkhhbU1KSVF5OU45R3FVamgzUTgtdWZ3MDljdElZZnpmMFFsbk04anZrZjd5SW55aVV2ekZrY3pKcXgxamNoejl1dDdadHpDZnJLajFja0k?oc=5",
-      "title": "Beloved queer bar closes amid ongoing financial woes - The 51st",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jenRfbkhhbU1KSVF5OU45R3FVamgzUTgtdWZ3MDljdElZZnpmMFFsbk04anZrZjd5SW55aVV2ekZrY3pKcXgxamNoejl1dDdadHpDZnJLajFja0k?oc=5",
-      "publishedAt": "2026-12-16T20:49:24.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2xFeVdXSzJiSTZEOC1VOXkwSThnQlp0bVhoay1IMDNqYlNuSmtoR3Q5TDlmQUZrR3g4VnJWVFhYbGJlVV9mS0R6bjJ3UUt6ZGZMTkhvbTFkVUp2LUl5OXRySDJDNzNLSzh2aWNaYXFhLWVqUWtjaF9kQk1NV2NZbVdEVmYxOHE1eHQ3Yll0c0cweGJMUzRSUUs0YTNfMXNQeGJnOHpzRFBnWVphSVBDay1hY1dGb1BmbjRVTldEQmFFQ2s2RVJkemt1WXI1OTVMU3c?oc=5",
       "title": "Federal judge blasts Pentagon for continued restrictions on transgender service members - Politico",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2xFeVdXSzJiSTZEOC1VOXkwSThnQlp0bVhoay1IMDNqYlNuSmtoR3Q5TDlmQUZrR3g4VnJWVFhYbGJlVV9mS0R6bjJ3UUt6ZGZMTkhvbTFkVUp2LUl5OXRySDJDNzNLSzh2aWNaYXFhLWVqUWtjaF9kQk1NV2NZbVdEVmYxOHE1eHQ3Yll0c0cweGJMUzRSUUs0YTNfMXNQeGJnOHpzRFBnWVphSVBDay1hY1dGb1BmbjRVTldEQmFFQ2s2RVJkemt1WXI1OTVMU3c?oc=5",
@@ -2330,10 +2330,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaldjLXNZNE8xeV9HQlhZTnl0OF82RXUwZERoYUlSeTlHUzkzUlJkSnJ3VDFadFkzRnlRZF83Mmt1NW9NWjRiM1dFcktTQXQ1bEVNRXEwbTRpbUR1T3UyX1FDNkxIRGlsbGpmZHRDVDBpY0VpSTlsRVFBa1Y3Wk9teHViNXZjdzk1R3RUU19mSmphM3JWV2t6ekhIWk5WMzlVbnRZQ0RkTVRpZw?oc=5",
-      "title": "The young New Yorkers building a new generation of queer parties - The Fader",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaldjLXNZNE8xeV9HQlhZTnl0OF82RXUwZERoYUlSeTlHUzkzUlJkSnJ3VDFadFkzRnlRZF83Mmt1NW9NWjRiM1dFcktTQXQ1bEVNRXEwbTRpbUR1T3UyX1FDNkxIRGlsbGpmZHRDVDBpY0VpSTlsRVFBa1Y3Wk9teHViNXZjdzk1R3RUU19mSmphM3JWV2t6ekhIWk5WMzlVbnRZQ0RkTVRpZw?oc=5",
-      "publishedAt": "2026-12-15T16:41:35.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMic0FVX3lxTE15UXJmWDJpSjY0ZV9ZbkFaQ3R4Vk81VzZDcHl1MzBhUHpScVBfQkVxUU5MYi13VzI3cHNFbHR6T3V4cDZBYThxLV8xbVVvUl85Y2FUdkhaV2E1SUJKNmtkRkVPNVlVQlFPLTVWZ21OWG5qd2M?oc=5",
+      "title": "Dutch prime minister Rob Jetten wants other gay couples to see they can be dads, too - Advocate.com",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15UXJmWDJpSjY0ZV9ZbkFaQ3R4Vk81VzZDcHl1MzBhUHpScVBfQkVxUU5MYi13VzI3cHNFbHR6T3V4cDZBYThxLV8xbVVvUl85Y2FUdkhaV2E1SUJKNmtkRkVPNVlVQlFPLTVWZ21OWG5qd2M?oc=5",
+      "publishedAt": "2026-12-16T20:59:34.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2342,6 +2342,14 @@
       "title": "Transgender teacher got $3M in beating that sent L.A. County deputy to prison - KTLA",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFFVRllVZVVxUHBrVElSM19GXzRvSFRvdjl4dUVCRG1LcGFGOXFlMjU1aVBJTDR3X3FkcVcxSU0xZGZ5aDRXcVQ3TmtRaHR0ZW1nQ0RnUjFkdFJKVHl4UjVrbE1wN3ZmVW1mS19jX3lCNkxXQW1iWjFjaHJtdTNQMmIwY0VMNVhHVk1rdWxxejFPbkl4WDZHNtIBngFBVV95cUxOWGctZ2pMZGJXTnJQYUFiQlVLbmliX1BnV1V2MXlwZ3ZKSnZLVXg5QTV6cFd1Ulg0M0swLWdhZWFTdzEwTzZ4eU9UMHMyZjFQSVdsbVI5RVFlUVR0ODEzNUpPbmc5MlJ2QW9GYnVaSldmRGZuUG1zRGdxcHE3TkFpTGhGdUxDZ1gzaEh1TUlBX2RiWVgxWThpR0lWUzBSUQ?oc=5",
       "publishedAt": "2026-12-14T01:52:39.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXX1FEalpBR243a3BZQW9BUTJscjlPTmVPZXZXMDBCZkRMZnY3OVZmUzZQT3gtQnZMSUIydl9rc2ZLdDdxMnpkQXZPUQ?oc=5",
+      "title": "Turkey must free activists, journalist held in anti-LGBTQ raids: HRW - AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXX1FEalpBR243a3BZQW9BUTJscjlPTmVPZXZXMDBCZkRMZnY3OVZmUzZQT3gtQnZMSUIydl9rc2ZLdDdxMnpkQXZPUQ?oc=5",
+      "publishedAt": "2026-12-20T01:56:08.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2362,10 +2370,26 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
-      "title": "US judge says transgender troops can't be forced to serve in their 'birth sex' - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
-      "publishedAt": "2026-12-17T18:54:03.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWNlNFdLRjBHNlI4RW5xYWdlLTc0VkRlVVYtSXMxeXJ1V0tURXlkQjB0WXltcUpwM1lfUFNhQUJXVmZCSGJNOU85dU92bkNxYUFMekxmWjVOZnh2d1ZjUGd2d1VjaVFpOXlvV0ZGT2tJNkpsSUlvMlk2MXlxVWw1WHhCN255YmVqYzJLSGItZkZ4Mkg0c3gwVzQtTll4X05NME1HN0ZXZEhDVVhwejFsZWIzNWcwdXFjY1c2YUZ0VHN6UQ?oc=5",
+      "title": "Losing As You Are: the shared responsibility of sustaining inclusive queer spaces - Washington Blade",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWNlNFdLRjBHNlI4RW5xYWdlLTc0VkRlVVYtSXMxeXJ1V0tURXlkQjB0WXltcUpwM1lfUFNhQUJXVmZCSGJNOU85dU92bkNxYUFMekxmWjVOZnh2d1ZjUGd2d1VjaVFpOXlvV0ZGT2tJNkpsSUlvMlk2MXlxVWw1WHhCN255YmVqYzJLSGItZkZ4Mkg0c3gwVzQtTll4X05NME1HN0ZXZEhDVVhwejFsZWIzNWcwdXFjY1c2YUZ0VHN6UQ?oc=5",
+      "publishedAt": "2026-12-18T22:26:20.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0RTTlNGRm1kRG9HTlRFbEV0VXVEQmZzeTJLZHd1YXNDOXJTV2ZyLW5udlVpcFJSNzBqSVBucDg0WTdfUjBrMG1iYWdaY1kwX1B5Q1pleGhPdTJoNmE1bWJUYmhQZ2JWVExoc3lNREl5ckg3OV9tbEdnRjd3UHQ2YmVVWWFseEpMM3dZNExnMktFbzFISDM2dzd2M3dnSkxfMDg1R3NB?oc=5",
+      "title": "Who’s Afraid of Sex (Changes)?: The Failure of Queer Community - Sites@Duke Express",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0RTTlNGRm1kRG9HTlRFbEV0VXVEQmZzeTJLZHd1YXNDOXJTV2ZyLW5udlVpcFJSNzBqSVBucDg0WTdfUjBrMG1iYWdaY1kwX1B5Q1pleGhPdTJoNmE1bWJUYmhQZ2JWVExoc3lNREl5ckg3OV9tbEdnRjd3UHQ2YmVVWWFseEpMM3dZNExnMktFbzFISDM2dzd2M3dnSkxfMDg1R3NB?oc=5",
+      "publishedAt": "2026-12-19T19:15:17.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMidkFVX3lxTFB0cU53UGR3NnA3Y2ttaDdwVnJkRHk2N1VMMExMXzVmeWNzZ1p0MmIyUG93RDFVZC1uajJjbkJMTy0yVnhYN09CZER5d0FaWG5yNG1vdXVEcF9RcU9vbmh0N2VURjgtNmhUWnI5b1R5ZUpmSXdfdWc?oc=5",
+      "title": "Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’ - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0cU53UGR3NnA3Y2ttaDdwVnJkRHk2N1VMMExMXzVmeWNzZ1p0MmIyUG93RDFVZC1uajJjbkJMTy0yVnhYN09CZER5d0FaWG5yNG1vdXVEcF9RcU9vbmh0N2VURjgtNmhUWnI5b1R5ZUpmSXdfdWc?oc=5",
+      "publishedAt": "2026-12-19T16:50:46.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2394,18 +2418,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWNlNFdLRjBHNlI4RW5xYWdlLTc0VkRlVVYtSXMxeXJ1V0tURXlkQjB0WXltcUpwM1lfUFNhQUJXVmZCSGJNOU85dU92bkNxYUFMekxmWjVOZnh2d1ZjUGd2d1VjaVFpOXlvV0ZGT2tJNkpsSUlvMlk2MXlxVWw1WHhCN255YmVqYzJLSGItZkZ4Mkg0c3gwVzQtTll4X05NME1HN0ZXZEhDVVhwejFsZWIzNWcwdXFjY1c2YUZ0VHN6UQ?oc=5",
-      "title": "Losing As You Are: the shared responsibility of sustaining inclusive queer spaces - Washington Blade",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTWNlNFdLRjBHNlI4RW5xYWdlLTc0VkRlVVYtSXMxeXJ1V0tURXlkQjB0WXltcUpwM1lfUFNhQUJXVmZCSGJNOU85dU92bkNxYUFMekxmWjVOZnh2d1ZjUGd2d1VjaVFpOXlvV0ZGT2tJNkpsSUlvMlk2MXlxVWw1WHhCN255YmVqYzJLSGItZkZ4Mkg0c3gwVzQtTll4X05NME1HN0ZXZEhDVVhwejFsZWIzNWcwdXFjY1c2YUZ0VHN6UQ?oc=5",
-      "publishedAt": "2026-12-18T22:26:20.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBxMndzVmlubFdrWXhpMTJXYTlGdmFJMXNIMWxGb0NlU3NMbGNvSFJwck5sdUNwSktoTmVZUzJrWXpYd0hwRjBtaldNdzl0VG5rZW13a1E0dnladXlPaHhsMmlJSlllQmVNU2ZqOXNTZkpXVm1FZUZsaktmUUpBTEJkM25yXzdDWTBubWQxQWwzeWtyUHFUVHhvMmFkdXM?oc=5",
-      "title": "Queer Artists Are Rejecting Israel’s Pinkwashing — and Facing Backlash - Truthout",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBxMndzVmlubFdrWXhpMTJXYTlGdmFJMXNIMWxGb0NlU3NMbGNvSFJwck5sdUNwSktoTmVZUzJrWXpYd0hwRjBtaldNdzl0VG5rZW13a1E0dnladXlPaHhsMmlJSlllQmVNU2ZqOXNTZkpXVm1FZUZsaktmUUpBTEJkM25yXzdDWTBubWQxQWwzeWtyUHFUVHhvMmFkdXM?oc=5",
-      "publishedAt": "2026-12-19T14:37:34.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0d1UlhmalRzQWVCaC1VS1RDQlFUWlRjUnlHTVV5R1ZpTXhqcmJQX1g3MXZtZmFmbDlrU2E5RjJuNEVpXzhpeUJCZXdzVlM4V3pjcGs4cnBhWnQzZkdiSTNWWmF0b0d5dGJjUFYxRUxaTVpKLUdTbldNaDd5ZzktckpCUHp3T2lGZlVJYm92SFFnNVhTU29TanJjWVRIVHpjS1NMcUowMVozSHJ1M2JJTjNXVENNVGlkY3RvYjlHSDRJZw?oc=5",
+      "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth - PBS",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0d1UlhmalRzQWVCaC1VS1RDQlFUWlRjUnlHTVV5R1ZpTXhqcmJQX1g3MXZtZmFmbDlrU2E5RjJuNEVpXzhpeUJCZXdzVlM4V3pjcGs4cnBhWnQzZkdiSTNWWmF0b0d5dGJjUFYxRUxaTVpKLUdTbldNaDd5ZzktckpCUHp3T2lGZlVJYm92SFFnNVhTU29TanJjWVRIVHpjS1NMcUowMVozSHJ1M2JJTjNXVENNVGlkY3RvYjlHSDRJZw?oc=5",
+      "publishedAt": "2026-12-19T22:46:45.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2418,10 +2434,26 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkJrT0J3elNfRnQ3MzhiZWRNQ0V2WEhvc21nV1ZrV2s3RV9RLWhNNVZMaDlRamczaHg3VThkTkM2Z3Izbi1wY0lvQ1JuZWpzSkcteHQ5dWpoSkJqTzZ1NjlZSThJUmEzbEpnN1NHVjlCRDhoRlZNc2h0VmkxaV83OUFJLWRzRWtPeWRKUjhtNGdSdU00cUdsMW54QU95aHl2R1puWjJuYUJKMDBSSVdF?oc=5",
+      "title": "Up Close: NJ State Police to get first female, openly gay superintendent - ABC7 New York",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkJrT0J3elNfRnQ3MzhiZWRNQ0V2WEhvc21nV1ZrV2s3RV9RLWhNNVZMaDlRamczaHg3VThkTkM2Z3Izbi1wY0lvQ1JuZWpzSkcteHQ5dWpoSkJqTzZ1NjlZSThJUmEzbEpnN1NHVjlCRDhoRlZNc2h0VmkxaV83OUFJLWRzRWtPeWRKUjhtNGdSdU00cUdsMW54QU95aHl2R1puWjJuYUJKMDBSSVdF?oc=5",
+      "publishedAt": "2026-12-19T19:11:10.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMipxBBVV95cUxOWkF2NFo4QXdkRVdfajM1MEw2aG9zWVdCRmczVXRqUmhIY2Zrd1VYUTU3UUJIVzd6cll4S3ZhQ2J5TURFdFFINVNWTEpPbzVLcTlBdzFLT0ZOdHk5azVhbTM4enFoSko4c2lHSlhQSWpXcUt1MUZWY0w1X1dZLWxrcVNOdmJMVGRLUkxoVGx4d3dQR2hkVEpPcnQyZ0tFa3FzRGJ4MjBlaTF2OXZ2eFl1Tkw1cnpiYlhELVpuOUNtUU9FeDh0UjlVVlRqN0FBNG5Hb1FHSmstQzZ5R1E4RTAzcmZUOWJEajluN21qMV9QN3dmVXRuckNsZ0F6M1VLVEhPS1hXcEUzYjctUzBuRFNfRU0xY1djbktucVp1LVAwOG1PdC1ULVREdm5TNFBRa3REV0dyRFh4dnZJWVlsTVk4eV9KbTJsZ2xaZEVodGxrMzNVX3k0dUlqRVRxVkVJX3J0N1kxWHNIV0N2SlhVNWkwWFVyWEtzS3lCS0t6Vk1JczdEWXllN1F1V2VVZncyYnNFSUhRU21Ld2hjMDUweHE5OEVFZnBJb1lIZGlLbXItYkRhdmhPSWMtZWRQRUgtbTJzd1oyWnVpemVIdEFKNjZNdEJiMG9RV0IyTlBLQXZ0MV91QWtFZVNXZ3JnTmduckp4MXV3aUFSSmt0TEdETlBpQk5JT3NYSFJpa0szNHZmRHROOVh4bHMtLTNQcWJhYkYyU216a0p4V3Z1NVVEZjQ4OThJSUFjUHB2ZU9QeHhWNjZKZThSVmxEMzFPcndDY2JiNlB6cVZtMW5jX1dDU3lGVXJJalpFNGNJQ1dRdEpWQ0hoYXd5ZkdfUWVrcDlaZ19uT2RfSnRFbkx2Qnc0bWRHQU5lMWNaeUtmOWo5R19sRllfTG82VEdBeVNOdkFzZUtDdXpSS2M0NHF3NXRweDc0OG5MRm5VSG5rRkdQdTlwMTVNNVp5dFJoUW9VaFh0b2NHUmJwUEttUVhDQ2VpbjZjNXpnREFKQlhCcnhOc0stcFB3QnctTjdYSTR0d1B1NUlUS1lDcU5rUHZDczZCWVQtblNYZTNNaFhuNEIwLWdqZl83MDZ6Q0wxLWdGZnUwekQ3bURPSlA3UEg2al9TWUY0eUxqaVJfVG9nWHdTVHhWR2xjSnVxcUg1NTF2RzRYZTJURjB0c21Jd3BHa3dqRmNUeGxrMmlrWTJTYmlKZW51NDNuaDZCeHNvOTlaUUI3QWQtdVJqdWduaDg1d2FhMF9xWVNtNjgzOVk4WXFZS1VyV2xPM3p2Q3JfLVVpeHR1ZFd2dTAwSTlUSE5UdzAwOFoxMXNWZWtOMWhLSXQxLUhFWEFrRmk1T1o5bXZ6b0kxWllfS3NnZzJrWVZiUnBtVGYxMUxGaUlRYUZNSXFiN1Y1Wlp5aGpkNXFGZjcyZl9MbGdKTHZvand3WmEtZEp0Y2Y4UUlsWGpQZ1NWOWUzLThfS21yeTl3Sm1zdFBSaFVVUG44U2ZINDJLdkpUckY1N2xOcDhRQTNySmlTMk1nQWxzU19yUnVVYnFHRG8za0pSaVljdlgxSlRQaFBoMi1kd3hUV1pvRTRMTzlKNWROLXZmU1Q3b0ZsQTZUSzJ0QUt4QVJjNnpUMC0xMk82dnF1V3BqaWU3OTZhS0E1NlUtMFN0VnFneWNYWjR5UFUtSWlMSjBHeHVFekE3RjRTakROclhNLW0zcGZCLURNRDBfWlk3Nk1ldVh1RDdaZ1lmZW1nbWFOcktvcFZyTW8wVk1FYnl4R1NpZXB0QkR4M2FOQnBqd1cySjROWWFPd2dBSW5EclNxd0F1TGRhdmRpT1FRZjZpMFNnbVFVQVRZYjRlZDZmR2paRkE3dXpVRF9nenYwY2tzTmNzUEowaXZ5UW9RSlpJSTNrdi0tcUJUSndQVXhaUzJXQTBYVnJHTjhUN2pNUEVHZXF4eFVXMzhramFEOU8ybVVaajhzcnZqaHhISTRhc3VvUnozZ1RDTmhpZmZFd2xJb3FxUE9aaFVWVkEyLUNhd3pidms2WnRKN05lZlRVQU9TVFNzQVY0WGtwMU10ZDI3aHk4R2pRV0pveGI4N3ZpUkdaVlRiUVNNcVh0aEFnTnNubXZyaTlreXBUZmM3bWtMdThnSzZTc0I2V2xVb1FCbmVMSzdmNkpqTjdScXNYMTZORTE1R0tmdzJ3UWNlbzF2WmwyYXdGMVVsSldvUjN5bmNCUVlhVGpDSDNmeHVLY3pwTkM2dzBPdDR6VGhfZGtXUmJha2p0V0dhRW5mS1FGVHc5bjZvUUlxNFNXQjItbkRiRmtvdmwxemx2OHZmQjBtcWk3QWk4dm4yNGhTTG90V0tYcG5xenYyaDBEVzFZdF8tTnRFN3R3YmNzcjlyaGFjRVJiV0N2WDI3MHdLWWhHUGtZR3lEdG9FUTNnOHJnX1l6NkZtT0RwZHh3MjBPOHJhUUZEMW1kSVRtSk5ubHJiejI5WnJSY1d5bkNfZmdObTNyNW9zbDljWXVHVDR6eHp0d0RaZGU0UW5FSVRYbm9SZjdqSm56SEtzeWhLb2xNbDZOSW9CbUgtS1dJcUV5MkEzSWxnczItcXRqSVZWcm45WWFGd1JNN040NklsNG52aUVvNmxfT2puaWVIcTg0NmZUMUNPTnJkNDhOZTk0LVJ6Zjd0N01yaUZ5Sm5mdnNRRlI5eFBGakkwaVE0TkhsYUpTb2hCbVRkRmIySFQ0QVplY04zRWs1bjN4c3VQeU1LNmdwSGVPeUlVQ3VaeXVoR05jd1Juc2V1Yw?oc=5",
       "title": "2 women sentenced to life without parole for murder of transgender man Sam Nordquist - ABC7 Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMipxBBVV95cUxOWkF2NFo4QXdkRVdfajM1MEw2aG9zWVdCRmczVXRqUmhIY2Zrd1VYUTU3UUJIVzd6cll4S3ZhQ2J5TURFdFFINVNWTEpPbzVLcTlBdzFLT0ZOdHk5azVhbTM4enFoSko4c2lHSlhQSWpXcUt1MUZWY0w1X1dZLWxrcVNOdmJMVGRLUkxoVGx4d3dQR2hkVEpPcnQyZ0tFa3FzRGJ4MjBlaTF2OXZ2eFl1Tkw1cnpiYlhELVpuOUNtUU9FeDh0UjlVVlRqN0FBNG5Hb1FHSmstQzZ5R1E4RTAzcmZUOWJEajluN21qMV9QN3dmVXRuckNsZ0F6M1VLVEhPS1hXcEUzYjctUzBuRFNfRU0xY1djbktucVp1LVAwOG1PdC1ULVREdm5TNFBRa3REV0dyRFh4dnZJWVlsTVk4eV9KbTJsZ2xaZEVodGxrMzNVX3k0dUlqRVRxVkVJX3J0N1kxWHNIV0N2SlhVNWkwWFVyWEtzS3lCS0t6Vk1JczdEWXllN1F1V2VVZncyYnNFSUhRU21Ld2hjMDUweHE5OEVFZnBJb1lIZGlLbXItYkRhdmhPSWMtZWRQRUgtbTJzd1oyWnVpemVIdEFKNjZNdEJiMG9RV0IyTlBLQXZ0MV91QWtFZVNXZ3JnTmduckp4MXV3aUFSSmt0TEdETlBpQk5JT3NYSFJpa0szNHZmRHROOVh4bHMtLTNQcWJhYkYyU216a0p4V3Z1NVVEZjQ4OThJSUFjUHB2ZU9QeHhWNjZKZThSVmxEMzFPcndDY2JiNlB6cVZtMW5jX1dDU3lGVXJJalpFNGNJQ1dRdEpWQ0hoYXd5ZkdfUWVrcDlaZ19uT2RfSnRFbkx2Qnc0bWRHQU5lMWNaeUtmOWo5R19sRllfTG82VEdBeVNOdkFzZUtDdXpSS2M0NHF3NXRweDc0OG5MRm5VSG5rRkdQdTlwMTVNNVp5dFJoUW9VaFh0b2NHUmJwUEttUVhDQ2VpbjZjNXpnREFKQlhCcnhOc0stcFB3QnctTjdYSTR0d1B1NUlUS1lDcU5rUHZDczZCWVQtblNYZTNNaFhuNEIwLWdqZl83MDZ6Q0wxLWdGZnUwekQ3bURPSlA3UEg2al9TWUY0eUxqaVJfVG9nWHdTVHhWR2xjSnVxcUg1NTF2RzRYZTJURjB0c21Jd3BHa3dqRmNUeGxrMmlrWTJTYmlKZW51NDNuaDZCeHNvOTlaUUI3QWQtdVJqdWduaDg1d2FhMF9xWVNtNjgzOVk4WXFZS1VyV2xPM3p2Q3JfLVVpeHR1ZFd2dTAwSTlUSE5UdzAwOFoxMXNWZWtOMWhLSXQxLUhFWEFrRmk1T1o5bXZ6b0kxWllfS3NnZzJrWVZiUnBtVGYxMUxGaUlRYUZNSXFiN1Y1Wlp5aGpkNXFGZjcyZl9MbGdKTHZvand3WmEtZEp0Y2Y4UUlsWGpQZ1NWOWUzLThfS21yeTl3Sm1zdFBSaFVVUG44U2ZINDJLdkpUckY1N2xOcDhRQTNySmlTMk1nQWxzU19yUnVVYnFHRG8za0pSaVljdlgxSlRQaFBoMi1kd3hUV1pvRTRMTzlKNWROLXZmU1Q3b0ZsQTZUSzJ0QUt4QVJjNnpUMC0xMk82dnF1V3BqaWU3OTZhS0E1NlUtMFN0VnFneWNYWjR5UFUtSWlMSjBHeHVFekE3RjRTakROclhNLW0zcGZCLURNRDBfWlk3Nk1ldVh1RDdaZ1lmZW1nbWFOcktvcFZyTW8wVk1FYnl4R1NpZXB0QkR4M2FOQnBqd1cySjROWWFPd2dBSW5EclNxd0F1TGRhdmRpT1FRZjZpMFNnbVFVQVRZYjRlZDZmR2paRkE3dXpVRF9nenYwY2tzTmNzUEowaXZ5UW9RSlpJSTNrdi0tcUJUSndQVXhaUzJXQTBYVnJHTjhUN2pNUEVHZXF4eFVXMzhramFEOU8ybVVaajhzcnZqaHhISTRhc3VvUnozZ1RDTmhpZmZFd2xJb3FxUE9aaFVWVkEyLUNhd3pidms2WnRKN05lZlRVQU9TVFNzQVY0WGtwMU10ZDI3aHk4R2pRV0pveGI4N3ZpUkdaVlRiUVNNcVh0aEFnTnNubXZyaTlreXBUZmM3bWtMdThnSzZTc0I2V2xVb1FCbmVMSzdmNkpqTjdScXNYMTZORTE1R0tmdzJ3UWNlbzF2WmwyYXdGMVVsSldvUjN5bmNCUVlhVGpDSDNmeHVLY3pwTkM2dzBPdDR6VGhfZGtXUmJha2p0V0dhRW5mS1FGVHc5bjZvUUlxNFNXQjItbkRiRmtvdmwxemx2OHZmQjBtcWk3QWk4dm4yNGhTTG90V0tYcG5xenYyaDBEVzFZdF8tTnRFN3R3YmNzcjlyaGFjRVJiV0N2WDI3MHdLWWhHUGtZR3lEdG9FUTNnOHJnX1l6NkZtT0RwZHh3MjBPOHJhUUZEMW1kSVRtSk5ubHJiejI5WnJSY1d5bkNfZmdObTNyNW9zbDljWXVHVDR6eHp0d0RaZGU0UW5FSVRYbm9SZjdqSm56SEtzeWhLb2xNbDZOSW9CbUgtS1dJcUV5MkEzSWxnczItcXRqSVZWcm45WWFGd1JNN040NklsNG52aUVvNmxfT2puaWVIcTg0NmZUMUNPTnJkNDhOZTk0LVJ6Zjd0N01yaUZ5Sm5mdnNRRlI5eFBGakkwaVE0TkhsYUpTb2hCbVRkRmIySFQ0QVplY04zRWs1bjN4c3VQeU1LNmdwSGVPeUlVQ3VaeXVoR05jd1Juc2V1Yw?oc=5",
       "publishedAt": "2026-12-18T14:21:22.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
+      "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
+      "publishedAt": "2026-12-19T03:52:35.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2434,26 +2466,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
-      "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
-      "publishedAt": "2026-12-18T15:12:17.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMirwFBVV95cUxNREZNZHFjODZERG9STDVxX1ZiSWhBeTVoc3pfYlM1cFVRYm1nVXlHdnI0STVnYjVUdjh2M1RlY0ZtUmx3TVVfVzYtSDhKY3lEV1hHTFdBTHpsaG8tMlJ0R05GaVBJaHU1RnZtN3BnWVU2ZC1WQTlTNl9iWWlyd1Zjd3lHV082VTlocHBfTXN3elFVN3JnM25BRzljR1JyU1dHX3lsRjFOekhEUzJBRVdn?oc=5",
       "title": "UPDATE: California attorney general sues Chino Valley Unified over transgender sports ban - EdSource",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREZNZHFjODZERG9STDVxX1ZiSWhBeTVoc3pfYlM1cFVRYm1nVXlHdnI0STVnYjVUdjh2M1RlY0ZtUmx3TVVfVzYtSDhKY3lEV1hHTFdBTHpsaG8tMlJ0R05GaVBJaHU1RnZtN3BnWVU2ZC1WQTlTNl9iWWlyd1Zjd3lHV082VTlocHBfTXN3elFVN3JnM25BRzljR1JyU1dHX3lsRjFOekhEUzJBRVdn?oc=5",
       "publishedAt": "2026-12-18T18:27:25.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMimAFBVV95cUxQbWJrX3FhakFKYjVmRzhOb2F0blFsLUNLR2hCLVRQOVF4QVRsNmdZZEFla0FFQktXOE9aQjRsUk13dXdvRk52b1JzUFFlUUUtbVNrSHdMUmRSdExJdGx4SDNXcTBNNGt0MXRZUUEzaE5HdGpRZ0dPclJOU2h2S01FSmpzSlhuQU8yaWpmU0w4T3ZVVmZVZUxvMQ?oc=5",
-      "title": "If You’re Queer, Your Family Probably Already Has Questions About Your HIV Status. It’s Time to Have the Conversation. - POZ",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbWJrX3FhakFKYjVmRzhOb2F0blFsLUNLR2hCLVRQOVF4QVRsNmdZZEFla0FFQktXOE9aQjRsUk13dXdvRk52b1JzUFFlUUUtbVNrSHdMUmRSdExJdGx4SDNXcTBNNGt0MXRZUUEzaE5HdGpRZ0dPclJOU2h2S01FSmpzSlhuQU8yaWpmU0w4T3ZVVmZVZUxvMQ?oc=5",
-      "publishedAt": "2026-12-17T14:01:55.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2474,14 +2490,6 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MV0V6T0puelhYSVczbXczZzZBVTJzRzB4UTQ0X0J2TXoyYmJRWFV3Sy1nS3ItamVUZWl3ODc5MVkwM1YzVjFtWGZOeS0?oc=5",
-      "title": "California AG sues Chino Valley school district over transgender sports ban - ABC7 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MV0V6T0puelhYSVczbXczZzZBVTJzRzB4UTQ0X0J2TXoyYmJRWFV3Sy1nS3ItamVUZWl3ODc5MVkwM1YzVjFtWGZOeS0?oc=5",
-      "publishedAt": "2026-12-17T20:59:00.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkxHN1JCSGdtOEVtd3IwLUwzeGhuc3psajBDZGU2Q2tKZTdmX3V4cnlaczE3X3VKd0dKWGZnYmp2WVFBbTE5ZWxSOUF4Ty14UmhXWUw1OEE1Qnc0QVBFc2RrMlBHYW8yVlhLWHY3ekZ5YjNmTW5BZi1uamRLVVNZQlVENFZUVEplVEoyS2ZuMnRJYm95T1RSTG5vYUozNi0tQ2F4dk5ISEV3d0o2TVpxb2k3SERaQQ?oc=5",
       "title": "Trump Administration Threatens to Dismantle Safeguards for Trans Incarcerated Women - ACLU of Southern California",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkxHN1JCSGdtOEVtd3IwLUwzeGhuc3psajBDZGU2Q2tKZTdmX3V4cnlaczE3X3VKd0dKWGZnYmp2WVFBbTE5ZWxSOUF4Ty14UmhXWUw1OEE1Qnc0QVBFc2RrMlBHYW8yVlhLWHY3ekZ5YjNmTW5BZi1uamRLVVNZQlVENFZUVEplVEoyS2ZuMnRJYm95T1RSTG5vYUozNi0tQ2F4dk5ISEV3d0o2TVpxb2k3SERaQQ?oc=5",
@@ -2490,10 +2498,18 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFlRZ2d5T1ZYNWpfYkNtaE5SbEJhdWQ3TDgxQk9tVUFZak0wT0V1aHljQWszU0F0SHd1bW9NV1ZPZTV0X05nMmZsWmtsYWczWnRtZHZVeWhfei1jZGYtSkNCXzdCZkdyWURmOUFQcXFiMll3NFB4XzZmWmw1OGhaT1V3STk5d3U3NEZkZWY1dkpRT1NOZS1mVzlUR1M5Und6Y2xmVWRqUm5DcXA1elNGTWh3cktmWUZZbkFLaFY3NGhmUQ?oc=5",
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFlRZ2d5T1ZYNWpfYkNtaE5SbEJhdWQ3TDgxQk9tVUFZak0wT0V1aHljQWszU0F0SHd1bW9NV1ZPZTV0X05nMmZsWmtsYWczWnRtZHZVeWhfei1jZGYtSkNCXzdCZkdyWURmOUFQcXFiMll3NFB4XzZmWmw1OGhaT1V3STk5d3U3NEZkZWY1dkpRT1NOZS1mVzlUR1M5Und6Y2xmVWRqUm5DcXA1elNGTWh3cktmWUZZbkFLaFY3NGhmUQ?oc=5",
-      "publishedAt": "2026-12-17T09:47:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiywFBVV95cUxQV01kUzhRTFlIWHJ6Y0RXTlZaakswNzJEZ0wxdERKRDgwbnI1dGJGTlJtMG96OG1tOXg4bFhZUDJXNFVSaE9HTXdnQXpwbUZ5bzRBSWxyMG9RTEc1c3BQaWJPdHBWMlE2TU5UZmpKT2tXSDZaQXl2OVk4cnlXeWVVeG0wTUdDbTdHZ2pTWjhpYjJxS1pTS1JvVVRNeDlzZW1iTUxiQTVNRE1ENk5YaUhYd2Q0RVBwZkNITC1QbmNwUHBDNHlwUTBMOEJKdw?oc=5",
+      "title": "Gay actors’ long road to a potential Oscars first - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV01kUzhRTFlIWHJ6Y0RXTlZaakswNzJEZ0wxdERKRDgwbnI1dGJGTlJtMG96OG1tOXg4bFhZUDJXNFVSaE9HTXdnQXpwbUZ5bzRBSWxyMG9RTEc1c3BQaWJPdHBWMlE2TU5UZmpKT2tXSDZaQXl2OVk4cnlXeWVVeG0wTUdDbTdHZ2pTWjhpYjJxS1pTS1JvVVRNeDlzZW1iTUxiQTVNRE1ENk5YaUhYd2Q0RVBwZkNITC1QbmNwUHBDNHlwUTBMOEJKdw?oc=5",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMixwJBVV95cUxPY1NId3FwOS1BZ29FUWMzcFZsdkJqQmcyWmRHWVpjaldvUWFCWkFpOFl4S2F5WmVOcUN1NERyazJ4NzRTMF8tQlpONVAxOHprbk5uYzZBbFRGYTRVV1FNUDNvcUdlUnJjU0FIc3JQTTJyVGZqSng5eDBTTkUzc25KeWtuTVhLdHJrNUpkMEthMzFHNDNNRHZGb1ByMjQ5dVQ0ZnRMajVVaThsRXpQZ2lFcUxYOFY4Q1dEQVR2ZnFRVi12MGdwMVk3SllLTEt0MkVkWXRVcGYxWUFEVEI4bGR2TTZmRHZxUUNjc1JURE45UDhTazRtdnhZbXp3OHJPVkZRSEVta2kyWFpSOXRrc2JEYWRNRVgyeG5XUWt1WGhWQXVnRkNrWEhHTWYzU2JhalNVOGJXX3djYUZRSDRDYTNmUDhMLUJGN1k?oc=5",
+      "title": "'Transgender refugee' encampments at Cal Anderson Park cleared after mayor's 2-week pause - KOMO",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPY1NId3FwOS1BZ29FUWMzcFZsdkJqQmcyWmRHWVpjaldvUWFCWkFpOFl4S2F5WmVOcUN1NERyazJ4NzRTMF8tQlpONVAxOHprbk5uYzZBbFRGYTRVV1FNUDNvcUdlUnJjU0FIc3JQTTJyVGZqSng5eDBTTkUzc25KeWtuTVhLdHJrNUpkMEthMzFHNDNNRHZGb1ByMjQ5dVQ0ZnRMajVVaThsRXpQZ2lFcUxYOFY4Q1dEQVR2ZnFRVi12MGdwMVk3SllLTEt0MkVkWXRVcGYxWUFEVEI4bGR2TTZmRHZxUUNjc1JURE45UDhTazRtdnhZbXp3OHJPVkZRSEVta2kyWFpSOXRrc2JEYWRNRVgyeG5XUWt1WGhWQXVnRkNrWEhHTWYzU2JhalNVOGJXX3djYUZRSDRDYTNmUDhMLUJGN1k?oc=5",
+      "publishedAt": "2026-12-18T00:16:25.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2514,18 +2530,34 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMidkFVX3lxTFB0cU53UGR3NnA3Y2ttaDdwVnJkRHk2N1VMMExMXzVmeWNzZ1p0MmIyUG93RDFVZC1uajJjbkJMTy0yVnhYN09CZER5d0FaWG5yNG1vdXVEcF9RcU9vbmh0N2VURjgtNmhUWnI5b1R5ZUpmSXdfdWc?oc=5",
-      "title": "Joe Westmoreland Has Died. His Novel Has Been Called the Gay ‘On the Road.’ - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0cU53UGR3NnA3Y2ttaDdwVnJkRHk2N1VMMExMXzVmeWNzZ1p0MmIyUG93RDFVZC1uajJjbkJMTy0yVnhYN09CZER5d0FaWG5yNG1vdXVEcF9RcU9vbmh0N2VURjgtNmhUWnI5b1R5ZUpmSXdfdWc?oc=5",
-      "publishedAt": "2026-12-19T16:50:46.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMilgFBVV95cUxONlplSnpfbnE4Vy0zU3hqY0RMb2VWZUVUajhMYjhFZHRLNWtKc21xQU1iM1dQa013U1ZWa1h6cENBUHY4TGhpSlRYSGJPa0VTYlR2MTZGZmJEQVQ1eF9KbFpyS0RiaHU2Wk0zaG50UjVfOURKYjlqZjV3TG01ZG55VGhQekFjSXlzMXJxVU9yTW01dDZCeGc?oc=5",
       "title": "Jordan Firstman on ‘Club Kid,’ Queer Fatherhood and Making Us Cry - Philadelphia Gay News",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONlplSnpfbnE4Vy0zU3hqY0RMb2VWZUVUajhMYjhFZHRLNWtKc21xQU1iM1dQa013U1ZWa1h6cENBUHY4TGhpSlRYSGJPa0VTYlR2MTZGZmJEQVQ1eF9KbFpyS0RiaHU2Wk0zaG50UjVfOURKYjlqZjV3TG01ZG55VGhQekFjSXlzMXJxVU9yTW01dDZCeGc?oc=5",
       "publishedAt": "2026-12-17T16:41:00.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMib0FVX3lxTE93dE5UVHpPMUZMR3paLUtUZHBCTGFqb0doeHpQUmVFR3FqWWgtenFXQjZKNkotOVVGWGxuaExjM2tzNGNXWkV6UDFIVk9BdEZrR0E0ZndmTGM1aXlNZTVrREh5ZXZFZ2U2RUFPMFJrYw?oc=5",
+      "title": "Seattle Seahawks fan’s on-field gay proposal goes viral with ‘Marry me?’ jersey reveal - PinkNews",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93dE5UVHpPMUZMR3paLUtUZHBCTGFqb0doeHpQUmVFR3FqWWgtenFXQjZKNkotOVVGWGxuaExjM2tzNGNXWkV6UDFIVk9BdEZrR0E0ZndmTGM1aXlNZTVrREh5ZXZFZ2U2RUFPMFJrYw?oc=5",
+      "publishedAt": "2026-12-18T20:19:35.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFlRZ2d5T1ZYNWpfYkNtaE5SbEJhdWQ3TDgxQk9tVUFZak0wT0V1aHljQWszU0F0SHd1bW9NV1ZPZTV0X05nMmZsWmtsYWczWnRtZHZVeWhfei1jZGYtSkNCXzdCZkdyWURmOUFQcXFiMll3NFB4XzZmWmw1OGhaT1V3STk5d3U3NEZkZWY1dkpRT1NOZS1mVzlUR1M5Und6Y2xmVWRqUm5DcXA1elNGTWh3cktmWUZZbkFLaFY3NGhmUQ?oc=5",
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFlRZ2d5T1ZYNWpfYkNtaE5SbEJhdWQ3TDgxQk9tVUFZak0wT0V1aHljQWszU0F0SHd1bW9NV1ZPZTV0X05nMmZsWmtsYWczWnRtZHZVeWhfei1jZGYtSkNCXzdCZkdyWURmOUFQcXFiMll3NFB4XzZmWmw1OGhaT1V3STk5d3U3NEZkZWY1dkpRT1NOZS1mVzlUR1M5Und6Y2xmVWRqUm5DcXA1elNGTWh3cktmWUZZbkFLaFY3NGhmUQ?oc=5",
+      "publishedAt": "2026-12-17T09:47:00.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3I0eHUxUFZlVlBwMUd5Wm44MW5yUElQd3BQbmRBaEFyS0MtOXRhZks3RkVVd1JLNWx5UVV5VV81WUxzYzA4RFBwZlBXYmhkN0pIcmFIOFNfMjR6bVFCWm9XUG9VdDFRSG5hak5FMFZ5OEV5NVN6ektaWnNKSzNaNE94WjBvdk5Dd01qcC01TjJaM25EckRLNHJfWGFUVjN4bzA3M3N3?oc=5",
+      "title": "A Supreme Court decision puts transgender kids at risk. Will LAUSD step up? - LA Public Press",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3I0eHUxUFZlVlBwMUd5Wm44MW5yUElQd3BQbmRBaEFyS0MtOXRhZks3RkVVd1JLNWx5UVV5VV81WUxzYzA4RFBwZlBXYmhkN0pIcmFIOFNfMjR6bVFCWm9XUG9VdDFRSG5hak5FMFZ5OEV5NVN6ektaWnNKSzNaNE94WjBvdk5Dd01qcC01TjJaM25EckRLNHJfWGFUVjN4bzA3M3N3?oc=5",
+      "publishedAt": "2026-12-17T20:03:51.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2538,14 +2570,6 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjZTeW12TVNwUTdNRlZLaFpJc3phUWRnWGhaMzRjRW1TZTJrcjNFbXY4WVFwUml0bWM0RzBsUGcyWmwwYmpzZ0VvQmw2akhWMWJ6VlViM3czczgzMWNIS2F6RDFsZDluN3pJZXg1cFlxUUlZUmZDYW9xWERfcTZJejZ0V0IxX3daRDFOMG1fazNMTkVUUlZEZHRJbDRaVVVT?oc=5",
-      "title": "Another life sentence in Augusta’s deadly string of transgender murders - The Augusta Press",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjZTeW12TVNwUTdNRlZLaFpJc3phUWRnWGhaMzRjRW1TZTJrcjNFbXY4WVFwUml0bWM0RzBsUGcyWmwwYmpzZ0VvQmw2akhWMWJ6VlViM3czczgzMWNIS2F6RDFsZDluN3pJZXg1cFlxUUlZUmZDYW9xWERfcTZJejZ0V0IxX3daRDFOMG1fazNMTkVUUlZEZHRJbDRaVVVT?oc=5",
-      "publishedAt": "2026-12-15T17:00:27.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BTDZBcU9QSXZEWWZ1Q2s5c0FtSnIySUpjbnJxZDBuYk43aG5ZZ0k1VDNHLUpxazE3NUZhbEdXNkI1Y2RGS2V5ZjBFN3RSZnM?oc=5",
       "title": "Why transgender Mainers need good doctors more than ever - The Portland Press Herald",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BTDZBcU9QSXZEWWZ1Q2s5c0FtSnIySUpjbnJxZDBuYk43aG5ZZ0k1VDNHLUpxazE3NUZhbEdXNkI1Y2RGS2V5ZjBFN3RSZnM?oc=5",
@@ -2554,18 +2578,26 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMivwFBVV95cUxNTm9GOE9hbmpuQkNYWV9LZGFGM2c5ODRzcDcwR09pckhsb1J4ZVM5VHhEcVVZTVlPNkVUcU5zU3ZzOWh5ZHJOQjZLNDdCc19DajUwaE9jamc1WW1vVzVVN2dKRFE4Yk5hZWNkYllBT1JmMGt0RUpndUdFdzJScWdjekFxVG1CZC0zdDNiMF9pQjU4d0JRNnYtOWI5X25YZkRQdDdYa19nNnVtV014YVRTZW05Njl6ampHU0ZZbnYycw?oc=5",
-      "title": "Jordan Lucas refused to tone down his gay celebrations. He’s Outsports’ Person of the Year. - OutSports",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTm9GOE9hbmpuQkNYWV9LZGFGM2c5ODRzcDcwR09pckhsb1J4ZVM5VHhEcVVZTVlPNkVUcU5zU3ZzOWh5ZHJOQjZLNDdCc19DajUwaE9jamc1WW1vVzVVN2dKRFE4Yk5hZWNkYllBT1JmMGt0RUpndUdFdzJScWdjekFxVG1CZC0zdDNiMF9pQjU4d0JRNnYtOWI5X25YZkRQdDdYa19nNnVtV014YVRTZW05Njl6ampHU0ZZbnYycw?oc=5",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjZTeW12TVNwUTdNRlZLaFpJc3phUWRnWGhaMzRjRW1TZTJrcjNFbXY4WVFwUml0bWM0RzBsUGcyWmwwYmpzZ0VvQmw2akhWMWJ6VlViM3czczgzMWNIS2F6RDFsZDluN3pJZXg1cFlxUUlZUmZDYW9xWERfcTZJejZ0V0IxX3daRDFOMG1fazNMTkVUUlZEZHRJbDRaVVVT?oc=5",
+      "title": "Another life sentence in Augusta’s deadly string of transgender murders - The Augusta Press",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjZTeW12TVNwUTdNRlZLaFpJc3phUWRnWGhaMzRjRW1TZTJrcjNFbXY4WVFwUml0bWM0RzBsUGcyWmwwYmpzZ0VvQmw2akhWMWJ6VlViM3czczgzMWNIS2F6RDFsZDluN3pJZXg1cFlxUUlZUmZDYW9xWERfcTZJejZ0V0IxX3daRDFOMG1fazNMTkVUUlZEZHRJbDRaVVVT?oc=5",
+      "publishedAt": "2026-12-15T17:00:27.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMib0FVX3lxTE93dE5UVHpPMUZMR3paLUtUZHBCTGFqb0doeHpQUmVFR3FqWWgtenFXQjZKNkotOVVGWGxuaExjM2tzNGNXWkV6UDFIVk9BdEZrR0E0ZndmTGM1aXlNZTVrREh5ZXZFZ2U2RUFPMFJrYw?oc=5",
-      "title": "Seattle Seahawks fan’s on-field gay proposal goes viral with ‘Marry me?’ jersey reveal - PinkNews",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93dE5UVHpPMUZMR3paLUtUZHBCTGFqb0doeHpQUmVFR3FqWWgtenFXQjZKNkotOVVGWGxuaExjM2tzNGNXWkV6UDFIVk9BdEZrR0E0ZndmTGM1aXlNZTVrREh5ZXZFZ2U2RUFPMFJrYw?oc=5",
-      "publishedAt": "2026-12-18T20:19:35.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWR2SU9ERlE2blJFWWF2a1FtQVRsb0FkVzctYmhPSmRlZmRsWDc2YnpVYTVrN25FdGhRUm9WRDhodXI2eHpGTk1MVTI0b0RJRDNRTmRSZVZBQkFBTFFkcmtFcEw0T1hid2oxVUxUcjB2dzZfRWdhZDNBLTJsbVM2OUctaDR4QllZQmVQYW1hN1l3cjZSeGlXNFhwRF9PLVYxYUx6UUl2ZDVIcTRUdHdpOVRSS3pSV2NYclpWWA?oc=5",
+      "title": "UN General Assembly adopts LGBTQ-inclusive extrajudicial killings resolution - Washington Blade",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWR2SU9ERlE2blJFWWF2a1FtQVRsb0FkVzctYmhPSmRlZmRsWDc2YnpVYTVrN25FdGhRUm9WRDhodXI2eHpGTk1MVTI0b0RJRDNRTmRSZVZBQkFBTFFkcmtFcEw0T1hid2oxVUxUcjB2dzZfRWdhZDNBLTJsbVM2OUctaDR4QllZQmVQYW1hN1l3cjZSeGlXNFhwRF9PLVYxYUx6UUl2ZDVIcTRUdHdpOVRSS3pSV2NYclpWWA?oc=5",
+      "publishedAt": "2026-12-17T17:26:35.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMivwFBVV95cUxNTm9GOE9hbmpuQkNYWV9LZGFGM2c5ODRzcDcwR09pckhsb1J4ZVM5VHhEcVVZTVlPNkVUcU5zU3ZzOWh5ZHJOQjZLNDdCc19DajUwaE9jamc1WW1vVzVVN2dKRFE4Yk5hZWNkYllBT1JmMGt0RUpndUdFdzJScWdjekFxVG1CZC0zdDNiMF9pQjU4d0JRNnYtOWI5X25YZkRQdDdYa19nNnVtV014YVRTZW05Njl6ampHU0ZZbnYycw?oc=5",
+      "title": "Jordan Lucas refused to tone down his gay celebrations. He’s Outsports’ Person of the Year. - OutSports",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTm9GOE9hbmpuQkNYWV9LZGFGM2c5ODRzcDcwR09pckhsb1J4ZVM5VHhEcVVZTVlPNkVUcU5zU3ZzOWh5ZHJOQjZLNDdCc19DajUwaE9jamc1WW1vVzVVN2dKRFE4Yk5hZWNkYllBT1JmMGt0RUpndUdFdzJScWdjekFxVG1CZC0zdDNiMF9pQjU4d0JRNnYtOWI5X25YZkRQdDdYa19nNnVtV014YVRTZW05Njl6ampHU0ZZbnYycw?oc=5",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2594,18 +2626,18 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWR2SU9ERlE2blJFWWF2a1FtQVRsb0FkVzctYmhPSmRlZmRsWDc2YnpVYTVrN25FdGhRUm9WRDhodXI2eHpGTk1MVTI0b0RJRDNRTmRSZVZBQkFBTFFkcmtFcEw0T1hid2oxVUxUcjB2dzZfRWdhZDNBLTJsbVM2OUctaDR4QllZQmVQYW1hN1l3cjZSeGlXNFhwRF9PLVYxYUx6UUl2ZDVIcTRUdHdpOVRSS3pSV2NYclpWWA?oc=5",
-      "title": "UN General Assembly adopts LGBTQ-inclusive extrajudicial killings resolution - Washington Blade",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWR2SU9ERlE2blJFWWF2a1FtQVRsb0FkVzctYmhPSmRlZmRsWDc2YnpVYTVrN25FdGhRUm9WRDhodXI2eHpGTk1MVTI0b0RJRDNRTmRSZVZBQkFBTFFkcmtFcEw0T1hid2oxVUxUcjB2dzZfRWdhZDNBLTJsbVM2OUctaDR4QllZQmVQYW1hN1l3cjZSeGlXNFhwRF9PLVYxYUx6UUl2ZDVIcTRUdHdpOVRSS3pSV2NYclpWWA?oc=5",
-      "publishedAt": "2026-12-17T17:26:35.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiygFBVV95cUxObGlZU0RiZlBTYVA1SEZ6YWxjUnJTZkJiVDZUVEJVbGtoaHZMRHo1S2MyMXdDYWpvN291SmNwUV9URlRTQy01Wm03SjhZcnppS09CbHJQLWJjWUJuNDVjTHF4dVBWZlJTMndBRFFJcXJYVUJKWjB2WlBfbUxZc3piUmVyUkhnYXVZSEdSanZtUEdpOUdoTWtYRElkRFMtQkZRYjZWbVJpaEtDeFpyRldCSktISzJtM2p2aFVDZHQxOHZwOHFQa254WTRn?oc=5",
+      "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGlZU0RiZlBTYVA1SEZ6YWxjUnJTZkJiVDZUVEJVbGtoaHZMRHo1S2MyMXdDYWpvN291SmNwUV9URlRTQy01Wm03SjhZcnppS09CbHJQLWJjWUJuNDVjTHF4dVBWZlJTMndBRFFJcXJYVUJKWjB2WlBfbUxZc3piUmVyUkhnYXVZSEdSanZtUEdpOUdoTWtYRElkRFMtQkZRYjZWbVJpaEtDeFpyRldCSktISzJtM2p2aFVDZHQxOHZwOHFQa254WTRn?oc=5",
+      "publishedAt": "2026-12-19T02:51:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTRrWFRLYmZZMWNKQmExOFk4M2hvVnlsUHBIb3owdDFydFNsbjJnYWNKU1d1dHZiSG5HaGwtbmhpMUdmYl84NVdTWm5qa1dmaVZOZ3NtYjAydjRPVTRoVURuTFIzODI4NzVvdEpZTWFQS1VWaDQ2Yko1UWVWLU15ZExFRU9vSVVpODNVcEVIUUVzRWxaQXpwT1AwbnFfTG9SVU5QS1ZIOEw2TWVWSGtZWUVXcExRcm95RGtLRg?oc=5",
-      "title": "Trump signs executive order to ban trans rights supporters from getting visas to enter US - LGBTQ Nation",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTRrWFRLYmZZMWNKQmExOFk4M2hvVnlsUHBIb3owdDFydFNsbjJnYWNKU1d1dHZiSG5HaGwtbmhpMUdmYl84NVdTWm5qa1dmaVZOZ3NtYjAydjRPVTRoVURuTFIzODI4NzVvdEpZTWFQS1VWaDQ2Yko1UWVWLU15ZExFRU9vSVVpODNVcEVIUUVzRWxaQXpwT1AwbnFfTG9SVU5QS1ZIOEw2TWVWSGtZWUVXcExRcm95RGtLRg?oc=5",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMioANBVV95cUxPRFN0OHVvZlhwSV9PZG1uRmFXcVRWUGo3ZkM2TEs1X2JobnowbUV5elZLamEycnNjR202TVNhX3lmTWFXWWxleWszUlRHX1oxclNsS0pLeXhrN091b2ctcE1VWEFuaGsxel8yRWZPaGd5M1NBQjQ1aHZZTWhWS3Q3dDkyd0tjTUllNVZlWjRqOFktUU1meTB4LXRGNUpmandLVjVFd2dfMGtOTDFvZTVvYVdvQWxDSEdBdEJRbFplWXhmeVhTaW1KRmRuQlZVTjktQ3FuallCODYzX2k4T2VEbWN1cXZ4NlZwdlVDdTl2NHJKX3FkVG91N3JjVlA3SFNzeXhqSjRsRDdJQk5ldTNMUHN1NncwZkpZUkJoM01BeWRKZ0tOeUhlT0N3RFRPM3laaXh6NHdmVGVjY1h1Z2owUVpGM0p1Ri1mVDZFclZiYzFtR3hiRlAtOXc5d1ZZdHlNaTdIcHFkN1JINUdPblhuUHczQ0tkTzhIV2hXejVIUWJrVWg4UEN1TWFrbzJybERVX1kwSnJ5dVg2bHdjd2lPcg?oc=5",
+      "title": "LGBTQ community braces for fight after HB249 signed into law - WSYX",
+      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPRFN0OHVvZlhwSV9PZG1uRmFXcVRWUGo3ZkM2TEs1X2JobnowbUV5elZLamEycnNjR202TVNhX3lmTWFXWWxleWszUlRHX1oxclNsS0pLeXhrN091b2ctcE1VWEFuaGsxel8yRWZPaGd5M1NBQjQ1aHZZTWhWS3Q3dDkyd0tjTUllNVZlWjRqOFktUU1meTB4LXRGNUpmandLVjVFd2dfMGtOTDFvZTVvYVdvQWxDSEdBdEJRbFplWXhmeVhTaW1KRmRuQlZVTjktQ3FuallCODYzX2k4T2VEbWN1cXZ4NlZwdlVDdTl2NHJKX3FkVG91N3JjVlA3SFNzeXhqSjRsRDdJQk5ldTNMUHN1NncwZkpZUkJoM01BeWRKZ0tOeUhlT0N3RFRPM3laaXh6NHdmVGVjY1h1Z2owUVpGM0p1Ri1mVDZFclZiYzFtR3hiRlAtOXc5d1ZZdHlNaTdIcHFkN1JINUdPblhuUHczQ0tkTzhIV2hXejVIUWJrVWg4UEN1TWFrbzJybERVX1kwSnJ5dVg2bHdjd2lPcg?oc=5",
+      "publishedAt": "2026-12-16T22:43:36.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2614,14 +2646,6 @@
       "title": "Gay gymnast Cooper Kim embraced his authentic self in 2026, and the results were spectacular - OutSports",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORGpZeGd6Uk9ha0YwNEQ0WTFEQjRHaEgxLVZ3RC13Z25YNGJwdE1XdndLV1FVYVk2bi1aS0ZFWDNDdlltRS1QMXR1THpya3ZFNjc1aHFVSHJoYm9FTDY3djg5VnJvRmloMEhQMzF3cjVqVWlhd0l0cExJa0pjbDlkUUNBYVY3aGllUzkzaVRwT0gwUkFoZVZqdDVCQ1EwRnZmeXJsQ3Fhb0JyWmM?oc=5",
       "publishedAt": "2026-12-16T18:10:00.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMingFBVV95cUxPeVZWcHNMRklSU0g4dDY0OVg5SThOd2tvSTBvVHRld3pndGZMWFhobWctamt5aDZ2bjN2QjBmTzQySHhuSmVoNTVUVldIQlo4SUVTZkRiYVFZVFdtdkVFcXdfZElHbXNBT1Q5SlFvZURzc1ZhM1IxcE55V09Cc1V3c016NGNaekVYWE5PallOWUIwMGhfSU81N1pfa2RKQQ?oc=5",
-      "title": "Still in uniform, but careers on hold: Transgender troops await court ruling - Stars and Stripes",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVZWcHNMRklSU0g4dDY0OVg5SThOd2tvSTBvVHRld3pndGZMWFhobWctamt5aDZ2bjN2QjBmTzQySHhuSmVoNTVUVldIQlo4SUVTZkRiYVFZVFdtdkVFcXdfZElHbXNBT1Q5SlFvZURzc1ZhM1IxcE55V09Cc1V3c016NGNaekVYWE5PallOWUIwMGhfSU81N1pfa2RKQQ?oc=5",
-      "publishedAt": "2026-12-15T02:01:59.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2642,22 +2666,6 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2FnTDJTaXZDV05uZllqZTZaLWRQMFpVTTVZcFVOU000XzJUdjUtN0VDT1pvbVFkcmx0Q0hlbDZ6b0V3ZEZnYUF1NFIyOWZ6aTlSOWh0cUNxTTVDWmMtZTZaTWw1UGl3MjV6czNNTHlaOUdaV2g4X3FEaG5zSU95d0hUclFDcU5kRTlDV2wtYjRYODQ?oc=5",
-      "title": "Scholarships Turn Top-Choice Pacific Into Affordable Reality - Pacific University",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2FnTDJTaXZDV05uZllqZTZaLWRQMFpVTTVZcFVOU000XzJUdjUtN0VDT1pvbVFkcmx0Q0hlbDZ6b0V3ZEZnYUF1NFIyOWZ6aTlSOWh0cUNxTTVDWmMtZTZaTWw1UGl3MjV6czNNTHlaOUdaV2g4X3FEaG5zSU95d0hUclFDcU5kRTlDV2wtYjRYODQ?oc=5",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmFENjhPZHV5VUQxN2xDb1M1YUZMeURSeGJZWlFzWEdtZVNnMkxtNlZaUDBKQXpOa1VzUnNDeVhfNUt3UkRQNmdhcU1FN3VJdG1uQ29mRlVhb0hvTXkxWWszNlNNcjJBcF9TR3lyVDdMMjI5SlN4bS1hSFY4ak5CZzZhUnMteEEzNTAzRmpXQmJ0TVljajBFQ0ZxbVNfczVvd2FnRlV2LTVBYWc0eWYtWFdFZXZwdEIxbnZGRzBR?oc=5",
-      "title": "Transgender man speaks after LA County deputy sentenced for 2023 assault - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmFENjhPZHV5VUQxN2xDb1M1YUZMeURSeGJZWlFzWEdtZVNnMkxtNlZaUDBKQXpOa1VzUnNDeVhfNUt3UkRQNmdhcU1FN3VJdG1uQ29mRlVhb0hvTXkxWWszNlNNcjJBcF9TR3lyVDdMMjI5SlN4bS1hSFY4ak5CZzZhUnMteEEzNTAzRmpXQmJ0TVljajBFQ0ZxbVNfczVvd2FnRlV2LTVBYWc0eWYtWFdFZXZwdEIxbnZGRzBR?oc=5",
-      "publishedAt": "2026-12-16T02:37:05.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEdSX2VSRFYyWkRPcTB6WlFBVE1pZUVBV1lLWEVEb3FBcXF1SktRelZ2UFRhZzU5dC1ZN0JwV3Q4WlhhNmxVZTFzMl83ZnNfaTFzaEpfemdyaHBMNF9xU0t5bjJiYUp1QjZ1M25Rcm1xVElzSVNlWVVYV3pMNUNDR1gxSWpLN0k0dFpFVTJoNkg0MmJmQ3ZtOUJXcHBSQ0dCbkpBelNXMldvZkpsYzRJUVNfUHZqNUgzV2pwVEdFZ0xacFE?oc=5",
       "title": "Spanberger signs formal proclamations recognizing Virginia’s constitutional amendments - Virginia Mercury",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEdSX2VSRFYyWkRPcTB6WlFBVE1pZUVBV1lLWEVEb3FBcXF1SktRelZ2UFRhZzU5dC1ZN0JwV3Q4WlhhNmxVZTFzMl83ZnNfaTFzaEpfemdyaHBMNF9xU0t5bjJiYUp1QjZ1M25Rcm1xVElzSVNlWVVYV3pMNUNDR1gxSWpLN0k0dFpFVTJoNkg0MmJmQ3ZtOUJXcHBSQ0dCbkpBelNXMldvZkpsYzRJUVNfUHZqNUgzV2pwVEdFZ0xacFE?oc=5",
@@ -2666,10 +2674,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMipwFBVV95cUxOQTBGajZlSERUYXE1WlgyMHNueXpDcGJNaGNtVFlQLUhVc1lENFRtZW01d2Y1NV9IWXpRVWhCSkR2Q3REYmFyZlpBOFVwT0tvMEVEVzJ6NDVRWHpDZlJGVWIzU3h4Mk1aY0FoeG4zNW1HdzlCd1VjWTNRY203cGhTd2VtYTlZZ2NrLW9lZEFMNkhqdzhNSjJhOGwyOFJVX1JvYVVobDExMA?oc=5",
-      "title": "8 men’s college basketball head coaches who have supported gay athletes and coaches - OutSports",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQTBGajZlSERUYXE1WlgyMHNueXpDcGJNaGNtVFlQLUhVc1lENFRtZW01d2Y1NV9IWXpRVWhCSkR2Q3REYmFyZlpBOFVwT0tvMEVEVzJ6NDVRWHpDZlJGVWIzU3h4Mk1aY0FoeG4zNW1HdzlCd1VjWTNRY203cGhTd2VtYTlZZ2NrLW9lZEFMNkhqdzhNSjJhOGwyOFJVX1JvYVVobDExMA?oc=5",
-      "publishedAt": "2026-12-15T20:40:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2FnTDJTaXZDV05uZllqZTZaLWRQMFpVTTVZcFVOU000XzJUdjUtN0VDT1pvbVFkcmx0Q0hlbDZ6b0V3ZEZnYUF1NFIyOWZ6aTlSOWh0cUNxTTVDWmMtZTZaTWw1UGl3MjV6czNNTHlaOUdaV2g4X3FEaG5zSU95d0hUclFDcU5kRTlDV2wtYjRYODQ?oc=5",
+      "title": "Scholarships Turn Top-Choice Pacific Into Affordable Reality - Pacific University",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2FnTDJTaXZDV05uZllqZTZaLWRQMFpVTTVZcFVOU000XzJUdjUtN0VDT1pvbVFkcmx0Q0hlbDZ6b0V3ZEZnYUF1NFIyOWZ6aTlSOWh0cUNxTTVDWmMtZTZaTWw1UGl3MjV6czNNTHlaOUdaV2g4X3FEaG5zSU95d0hUclFDcU5kRTlDV2wtYjRYODQ?oc=5",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2690,10 +2698,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3I0eHUxUFZlVlBwMUd5Wm44MW5yUElQd3BQbmRBaEFyS0MtOXRhZks3RkVVd1JLNWx5UVV5VV81WUxzYzA4RFBwZlBXYmhkN0pIcmFIOFNfMjR6bVFCWm9XUG9VdDFRSG5hak5FMFZ5OEV5NVN6ektaWnNKSzNaNE94WjBvdk5Dd01qcC01TjJaM25EckRLNHJfWGFUVjN4bzA3M3N3?oc=5",
-      "title": "A Supreme Court decision puts transgender kids at risk. Will LAUSD step up? - LA Public Press",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3I0eHUxUFZlVlBwMUd5Wm44MW5yUElQd3BQbmRBaEFyS0MtOXRhZks3RkVVd1JLNWx5UVV5VV81WUxzYzA4RFBwZlBXYmhkN0pIcmFIOFNfMjR6bVFCWm9XUG9VdDFRSG5hak5FMFZ5OEV5NVN6ektaWnNKSzNaNE94WjBvdk5Dd01qcC01TjJaM25EckRLNHJfWGFUVjN4bzA3M3N3?oc=5",
-      "publishedAt": "2026-12-17T20:03:51.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmFENjhPZHV5VUQxN2xDb1M1YUZMeURSeGJZWlFzWEdtZVNnMkxtNlZaUDBKQXpOa1VzUnNDeVhfNUt3UkRQNmdhcU1FN3VJdG1uQ29mRlVhb0hvTXkxWWszNlNNcjJBcF9TR3lyVDdMMjI5SlN4bS1hSFY4ak5CZzZhUnMteEEzNTAzRmpXQmJ0TVljajBFQ0ZxbVNfczVvd2FnRlV2LTVBYWc0eWYtWFdFZXZwdEIxbnZGRzBR?oc=5",
+      "title": "Transgender man speaks after LA County deputy sentenced for 2023 assault - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmFENjhPZHV5VUQxN2xDb1M1YUZMeURSeGJZWlFzWEdtZVNnMkxtNlZaUDBKQXpOa1VzUnNDeVhfNUt3UkRQNmdhcU1FN3VJdG1uQ29mRlVhb0hvTXkxWWszNlNNcjJBcF9TR3lyVDdMMjI5SlN4bS1hSFY4ak5CZzZhUnMteEEzNTAzRmpXQmJ0TVljajBFQ0ZxbVNfczVvd2FnRlV2LTVBYWc0eWYtWFdFZXZwdEIxbnZGRzBR?oc=5",
+      "publishedAt": "2026-12-16T02:37:05.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2706,18 +2714,18 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HTmtWa0hiUDZHQ19GRWdKRVhzMzZNOGpBUExRQjFhdFZxbDU0TEU1R2ZKdE1Ic3d2RjVnU21GZmNjUlB2a1AzQzR5V2VxREU?oc=5",
-      "title": "How we reported Out of Reach: The quiet struggle for transgender healthcare in Maine - The Portland Press Herald",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HTmtWa0hiUDZHQ19GRWdKRVhzMzZNOGpBUExRQjFhdFZxbDU0TEU1R2ZKdE1Ic3d2RjVnU21GZmNjUlB2a1AzQzR5V2VxREU?oc=5",
-      "publishedAt": "2026-12-18T09:00:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWNsOWh3RExxM3BFTVVISURlMXhvYVVDeEllQnBtZTBLUUtRQkU0VkpFdm5Qb0F1NmlFU3FqdEY2MFVxNHNoNm03dGY0ZVJqQk5HMzlvYkd6NjhOaWwwUW5tbVJzT0pOOC1BNlFDS3hNU2FpTlZ1VzFOc0t0SEhFNEV4amJQbkpLOC00ZVI5TTQ?oc=5",
+      "title": "Transgender woman fights for freedom from Aurora ICE facility - Axios",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWNsOWh3RExxM3BFTVVISURlMXhvYVVDeEllQnBtZTBLUUtRQkU0VkpFdm5Qb0F1NmlFU3FqdEY2MFVxNHNoNm03dGY0ZVJqQk5HMzlvYkd6NjhOaWwwUW5tbVJzT0pOOC1BNlFDS3hNU2FpTlZ1VzFOc0t0SEhFNEV4amJQbkpLOC00ZVI5TTQ?oc=5",
+      "publishedAt": "2026-12-18T21:57:59.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMioANBVV95cUxPRFN0OHVvZlhwSV9PZG1uRmFXcVRWUGo3ZkM2TEs1X2JobnowbUV5elZLamEycnNjR202TVNhX3lmTWFXWWxleWszUlRHX1oxclNsS0pLeXhrN091b2ctcE1VWEFuaGsxel8yRWZPaGd5M1NBQjQ1aHZZTWhWS3Q3dDkyd0tjTUllNVZlWjRqOFktUU1meTB4LXRGNUpmandLVjVFd2dfMGtOTDFvZTVvYVdvQWxDSEdBdEJRbFplWXhmeVhTaW1KRmRuQlZVTjktQ3FuallCODYzX2k4T2VEbWN1cXZ4NlZwdlVDdTl2NHJKX3FkVG91N3JjVlA3SFNzeXhqSjRsRDdJQk5ldTNMUHN1NncwZkpZUkJoM01BeWRKZ0tOeUhlT0N3RFRPM3laaXh6NHdmVGVjY1h1Z2owUVpGM0p1Ri1mVDZFclZiYzFtR3hiRlAtOXc5d1ZZdHlNaTdIcHFkN1JINUdPblhuUHczQ0tkTzhIV2hXejVIUWJrVWg4UEN1TWFrbzJybERVX1kwSnJ5dVg2bHdjd2lPcg?oc=5",
-      "title": "LGBTQ community braces for fight after HB249 signed into law - WSYX",
-      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxPRFN0OHVvZlhwSV9PZG1uRmFXcVRWUGo3ZkM2TEs1X2JobnowbUV5elZLamEycnNjR202TVNhX3lmTWFXWWxleWszUlRHX1oxclNsS0pLeXhrN091b2ctcE1VWEFuaGsxel8yRWZPaGd5M1NBQjQ1aHZZTWhWS3Q3dDkyd0tjTUllNVZlWjRqOFktUU1meTB4LXRGNUpmandLVjVFd2dfMGtOTDFvZTVvYVdvQWxDSEdBdEJRbFplWXhmeVhTaW1KRmRuQlZVTjktQ3FuallCODYzX2k4T2VEbWN1cXZ4NlZwdlVDdTl2NHJKX3FkVG91N3JjVlA3SFNzeXhqSjRsRDdJQk5ldTNMUHN1NncwZkpZUkJoM01BeWRKZ0tOeUhlT0N3RFRPM3laaXh6NHdmVGVjY1h1Z2owUVpGM0p1Ri1mVDZFclZiYzFtR3hiRlAtOXc5d1ZZdHlNaTdIcHFkN1JINUdPblhuUHczQ0tkTzhIV2hXejVIUWJrVWg4UEN1TWFrbzJybERVX1kwSnJ5dVg2bHdjd2lPcg?oc=5",
-      "publishedAt": "2026-12-16T22:43:36.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HTmtWa0hiUDZHQ19GRWdKRVhzMzZNOGpBUExRQjFhdFZxbDU0TEU1R2ZKdE1Ic3d2RjVnU21GZmNjUlB2a1AzQzR5V2VxREU?oc=5",
+      "title": "How we reported Out of Reach: The quiet struggle for transgender healthcare in Maine - The Portland Press Herald",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HTmtWa0hiUDZHQ19GRWdKRVhzMzZNOGpBUExRQjFhdFZxbDU0TEU1R2ZKdE1Ic3d2RjVnU21GZmNjUlB2a1AzQzR5V2VxREU?oc=5",
+      "publishedAt": "2026-12-18T09:00:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2730,34 +2738,26 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWNsOWh3RExxM3BFTVVISURlMXhvYVVDeEllQnBtZTBLUUtRQkU0VkpFdm5Qb0F1NmlFU3FqdEY2MFVxNHNoNm03dGY0ZVJqQk5HMzlvYkd6NjhOaWwwUW5tbVJzT0pOOC1BNlFDS3hNU2FpTlZ1VzFOc0t0SEhFNEV4amJQbkpLOC00ZVI5TTQ?oc=5",
-      "title": "Transgender woman fights for freedom from Aurora ICE facility - Axios",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWNsOWh3RExxM3BFTVVISURlMXhvYVVDeEllQnBtZTBLUUtRQkU0VkpFdm5Qb0F1NmlFU3FqdEY2MFVxNHNoNm03dGY0ZVJqQk5HMzlvYkd6NjhOaWwwUW5tbVJzT0pOOC1BNlFDS3hNU2FpTlZ1VzFOc0t0SEhFNEV4amJQbkpLOC00ZVI5TTQ?oc=5",
-      "publishedAt": "2026-12-18T21:57:59.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmRHT1N5T0t1Y2VvSVRySU01U0lWa3lBSEFCYXpvNVJHOHdwb2czNzllUlZPUl9WdVJUaXRBUUZSOWNERjFBSUNBaFFmSUllNHlTTUowcWVpT2lETFRuZ19xR0ZIT2RpVE9qUUEyb1NRRWU5bFY3bGotc0JwWHExVElyQVV2N1pIYkJ1OV9TR0ZxVUZzbjIyRXBR?oc=5",
+      "title": "Why was Pulse nightclub important to Orlando’s LGBTQ community? - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmRHT1N5T0t1Y2VvSVRySU01U0lWa3lBSEFCYXpvNVJHOHdwb2czNzllUlZPUl9WdVJUaXRBUUZSOWNERjFBSUNBaFFmSUllNHlTTUowcWVpT2lETFRuZ19xR0ZIT2RpVE9qUUEyb1NRRWU5bFY3bGotc0JwWHExVElyQVV2N1pIYkJ1OV9TR0ZxVUZzbjIyRXBR?oc=5",
+      "publishedAt": "2026-12-19T22:05:47.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMidEFVX3lxTE1FRkItY3R3ejRKa05IWml3V0VlQm1iem1paEsyd0JGS0hkTzFwd002T1lrX205ZmE4N1QtbEc3SEpGWVB6akVpelh6WUJ5MWRsOFVJSktqWlhSUC1VT0dWeU9GS3p0N3hUSDhCQUtrT2pNSXhB?oc=5",
-      "title": "LGBTQ Americans among top demographics considering moving abroad: poll - Gay City News",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FRkItY3R3ejRKa05IWml3V0VlQm1iem1paEsyd0JGS0hkTzFwd002T1lrX205ZmE4N1QtbEc3SEpGWVB6akVpelh6WUJ5MWRsOFVJSktqWlhSUC1VT0dWeU9GS3p0N3hUSDhCQUtrT2pNSXhB?oc=5",
-      "publishedAt": "2026-12-17T22:21:29.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUZCd05Yd19JU3VISmxpZkV4WWNvd2lxMG8wVnMtRWtyaXl5ZEhOazk2RjRuLWIzV2JuS2lQd0ZPMFlodVFKbjFvSkJzbWNxTGtVeHpGWm8wX1ZwVXNSei1MU0dfdVFJQ1NwWlJyYjlOWlUzRWh4VzNiWXJkMW1SdDhtdlR4QWpJMWNuVnpEVjhjZV9OMzg5TU9aNDhIQVhmREtmZ2R0NXdfU0hrT21HazN3?oc=5",
+      "title": "OWENS: Queer classmates are not your enemy, no matter what MAGA says - The Cavalier Daily",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUZCd05Yd19JU3VISmxpZkV4WWNvd2lxMG8wVnMtRWtyaXl5ZEhOazk2RjRuLWIzV2JuS2lQd0ZPMFlodVFKbjFvSkJzbWNxTGtVeHpGWm8wX1ZwVXNSei1MU0dfdVFJQ1NwWlJyYjlOWlUzRWh4VzNiWXJkMW1SdDhtdlR4QWpJMWNuVnpEVjhjZV9OMzg5TU9aNDhIQVhmREtmZ2R0NXdfU0hrT21HazN3?oc=5",
+      "publishedAt": "2026-12-19T18:01:02.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMilwFBVV95cUxPd19xZXlaNFh3aXJoTFFGNlliS2tiUlNhbmplOGZEWlYydU1YNTJhaDFtTFpkRVpXWVI2YmFyRGhVSUt3TkZJWEhib1FBTWU1NlFJaFp5MlpwYWpkNUZ5RERZbklBX3R5OEo2eklCdzctN0NlMngwOWc0WE9KbnhCbzJ3eFlJZnhYbXNVZFRGZU14T0pMR3hB0gGcAUFVX3lxTE9xUmtqbVFqLTRFbXYtelBtQ0RFNVg2X25uQ0lnSm1HTGhWTmIzMXVRSDVpMExSRS14Tk1Ic0RyWFVZZmJPcWlSSEpnWHpFcUp5RGo1cDFTMmtqQTZpR0VuaU5yRTNTUVFjRVc3emM4ckVUaFJuM1FlY1QySlkzQVRCWE40ajhSVVdYVDFHUm1LOHE1WjV4cncxbXZUVg?oc=5",
-      "title": "Suits filed over policies on transgender athletes, Medicaid - The Center Square",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd19xZXlaNFh3aXJoTFFGNlliS2tiUlNhbmplOGZEWlYydU1YNTJhaDFtTFpkRVpXWVI2YmFyRGhVSUt3TkZJWEhib1FBTWU1NlFJaFp5MlpwYWpkNUZ5RERZbklBX3R5OEo2eklCdzctN0NlMngwOWc0WE9KbnhCbzJ3eFlJZnhYbXNVZFRGZU14T0pMR3hB0gGcAUFVX3lxTE9xUmtqbVFqLTRFbXYtelBtQ0RFNVg2X25uQ0lnSm1HTGhWTmIzMXVRSDVpMExSRS14Tk1Ic0RyWFVZZmJPcWlSSEpnWHpFcUp5RGo1cDFTMmtqQTZpR0VuaU5yRTNTUVFjRVc3emM4ckVUaFJuM1FlY1QySlkzQVRCWE40ajhSVVdYVDFHUm1LOHE1WjV4cncxbXZUVg?oc=5",
-      "publishedAt": "2026-12-18T21:10:00.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHh1VllQYnNxOWxCVlRMeFZEemFfQ0hnMWtqOExPQmVPZ3h0bF91YUU4cERmU3BMVVZBRVFQUEpKMEFnM0xrVUNiRnJ3THVjRV94TXFQNTRhMVU0NGw5NjFXVGViaEJQcGtyckwxdGlUTExSSURoeEdyeXJrUzByZWNUOXJsQjU5eWh0MExzVWlaWFdNMTBaZVNRUGFsU3dMeHlrYQ?oc=5",
-      "title": "Gay swimmer’s love story comes full circle with a beautiful wedding in the Canadian wilderness - OutSports",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHh1VllQYnNxOWxCVlRMeFZEemFfQ0hnMWtqOExPQmVPZ3h0bF91YUU4cERmU3BMVVZBRVFQUEpKMEFnM0xrVUNiRnJ3THVjRV94TXFQNTRhMVU0NGw5NjFXVGViaEJQcGtyckwxdGlUTExSSURoeEdyeXJrUzByZWNUOXJsQjU5eWh0MExzVWlaWFdNMTBaZVNRUGFsU3dMeHlrYQ?oc=5",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMingFBVV95cUxPeVZWcHNMRklSU0g4dDY0OVg5SThOd2tvSTBvVHRld3pndGZMWFhobWctamt5aDZ2bjN2QjBmTzQySHhuSmVoNTVUVldIQlo4SUVTZkRiYVFZVFdtdkVFcXdfZElHbXNBT1Q5SlFvZURzc1ZhM1IxcE55V09Cc1V3c016NGNaekVYWE5PallOWUIwMGhfSU81N1pfa2RKQQ?oc=5",
+      "title": "Still in uniform, but careers on hold: Transgender troops await court ruling - Stars and Stripes",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVZWcHNMRklSU0g4dDY0OVg5SThOd2tvSTBvVHRld3pndGZMWFhobWctamt5aDZ2bjN2QjBmTzQySHhuSmVoNTVUVldIQlo4SUVTZkRiYVFZVFdtdkVFcXdfZElHbXNBT1Q5SlFvZURzc1ZhM1IxcE55V09Cc1V3c016NGNaekVYWE5PallOWUIwMGhfSU81N1pfa2RKQQ?oc=5",
+      "publishedAt": "2026-12-15T02:01:59.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2770,10 +2770,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiywFBVV95cUxPaGNOeThQZ1Z3N3dlUHQ4MUdYeVpNZW1WT0g4bHd6V0JadDNnMHdtVEFwQjZrZGhNN3pvMXJveFY1VDJud2s1X1hvNGw1ak41QTNKeVB2aWNhTHowQ2kwYy1vdjZnWWczRFZLb2R6d2JfMVV1YnBTNGRtdjNSX0pkaXFDWUs0bW5CZVlDUmZBaFJRMVVXM09yMy1naTVmbF90cUtKcjdjd2lLMlVuRkw3YjJYMjUtT1NtYXBBdGlqdERGY2xwY1FWay1CQQ?oc=5",
-      "title": "Kim Mulkey has a gay star player and a lesbian assistant coach at LSU. Is she thawing? - OutSports",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaGNOeThQZ1Z3N3dlUHQ4MUdYeVpNZW1WT0g4bHd6V0JadDNnMHdtVEFwQjZrZGhNN3pvMXJveFY1VDJud2s1X1hvNGw1ak41QTNKeVB2aWNhTHowQ2kwYy1vdjZnWWczRFZLb2R6d2JfMVV1YnBTNGRtdjNSX0pkaXFDWUs0bW5CZVlDUmZBaFJRMVVXM09yMy1naTVmbF90cUtKcjdjd2lLMlVuRkw3YjJYMjUtT1NtYXBBdGlqdERGY2xwY1FWay1CQQ?oc=5",
-      "publishedAt": "2026-12-17T18:20:00.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHh1VllQYnNxOWxCVlRMeFZEemFfQ0hnMWtqOExPQmVPZ3h0bF91YUU4cERmU3BMVVZBRVFQUEpKMEFnM0xrVUNiRnJ3THVjRV94TXFQNTRhMVU0NGw5NjFXVGViaEJQcGtyckwxdGlUTExSSURoeEdyeXJrUzByZWNUOXJsQjU5eWh0MExzVWlaWFdNMTBaZVNRUGFsU3dMeHlrYQ?oc=5",
+      "title": "Gay swimmer’s love story comes full circle with a beautiful wedding in the Canadian wilderness - OutSports",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHh1VllQYnNxOWxCVlRMeFZEemFfQ0hnMWtqOExPQmVPZ3h0bF91YUU4cERmU3BMVVZBRVFQUEpKMEFnM0xrVUNiRnJ3THVjRV94TXFQNTRhMVU0NGw5NjFXVGViaEJQcGtyckwxdGlUTExSSURoeEdyeXJrUzByZWNUOXJsQjU5eWh0MExzVWlaWFdNMTBaZVNRUGFsU3dMeHlrYQ?oc=5",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2794,18 +2794,10 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUZCd05Yd19JU3VISmxpZkV4WWNvd2lxMG8wVnMtRWtyaXl5ZEhOazk2RjRuLWIzV2JuS2lQd0ZPMFlodVFKbjFvSkJzbWNxTGtVeHpGWm8wX1ZwVXNSei1MU0dfdVFJQ1NwWlJyYjlOWlUzRWh4VzNiWXJkMW1SdDhtdlR4QWpJMWNuVnpEVjhjZV9OMzg5TU9aNDhIQVhmREtmZ2R0NXdfU0hrT21HazN3?oc=5",
-      "title": "OWENS: Queer classmates are not your enemy, no matter what MAGA says - The Cavalier Daily",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUZCd05Yd19JU3VISmxpZkV4WWNvd2lxMG8wVnMtRWtyaXl5ZEhOazk2RjRuLWIzV2JuS2lQd0ZPMFlodVFKbjFvSkJzbWNxTGtVeHpGWm8wX1ZwVXNSei1MU0dfdVFJQ1NwWlJyYjlOWlUzRWh4VzNiWXJkMW1SdDhtdlR4QWpJMWNuVnpEVjhjZV9OMzg5TU9aNDhIQVhmREtmZ2R0NXdfU0hrT21HazN3?oc=5",
-      "publishedAt": "2026-12-19T18:01:02.000Z",
-      "sourceId": "gnews-en",
-      "sourceName": "Google News (EN - LGBT/Gay)"
-    },
-    {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMie0FVX3lxTE94ZlFPeFdNUWp5SllKNnEyQUIwaWg1X2dFREtpUThPU0p5UXhOd2xON2dKTEtBUXdoWU1JWE51bU5lYXJRVXF1bWNMRGg1TnBHRUthVUQwWVlFalplclVUMkJFMlJFYTVBV3IzbDFZTmp2Z0RlaVB3bnhMNA?oc=5",
-      "title": "San Francisco bartender suffers life-threatening injuries in ‘unprovoked’ customer attack at gay bar - Advocate.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94ZlFPeFdNUWp5SllKNnEyQUIwaWg1X2dFREtpUThPU0p5UXhOd2xON2dKTEtBUXdoWU1JWE51bU5lYXJRVXF1bWNMRGg1TnBHRUthVUQwWVlFalplclVUMkJFMlJFYTVBV3IzbDFZTmp2Z0RlaVB3bnhMNA?oc=5",
-      "publishedAt": "2026-12-15T20:26:18.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiywFBVV95cUxPaGNOeThQZ1Z3N3dlUHQ4MUdYeVpNZW1WT0g4bHd6V0JadDNnMHdtVEFwQjZrZGhNN3pvMXJveFY1VDJud2s1X1hvNGw1ak41QTNKeVB2aWNhTHowQ2kwYy1vdjZnWWczRFZLb2R6d2JfMVV1YnBTNGRtdjNSX0pkaXFDWUs0bW5CZVlDUmZBaFJRMVVXM09yMy1naTVmbF90cUtKcjdjd2lLMlVuRkw3YjJYMjUtT1NtYXBBdGlqdERGY2xwY1FWay1CQQ?oc=5",
+      "title": "Kim Mulkey has a gay star player and a lesbian assistant coach at LSU. Is she thawing? - OutSports",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaGNOeThQZ1Z3N3dlUHQ4MUdYeVpNZW1WT0g4bHd6V0JadDNnMHdtVEFwQjZrZGhNN3pvMXJveFY1VDJud2s1X1hvNGw1ak41QTNKeVB2aWNhTHowQ2kwYy1vdjZnWWczRFZLb2R6d2JfMVV1YnBTNGRtdjNSX0pkaXFDWUs0bW5CZVlDUmZBaFJRMVVXM09yMy1naTVmbF90cUtKcjdjd2lLMlVuRkw3YjJYMjUtT1NtYXBBdGlqdERGY2xwY1FWay1CQQ?oc=5",
+      "publishedAt": "2026-12-17T18:20:00.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2818,6 +2810,14 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMie0FVX3lxTE94ZlFPeFdNUWp5SllKNnEyQUIwaWg1X2dFREtpUThPU0p5UXhOd2xON2dKTEtBUXdoWU1JWE51bU5lYXJRVXF1bWNMRGg1TnBHRUthVUQwWVlFalplclVUMkJFMlJFYTVBV3IzbDFZTmp2Z0RlaVB3bnhMNA?oc=5",
+      "title": "San Francisco bartender suffers life-threatening injuries in ‘unprovoked’ customer attack at gay bar - Advocate.com",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94ZlFPeFdNUWp5SllKNnEyQUIwaWg1X2dFREtpUThPU0p5UXhOd2xON2dKTEtBUXdoWU1JWE51bU5lYXJRVXF1bWNMRGg1TnBHRUthVUQwWVlFalplclVUMkJFMlJFYTVBV3IzbDFZTmp2Z0RlaVB3bnhMNA?oc=5",
+      "publishedAt": "2026-12-15T20:26:18.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
       "id": "gnews-en:https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGp1Q3FHaUdBdjVIUi1wcDV1SEh5NWs3MTBmYUZSS0RQRUJXUW5vN3ZOMDAyR2tYaUdrN0JMeUNqQWZ0SllRcS1JM0g4R0REYU1DeWdJQkFPUEptdjdLbWNXYkZyUFVZTm5hRXQyMGZuVWZOVzVHSEtQLTZOSzU3ZUxFcTdiU2Y1Y1dwN0F4V21JU2Fac0xXV3RQTy1HUHpCcGlMbFRPM1VQT3BH?oc=5",
       "title": "Gay judo star had jaw broken by opponent who hasn't apologized - OutSports",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGp1Q3FHaUdBdjVIUi1wcDV1SEh5NWs3MTBmYUZSS0RQRUJXUW5vN3ZOMDAyR2tYaUdrN0JMeUNqQWZ0SllRcS1JM0g4R0REYU1DeWdJQkFPUEptdjdLbWNXYkZyUFVZTm5hRXQyMGZuVWZOVzVHSEtQLTZOSzU3ZUxFcTdiU2Y1Y1dwN0F4V21JU2Fac0xXV3RQTy1HUHpCcGlMbFRPM1VQT3BH?oc=5",
@@ -2826,10 +2826,18 @@
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
     {
-      "id": "gnews-en:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDRiQXVPYVlyUHloTkh6T1BrS1p1eFp6OWZzM0pvQWg1TlhxMkM0Y1Z1OWxNT0RMVDVxX1JMWi01a0FKeEtyTFRjOWRLOHpfSy02VWVjR2lhMUF4cm53T3FrYV91Y1ZqUDdIdlA4amtQRWRsRzY0WUV6Ykx1YUlQc2pZWE1FVTJxTEEw?oc=5",
-      "title": "As You Are, a D.C. queer bar, was beloved. That didn’t pay the bills. - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDRiQXVPYVlyUHloTkh6T1BrS1p1eFp6OWZzM0pvQWg1TlhxMkM0Y1Z1OWxNT0RMVDVxX1JMWi01a0FKeEtyTFRjOWRLOHpfSy02VWVjR2lhMUF4cm53T3FrYV91Y1ZqUDdIdlA4amtQRWRsRzY0WUV6Ykx1YUlQc2pZWE1FVTJxTEEw?oc=5",
-      "publishedAt": "2026-12-17T19:00:01.000Z",
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVNld3ROY1p0dThiMW5JZFdrNE0tSkxKM0tuNWZzUmxxQk04OWVpNWltMjZPRFhUaHNvQVBURzVMaDdrdjBFaWlTMFV3QUJGZGlCY3o3bFRKVWlGcFdGb25aOUdQQno5Yl9yN2dnTC0ySVhrdGRBeHhVSjJ2cWZNbTVlQUNxUFc3aG90d2ttd1hySDFLNnZ3eDJaYmNxYVJvRXc?oc=5",
+      "title": "Lore Drop: Denée Benton and Louisa Jacobson Had Their Gay Awakenings Together - Jezebel",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVNld3ROY1p0dThiMW5JZFdrNE0tSkxKM0tuNWZzUmxxQk04OWVpNWltMjZPRFhUaHNvQVBURzVMaDdrdjBFaWlTMFV3QUJGZGlCY3o3bFRKVWlGcFdGb25aOUdQQno5Yl9yN2dnTC0ySVhrdGRBeHhVSjJ2cWZNbTVlQUNxUFc3aG90d2ttd1hySDFLNnZ3eDJaYmNxYVJvRXc?oc=5",
+      "publishedAt": "2026-12-17T20:38:17.000Z",
+      "sourceId": "gnews-en",
+      "sourceName": "Google News (EN - LGBT/Gay)"
+    },
+    {
+      "id": "gnews-en:https://news.google.com/rss/articles/CBMingFBVV95cUxQakRzY0gxTWJ0OG1HdWZDdVhld21rNFlZXzFoalppMWgtZmlSQXFnV2RINUZiY3NYU09Lc3RZdk50UklDSXBmZHVxNkhNSkQ4QzZxcXl6aGVIb0tERnlGUXE0bTZOVnc3T21lVEREWFlRLU5BWV9rWE9ZUmJNOGl0c2t6VTdSdDVVbkhtMmJpTFZBM2ljRHBRM2xLSndKQQ?oc=5",
+      "title": "Ghanaian lawmakers once again approve anti-LGBTQ bill - Washington Blade",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakRzY0gxTWJ0OG1HdWZDdVhld21rNFlZXzFoalppMWgtZmlSQXFnV2RINUZiY3NYU09Lc3RZdk50UklDSXBmZHVxNkhNSkQ4QzZxcXl6aGVIb0tERnlGUXE0bTZOVnc3T21lVEREWFlRLU5BWV9rWE9ZUmJNOGl0c2t6VTdSdDVVbkhtMmJpTFZBM2ljRHBRM2xLSndKQQ?oc=5",
+      "publishedAt": "2026-12-14T19:31:50.000Z",
       "sourceId": "gnews-en",
       "sourceName": "Google News (EN - LGBT/Gay)"
     },
@@ -2858,18 +2866,26 @@
       "sourceName": "Google 新闻（今日头条）"
     },
     {
-      "id": "gnews-toutiao:https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZWo0VTJ4NVp3RHlOUDd5bk1mN3dNYmMzWFYxZEdONlJoSEd0OFdMeElMOS11WXhNSXJsLUVfbGlLQlRsWDJ1YTZmSHV5dXVZRTNMZWt3?oc=5",
-      "title": "梁杰财案的三个凶手被悬赏了，听说雇凶者在中国台湾。#梁杰财 - 今日头条",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZWo0VTJ4NVp3RHlOUDd5bk1mN3dNYmMzWFYxZEdONlJoSEd0OFdMeElMOS11WXhNSXJsLUVfbGlLQlRsWDJ1YTZmSHV5dXVZRTNMZWt3?oc=5",
-      "publishedAt": "2026-12-15T22:22:42.000Z",
+      "id": "gnews-toutiao:https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTRHpFTHFNRlVZVnlKdHIyc1kzNDVManZRcVdwRzhzenVFRFhHQW01Wi1BYUJZZzlzcjRQa3c4Y2VLSnhUZjUwTHlBU2NuZk1ad3gzMjhR?oc=5",
+      "title": "记住这个暖心号码！全国退役军人服务热线 12397。有相关难题直接拨打 - 今日头条",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTRHpFTHFNRlVZVnlKdHIyc1kzNDVManZRcVdwRzhzenVFRFhHQW01Wi1BYUJZZzlzcjRQa3c4Y2VLSnhUZjUwTHlBU2NuZk1ad3gzMjhR?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
       "sourceId": "gnews-toutiao",
       "sourceName": "Google 新闻（今日头条）"
     },
     {
-      "id": "gnews-toutiao:https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ub0VyMUVUQVk0N0JvaTROeDJrSFZITjBnbEViLVhTNFpfV3pMR09DYk9LQ0JhS2p6elZxNGYyVVVyZjd1SUJYd2VXSHI5YlhiZTJlamNR?oc=5",
-      "title": "郑荣达教授因病在广州逝世 享年九十岁去年十月广州南方学院的讲座上，他还 - 今日头条",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ub0VyMUVUQVk0N0JvaTROeDJrSFZITjBnbEViLVhTNFpfV3pMR09DYk9LQ0JhS2p6elZxNGYyVVVyZjd1SUJYd2VXSHI5YlhiZTJlamNR?oc=5",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "id": "gnews-toutiao:https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUVZKUnZNa3F0a2VKbHpndWtUVXN5bDNLZnNYcnZQM1I5R1NSRXFWWHRVZl9mSHJiSU1JSlo4UEpOSnA4alRmZUF1OEtySVIwdmR0Yk1R?oc=5",
+      "title": "老小区加装电梯别乱出钱！出钱业主竟是建设方，出事要连带赔钱 - 今日头条",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrUVZKUnZNa3F0a2VKbHpndWtUVXN5bDNLZnNYcnZQM1I5R1NSRXFWWHRVZl9mSHJiSU1JSlo4UEpOSnA4alRmZUF1OEtySVIwdmR0Yk1R?oc=5",
+      "publishedAt": "2026-12-19T12:31:28.000Z",
+      "sourceId": "gnews-toutiao",
+      "sourceName": "Google 新闻（今日头条）"
+    },
+    {
+      "id": "gnews-toutiao:https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZWo0VTJ4NVp3RHlOUDd5bk1mN3dNYmMzWFYxZEdONlJoSEd0OFdMeElMOS11WXhNSXJsLUVfbGlLQlRsWDJ1YTZmSHV5dXVZRTNMZWt3?oc=5",
+      "title": "梁杰财案的三个凶手被悬赏了，听说雇凶者在中国台湾。#梁杰财 - 今日头条",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56ZWo0VTJ4NVp3RHlOUDd5bk1mN3dNYmMzWFYxZEdONlJoSEd0OFdMeElMOS11WXhNSXJsLUVfbGlLQlRsWDJ1YTZmSHV5dXVZRTNMZWt3?oc=5",
+      "publishedAt": "2026-12-15T22:22:42.000Z",
       "sourceId": "gnews-toutiao",
       "sourceName": "Google 新闻（今日头条）"
     },
@@ -2894,14 +2910,6 @@
       "title": "Baijiahao - 百度 - Baijiahao",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0eW5OMExYaVpySzdfQlZYbGQ3Q1ZiNHd0cm0yVjRCdHJLNHBCdzczdTk0X3NhM2xZeUhFdEVScHJ4eDE0WEtId2FSVDJoMmZkRDQxSmJhc1pueFZNNTd0RA?oc=5",
       "publishedAt": "2026-12-19T04:48:03.000Z",
-      "sourceId": "gnews-baidu",
-      "sourceName": "Google 新闻（百度/百家号）"
-    },
-    {
-      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pR1FLdXV1WmxkaHJGbGdmZy1kUlJ4cGNkaHYyS0JITkVhYnNKUnhoZ250TkctNi1ZeUpXMlJsTHpZeWtHc3BNQjgxNGUyNjhIM0tJMlMwM3dwWktiTUtKVw?oc=5",
-      "title": "Baijiahao - 百度 - Baijiahao",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pR1FLdXV1WmxkaHJGbGdmZy1kUlJ4cGNkaHYyS0JITkVhYnNKUnhoZ250TkctNi1ZeUpXMlJsTHpZeWtHc3BNQjgxNGUyNjhIM0tJMlMwM3dwWktiTUtKVw?oc=5",
-      "publishedAt": "2026-12-17T03:53:05.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -2938,14 +2946,6 @@
       "sourceName": "Google 新闻（百度/百家号）"
     },
     {
-      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBiYXZJeXdIR1NKM20zcDg5UXZzOG9pMjJZYkFzc3hCYld6WGRXakhrLTZmbk9TTFlETjNKcnZ0TXk2RkVrNUFVMUFwa1RlVTRsek9UcFFFT3g3RDBwZ2dkYk9YVTZRdWhRNHdkTG9PUGU3NEEyTTAtZFo2YUU?oc=5",
-      "title": "无法忘却的同志电影盘点：10部经典催泪神作推荐 - 百度一下",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiYXZJeXdIR1NKM20zcDg5UXZzOG9pMjJZYkFzc3hCYld6WGRXakhrLTZmbk9TTFlETjNKcnZ0TXk2RkVrNUFVMUFwa1RlVTRsek9UcFFFT3g3RDBwZ2dkYk9YVTZRdWhRNHdkTG9PUGU3NEEyTTAtZFo2YUU?oc=5",
-      "publishedAt": "2026-12-15T08:19:31.000Z",
-      "sourceId": "gnews-baidu",
-      "sourceName": "Google 新闻（百度/百家号）"
-    },
-    {
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE90Z21uNE53djBuTzJTZEhGQjV2bjBQTHhzWG1qVEo5NEptREY3NDB4ZDdXZjZCNW1NMHVwM21KUDN4bk9aSjg4QzRXb21IOVNCTjRJTElNRUhHTzl2S3hVMkhQZ1p5U3FwS2JvV1JFX3dJa2V3clJZcllSUmo?oc=5",
       "title": "老同志在团队中要起到什么作用？四个维度与落地方法全解析 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90Z21uNE53djBuTzJTZEhGQjV2bjBQTHhzWG1qVEo5NEptREY3NDB4ZDdXZjZCNW1NMHVwM21KUDN4bk9aSjg4QzRXb21IOVNCTjRJTElNRUhHTzl2S3hVMkhQZ1p5U3FwS2JvV1JFX3dJa2V3clJZcllSUmo?oc=5",
@@ -2974,6 +2974,14 @@
       "title": "台湾同志题材电影盘点：10部经典高分代表作清单 - 百度一下",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04S2dKUERQTUE4b1VKYV9tdzZjckt0OUlBYmliN3NQRjdHMXZMeTYyTmlNek9wWHN4eHVuX01IUmhBQkpQUTNPV1FqVElQWUh5YVQwcGNmNkZ3clVUZUlxdjZPMjNFTVlKR0tVQTFHUzV0bUJmR29FRlJMTl8?oc=5",
       "publishedAt": "2026-12-15T11:12:37.000Z",
+      "sourceId": "gnews-baidu",
+      "sourceName": "Google 新闻（百度/百家号）"
+    },
+    {
+      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBiYXZJeXdIR1NKM20zcDg5UXZzOG9pMjJZYkFzc3hCYld6WGRXakhrLTZmbk9TTFlETjNKcnZ0TXk2RkVrNUFVMUFwa1RlVTRsek9UcFFFT3g3RDBwZ2dkYk9YVTZRdWhRNHdkTG9PUGU3NEEyTTAtZFo2YUU?oc=5",
+      "title": "无法忘却的同志电影盘点：10部经典催泪神作推荐 - 百度一下",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiYXZJeXdIR1NKM20zcDg5UXZzOG9pMjJZYkFzc3hCYld6WGRXakhrLTZmbk9TTFlETjNKcnZ0TXk2RkVrNUFVMUFwa1RlVTRsek9UcFFFT3g3RDBwZ2dkYk9YVTZRdWhRNHdkTG9PUGU3NEEyTTAtZFo2YUU?oc=5",
+      "publishedAt": "2026-12-15T08:19:31.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3101,7 +3109,7 @@
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE04SWtNREZKdGx2UGhCVHhZdE84MklZSUxQV284NUFZV2tBdEhkUG9HRDhQeDZEZjNyTUh4NVRQcDloVnBaVzhXOWY3WDZVdWFpQzFnbVhrZXVHS2tuSExvYTFpazh2dmszWnVoQ1YxNm5YV1VTTWZ4MkpQRmw?oc=5",
       "title": "0和1在男男关系中代表什么？角色划分与衍生说法科普 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04SWtNREZKdGx2UGhCVHhZdE84MklZSUxQV284NUFZV2tBdEhkUG9HRDhQeDZEZjNyTUh4NVRQcDloVnBaVzhXOWY3WDZVdWFpQzFnbVhrZXVHS2tuSExvYTFpazh2dmszWnVoQ1YxNm5YV1VTTWZ4MkpQRmw?oc=5",
-      "publishedAt": "2026-12-18T22:14:28.000Z",
+      "publishedAt": "2026-12-15T05:55:21.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3115,7 +3123,7 @@
     },
     {
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE1HYVpDbUEtVmYyTG80c2NDM1RXQ3RBZ0twUTBIcXp2NFV2eDR2b0Zpb1JESVAzZ0dManY3a2xMVlZlcUY1aUNNcEM0YmthWkVqc1VuM0lYU25UWWxISEZCVkJpQWU3NU90cG5CNVIwR1VxOVd1OXN4NllUV0w?oc=5",
-      "title": "LGBTQ是什么意思？一文读懂五个字母的含义与区别 - 百度一下",
+      "title": "LGBTQ是什么意思？一文读懂五个字母的含义与区别 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HYVpDbUEtVmYyTG80c2NDM1RXQ3RBZ0twUTBIcXp2NFV2eDR2b0Zpb1JESVAzZ0dManY3a2xMVlZlcUY1aUNNcEM0YmthWkVqc1VuM0lYU25UWWxISEZCVkJpQWU3NU90cG5CNVIwR1VxOVd1OXN4NllUV0w?oc=5",
       "publishedAt": "2026-12-16T15:06:00.000Z",
       "sourceId": "gnews-baidu",
@@ -3275,7 +3283,7 @@
     },
     {
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE1JNThVNUJ4M0xGSlRzRGliOE5VTUljcWk5SHhEUzFSNnpYUXloemMyU3luR3RpTVNBN0o0RmxNcjMxSXhtME1fWjUyZklEUWdKTV9ZR0RXNGxvOHZvazRlYXpKS2U3VUVuRDJTU3A0Z1Y4OGRlUVZLMXRDa08?oc=5",
-      "title": "出柜在东柏林：东德首部同性恋电影讲了什么？ - 百度一下",
+      "title": "出柜在东柏林：东德首部同性恋电影讲了什么？ - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JNThVNUJ4M0xGSlRzRGliOE5VTUljcWk5SHhEUzFSNnpYUXloemMyU3luR3RpTVNBN0o0RmxNcjMxSXhtME1fWjUyZklEUWdKTV9ZR0RXNGxvOHZvazRlYXpKS2U3VUVuRDJTU3A0Z1Y4OGRlUVZLMXRDa08?oc=5",
       "publishedAt": "2026-12-15T04:07:04.000Z",
       "sourceId": "gnews-baidu",
@@ -3309,7 +3317,7 @@
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBrWklocnRuX3h6RHJ5S3ZDSkRvT2p5MVF1ekt0eFhOckJBVzdqN2hjRWpEVjZVYnhtU19rZlFoT0RReTN3UHAtbGxTWEphTVBoVHZmcnNrSUI1TW80MHlEcjI2U1N4Zzl5WG5zVzdGZnJZWVp6Wnd4ckdpaGg?oc=5",
       "title": "10部必看同性恋题材动漫：从经典神作到2026新番 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrWklocnRuX3h6RHJ5S3ZDSkRvT2p5MVF1ekt0eFhOckJBVzdqN2hjRWpEVjZVYnhtU19rZlFoT0RReTN3UHAtbGxTWEphTVBoVHZmcnNrSUI1TW80MHlEcjI2U1N4Zzl5WG5zVzdGZnJZWVp6Wnd4ckdpaGg?oc=5",
-      "publishedAt": "2026-12-14T11:52:57.000Z",
+      "publishedAt": "2026-12-19T11:34:05.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3458,14 +3466,6 @@
       "sourceName": "Google 新闻（百度/百家号）"
     },
     {
-      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMidkFVX3lxTE9adDRWaUQ5UUpkbm4yMzhjMk50X2xaQ19oNWxNM20zZTZXTEZ0UUFYZ3o4Wm84bHZWZUFvcWRqMTFfN01oNDU2LVBOc0VIS0htNllsdU1rNFhqbUJldWt5Q056QmxLVVRBUF95UHU5a1dBcjJudWc?oc=5",
-      "title": "孕妇可以吃调味品吗？ - 百度一下",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9adDRWaUQ5UUpkbm4yMzhjMk50X2xaQ19oNWxNM20zZTZXTEZ0UUFYZ3o4Wm84bHZWZUFvcWRqMTFfN01oNDU2LVBOc0VIS0htNllsdU1rNFhqbUJldWt5Q056QmxLVVRBUF95UHU5a1dBcjJudWc?oc=5",
-      "publishedAt": "2026-12-14T21:18:17.000Z",
-      "sourceId": "gnews-baidu",
-      "sourceName": "Google 新闻（百度/百家号）"
-    },
-    {
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE95M2lkQmNaU2QxLVJLMlgzZnFnQlJPN1h6UkVVb1A5ZF9mY0RBVTF0OU4zUjk4a25WVS1SdmdVUXBoZjRTOWRxem85V3hkNmhLY0NEaUEwb0dNRmxYOEZpT0I1U3h6c2Y2Z0JMdlU5ZUpwQm1Bckt5SzBwR0o?oc=5",
       "title": "友跨是什么意思？一文读懂这个网络流行语的含义与用法 - 百度一下",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95M2lkQmNaU2QxLVJLMlgzZnFnQlJPN1h6UkVVb1A5ZF9mY0RBVTF0OU4zUjk4a25WVS1SdmdVUXBoZjRTOWRxem85V3hkNmhLY0NEaUEwb0dNRmxYOEZpT0I1U3h6c2Y2Z0JMdlU5ZUpwQm1Bckt5SzBwR0o?oc=5",
@@ -3486,6 +3486,14 @@
       "title": "transgender、ladyboy、TS是什么意思？一文讲清三者区别与正确译法 - 百度一下",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zZ0ZTdllLUUMwZ2luQ0s5UUJweXZ5cU9VcGxqVGRuZmYxSGFuSzc4cU1iOXNFVlB4WF9Xc2pId3NYS2dGanhyUWhRTGNtN05YQ2F4a3hLVWJNWDRPeDQ3ckV1LWdPeVpuRGlkbWRWaXZvQmlYMkUyRmNrS0I?oc=5",
       "publishedAt": "2026-12-16T02:47:14.000Z",
+      "sourceId": "gnews-baidu",
+      "sourceName": "Google 新闻（百度/百家号）"
+    },
+    {
+      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBIS2NyMXNvR0FDcWtUY1dKLVJxQUlyU1p2Zklid0lwZGVZSHhtS25GbDN1Nmt5bFVudWJVMDA2eldiR3YxcnZTaFg1N2k1TDVIOVNpWU4wY09ESXd3RklFaUtEdlpMT2J2WndhbHI4STllNWdhMkRia19fMkM?oc=5",
+      "title": "queer是什么意思？从词源到当代用法的完整解读 - 百度一下",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIS2NyMXNvR0FDcWtUY1dKLVJxQUlyU1p2Zklid0lwZGVZSHhtS25GbDN1Nmt5bFVudWJVMDA2eldiR3YxcnZTaFg1N2k1TDVIOVNpWU4wY09ESXd3RklFaUtEdlpMT2J2WndhbHI4STllNWdhMkRia19fMkM?oc=5",
+      "publishedAt": "2026-12-15T03:53:35.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3534,6 +3542,22 @@
       "title": "美国同志剧有哪些值得看？盘点10部高分经典与近期热门 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11QVB3ajRDbG5mSm5mbVBLZHpVVGRuOGMtcVBPRVRwWExnRzFzV0xzX3FMSi1LU0xubTAwZDhsRXhqVW9fYVhKYklQWllCNHJDS25QQXR4dGFBYlh3VFBvNFR4MmVCdFJsRGNlNm1BRms1RzhxTDdHcHVzM24?oc=5",
       "publishedAt": "2026-12-14T14:15:17.000Z",
+      "sourceId": "gnews-baidu",
+      "sourceName": "Google 新闻（百度/百家号）"
+    },
+    {
+      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE44Q0Ric1Z0cmtocVlqOFFNcE9aM3FkV09ITU56NGxiekladmlBYXdNbW5UU3p5Q2RvM1BkN1k5b0Vra3JXTWFOdmNHZ1FtZzlhNGZNSXRVNlJ6ZjdQM3JWeFVZS0swWWZraUgtbXpHcldxY1dnYllibEVtdGQ?oc=5",
+      "title": "LGBT代表什么？一文读懂四个字母的含义与群体范围 - 百度一下",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44Q0Ric1Z0cmtocVlqOFFNcE9aM3FkV09ITU56NGxiekladmlBYXdNbW5UU3p5Q2RvM1BkN1k5b0Vra3JXTWFOdmNHZ1FtZzlhNGZNSXRVNlJ6ZjdQM3JWeFVZS0swWWZraUgtbXpHcldxY1dnYllibEVtdGQ?oc=5",
+      "publishedAt": "2026-12-15T04:18:57.000Z",
+      "sourceId": "gnews-baidu",
+      "sourceName": "Google 新闻（百度/百家号）"
+    },
+    {
+      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFB3X2ZEX2NFRFJCQW13MEo0QVdiLTc4TTNJZWVvbXo1QjNhMkRiU19JaUVoMDdoU1ZWdlZqa1Z6dHdtaHJGcEhSQlFFRXV6bW9XR3lQMU8xRlZzOHVXRmkwTzFRZTFvaW9rWjFNdTAwbE1PMFRSR0NBUnRJQjI?oc=5",
+      "title": "LGBT是什么意思？一文读懂各字母含义与群体构成 - 百度一下",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3X2ZEX2NFRFJCQW13MEo0QVdiLTc4TTNJZWVvbXo1QjNhMkRiU19JaUVoMDdoU1ZWdlZqa1Z6dHdtaHJGcEhSQlFFRXV6bW9XR3lQMU8xRlZzOHVXRmkwTzFRZTFvaW9rWjFNdTAwbE1PMFRSR0NBUnRJQjI?oc=5",
+      "publishedAt": "2026-12-15T14:21:49.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3626,6 +3650,14 @@
       "sourceName": "Google 新闻（百度/百家号）"
     },
     {
+      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBneTd5OExmUVZ6N09rVnFkTUVIc2RsUXZEX1BzWE9oam5XTjc4RkVRSUNReU4wQ2FxRUZnTVJraVFlaFhCa0xwaFQwUzNSTlg2OGpiUjdzdTZoM0NJWElFcWhTbk92MDYxMVZjQTVtOVhuM05QZThDVWVQVlg?oc=5",
+      "title": "同志的由来：从志同道合到性少数称谓的千年演变 - 百度一下",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBneTd5OExmUVZ6N09rVnFkTUVIc2RsUXZEX1BzWE9oam5XTjc4RkVRSUNReU4wQ2FxRUZnTVJraVFlaFhCa0xwaFQwUzNSTlg2OGpiUjdzdTZoM0NJWElFcWhTbk92MDYxMVZjQTVtOVhuM05QZThDVWVQVlg?oc=5",
+      "publishedAt": "2026-12-15T18:13:16.000Z",
+      "sourceId": "gnews-baidu",
+      "sourceName": "Google 新闻（百度/百家号）"
+    },
+    {
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE5VSENqVk5SZ25fczZBQVZoMDQxb0JYb1FtTnV5aEkxcDJtNVN6XzZPOUM3OGxYaXJZM25PN0w1MkZMdUcwcHVvR3JqajRXeFlnOVlsT1F3MnNXR2RmMU1BY0dIWjNxdTRleXRsT3VUcVdDaHpnSE41SmFCZEI?oc=5",
       "title": "女女性恋和女同到底有什么区别？一文讲清概念、用法与尊重表达 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VSENqVk5SZ25fczZBQVZoMDQxb0JYb1FtTnV5aEkxcDJtNVN6XzZPOUM3OGxYaXJZM25PN0w1MkZMdUcwcHVvR3JqajRXeFlnOVlsT1F3MnNXR2RmMU1BY0dIWjNxdTRleXRsT3VUcVdDaHpnSE41SmFCZEI?oc=5",
@@ -3661,7 +3693,7 @@
       "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBMdm9ucU9kV2I0QUhHT29INkJOR21wSGNVbk11Mm1CdjZaeklLYTlndDZXLXI5aU5TemF6ZGxqdVktODJwTXFkMmVIT0t6Q3hCX2xFMXlwRkJQbW8ySXRhTzdIclBEWEZLc2NIOXlHV0NwcG1odjZJcUhHajM?oc=5",
       "title": "同性恋是什么生肖？一文讲清生肖判定规则与常见误区 - 百度",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMdm9ucU9kV2I0QUhHT29INkJOR21wSGNVbk11Mm1CdjZaeklLYTlndDZXLXI5aU5TemF6ZGxqdVktODJwTXFkMmVIT0t6Q3hCX2xFMXlwRkJQbW8ySXRhTzdIclBEWEZLc2NIOXlHV0NwcG1odjZJcUhHajM?oc=5",
-      "publishedAt": "2026-12-14T13:38:29.000Z",
+      "publishedAt": "2026-12-19T08:25:55.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3670,22 +3702,6 @@
       "title": "婆媳关系怎么维持？当儿媳是同性恋者，三个原则让家庭更和睦 - 百度一下",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDdThUZWZGRnc4dnB2c1o0eUp6Y1dvc1VTNEkyZ0lCclZSZGdfb2RZaW43TXA5X0x3RkVzdHgtR3FjUjE4UWNDV1BxN01XTE1BVzNtdTZObGtXYkVxdDdMcGMyOVdVX0tBakVWUUNaamlFUmpFSlJURHNRMXI?oc=5",
       "publishedAt": "2026-12-15T17:14:43.000Z",
-      "sourceId": "gnews-baidu",
-      "sourceName": "Google 新闻（百度/百家号）"
-    },
-    {
-      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTFBjVVBmMTE4QnprUlFsQ3djVk5sM0FFMVB3eW01RXBBSGVPa3VYWHBOX1RxT0pGRW80S1cwbG0zMkpwRERaRzMtNWd6b1MzVjBhYmtpbWxJQzhNWEdMd05mUklrSGp1RjZseG5WNE40TFhjQjlWNUxSMGMzNXU?oc=5",
-      "title": "LGBT代表什么？一文读懂LGBTQIA+各字母含义与群体分类 - 百度一下",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjVVBmMTE4QnprUlFsQ3djVk5sM0FFMVB3eW01RXBBSGVPa3VYWHBOX1RxT0pGRW80S1cwbG0zMkpwRERaRzMtNWd6b1MzVjBhYmtpbWxJQzhNWEdMd05mUklrSGp1RjZseG5WNE40TFhjQjlWNUxSMGMzNXU?oc=5",
-      "publishedAt": "2026-12-15T13:24:42.000Z",
-      "sourceId": "gnews-baidu",
-      "sourceName": "Google 新闻（百度/百家号）"
-    },
-    {
-      "id": "gnews-baidu:https://news.google.com/rss/articles/CBMifEFVX3lxTE9HV0VxQW1zSTFyek51SzdyZmVlS1FLMm1NR0lhUFdkUlJTWlhWaW9MYU5YSnkwbnBkT1NXUUg0ckZTcWtjYi05bVN2a1VQOE42WlJvejlYbFhhRG5Kb3BQRHdEd2J3VTd5MGVLQVVuWE5BLUc5dERsNmF0Xzk?oc=5",
-      "title": "faggot是什么意思？词源、用法与冒犯性解析 - 百度",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HV0VxQW1zSTFyek51SzdyZmVlS1FLMm1NR0lhUFdkUlJTWlhWaW9MYU5YSnkwbnBkT1NXUUg0ckZTcWtjYi05bVN2a1VQOE42WlJvejlYbFhhRG5Kb3BQRHdEd2J3VTd5MGVLQVVuWE5BLUc5dERsNmF0Xzk?oc=5",
-      "publishedAt": "2026-12-19T13:27:50.000Z",
       "sourceId": "gnews-baidu",
       "sourceName": "Google 新闻（百度/百家号）"
     },
@@ -3714,6 +3730,14 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjE4WmduY0locTg3Q25Od0JDVkZjY1Vzc3MtbHR1NVF6Y1dOVm1FbFBNdjVKOVZSSjFEOXhDLVUzS2hWQVdKM2VpZnQwS2lFOFlpZEZOWHJLamhrVXA2eHhQcnY4cWVZeF9Qa0hxa19MYl9uMkFjZTBwN1FjelRpZk5kMWhLdFkzdVBQNHl5ZE1zY1ZLZEdwM2VzUW9PcTNKYWNGQ0prZw?oc=5",
+      "title": "小陳同志🇨🇳的主页 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjE4WmduY0locTg3Q25Od0JDVkZjY1Vzc3MtbHR1NVF6Y1dOVm1FbFBNdjVKOVZSSjFEOXhDLVUzS2hWQVdKM2VpZnQwS2lFOFlpZEZOWHJLamhrVXA2eHhQcnY4cWVZeF9Qa0hxa19MYl9uMkFjZTBwN1FjelRpZk5kMWhLdFkzdVBQNHl5ZE1zY1ZLZEdwM2VzUW9PcTNKYWNGQ0prZw?oc=5",
+      "publishedAt": "2026-12-19T08:39:27.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfQk9mWXpieU5IMl9ydDlZQWFzb1FtUXBqendjMWhEeTNXZXd1eTE2b085d1d5ZnhPREg3OGwwX0Z2TVV4RnZaTjRvU3lLWUE5LURWNzFGTno3S3M0V0IwbjlR?oc=5",
       "title": "@小雷同志创作的原声 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfQk9mWXpieU5IMl9ydDlZQWFzb1FtUXBqendjMWhEeTNXZXd1eTE2b085d1d5ZnhPREg3OGwwX0Z2TVV4RnZaTjRvU3lLWUE5LURWNzFGTno3S3M0V0IwbjlR?oc=5",
@@ -3738,10 +3762,18 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
-      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YM3hrRmU0aFY1QzJDcDNOaWptOXJaWXZfb0JySTFxS0IzR3c0N29DT2ZKWWdXWXA0amxKM1VNVm1KVml4X1VrMTJjUXQzc24wSTlval94U2FHYWhkUmc?oc=5",
-      "title": "三角洲2k怎么4:3 - 抖音",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YM3hrRmU0aFY1QzJDcDNOaWptOXJaWXZfb0JySTFxS0IzR3c0N29DT2ZKWWdXWXA0amxKM1VNVm1KVml4X1VrMTJjUXQzc24wSTlval94U2FHYWhkUmc?oc=5",
-      "publishedAt": "2025-12-10T20:25:08.000Z",
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVF0bGdORXlDMnlVcmd4djdVS1J4aUpOb3IxOTdQdnlaZWxLdDFIdjNfM3U1VlRkSDh6TDM1RmNYcVlkdTF2QXVFekZzZ0VqeGpLVUdhZkM2c184a1ZJUXlEYjRHUzBldVZmdWRiakhiWlJ0dTZrWlJxU0h6WHMwR3YzNE5EbTFBZGlRSXg0bWk?oc=5",
+      "title": "渡己观山河的主页 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVF0bGdORXlDMnlVcmd4djdVS1J4aUpOb3IxOTdQdnlaZWxLdDFIdjNfM3U1VlRkSDh6TDM1RmNYcVlkdTF2QXVFekZzZ0VqeGpLVUdhZkM2c184a1ZJUXlEYjRHUzBldVZmdWRiakhiWlJ0dTZrWlJxU0h6WHMwR3YzNE5EbTFBZGlRSXg0bWk?oc=5",
+      "publishedAt": "2026-12-19T21:24:34.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwRTV5STVpeFVwT254c21FaFNkV0tJUDZaWmdnaXFoLVdrUG9qYmFsRTZ6MDBvRklsUGlYODNiVmlDZ1JSdjAyNlpVeG81aWpyVzlYN0ZyaHliYmE5WkNTZU1SVUxjUQ?oc=5",
+      "title": "12月19日，湖南长沙，30余位文学名家偶遇长沙雪，著名作家走上雪地背诵毛泽东诗词《沁园春·长沙》，听闻毛主席冬天洗冷水澡非常感慨：我们要不怕吃苦。 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwRTV5STVpeFVwT254c21FaFNkV0tJUDZaWmdnaXFoLVdrUG9qYmFsRTZ6MDBvRklsUGlYODNiVmlDZ1JSdjAyNlpVeG81aWpyVzlYN0ZyaHliYmE5WkNTZU1SVUxjUQ?oc=5",
+      "publishedAt": "2026-12-19T10:25:14.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -3810,14 +3842,6 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
-      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwaTZBRnlpbVZqY1FPaFAxckF2TnlLMzNrcnFJZGtCUFF1Ym9ia2h2cFU1RTh3Ny1CTGFqZFNNQlh4TlNaQVEyZkxTS0tJN2FFc2tmQWlKYzdTNi1Z?oc=5",
-      "title": "6.3 Astra 模型推断字迹 #codex #chatgpt #6.3astra #文明 #科技 - 抖音",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwaTZBRnlpbVZqY1FPaFAxckF2TnlLMzNrcnFJZGtCUFF1Ym9ia2h2cFU1RTh3Ny1CTGFqZFNNQlh4TlNaQVEyZkxTS0tJN2FFc2tmQWlKYzdTNi1Z?oc=5",
-      "publishedAt": "2026-12-13T08:00:38.000Z",
-      "sourceId": "gnews-douyin",
-      "sourceName": "Google 新闻（抖音）"
-    },
-    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXkFVX3lxTE94eFpVOHdpejJlekpLOVFfVlVEdU1mM3BpeDdISHJtcTBMbVg1bEhxRkIxbDB6eDNHeE1zOG0zUVpEaFBYTTBiaUxtZmt2dU5aa0lySmJBb0NHWHFyNmc?oc=5",
       "title": "ps5可以玩烽火14吗 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94eFpVOHdpejJlekpLOVFfVlVEdU1mM3BpeDdISHJtcTBMbVg1bEhxRkIxbDB6eDNHeE1zOG0zUVpEaFBYTTBiaUxtZmt2dU5aa0lySmJBb0NHWHFyNmc?oc=5",
@@ -3834,10 +3858,42 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kT0t3Z3FxamRWeTdrM1pLWjBxRVpOTHdLWHBoZzhVQVNYX0kwdjFzTUE4bVJlOGdncjMxZ3l1Q1dtZFoxNGdFYTNEclJzcENmX3JKRVFNZ2QzZjdl?oc=5",
+      "title": "寒潮中的双向奔赴 民警回访高龄老人 送去生活物资 #警民dou平安 #暖心 #寒潮 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kT0t3Z3FxamRWeTdrM1pLWjBxRVpOTHdLWHBoZzhVQVNYX0kwdjFzTUE4bVJlOGdncjMxZ3l1Q1dtZFoxNGdFYTNEclJzcENmX3JKRVFNZ2QzZjdl?oc=5",
+      "publishedAt": "2026-12-19T08:00:09.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE16T3FFNHpHOHBxWHFzSVdVdVU3dGNSbWdNSHZCY19WOUw1NkFtSkhaVWNfSU85Y0kzODRVQXRvd3RuRE1WRGcyU1NpbWxibjhMNlJPZXpnVFZxTkZBR19tdGZaS2RSZw?oc=5",
+      "title": "我到“雪乡”找盛唐 渤海国上京 黑龙江省牡丹江市宁安市渤海镇渤海国上京龙泉府遗址 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16T3FFNHpHOHBxWHFzSVdVdVU3dGNSbWdNSHZCY19WOUw1NkFtSkhaVWNfSU85Y0kzODRVQXRvd3RuRE1WRGcyU1NpbWxibjhMNlJPZXpnVFZxTkZBR19tdGZaS2RSZw?oc=5",
+      "publishedAt": "2026-12-19T01:30:51.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0bXhUZ3RRREtKcjh0V2JiX09PU0xrb21nUkpVSTZqaHpiRG5BMmJ5dnlnVURCQ0VFejgtUDlpX2V2X004cDZLWjNvbkhJaklYRUpnS3JIenYtY1NYRkdCUTBLS0tQdw?oc=5",
       "title": "柬埔寨千古一帝，西哈努克如何带领柬埔寨完成独立？ - 抖音精选",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0bXhUZ3RRREtKcjh0V2JiX09PU0xrb21nUkpVSTZqaHpiRG5BMmJ5dnlnVURCQ0VFejgtUDlpX2V2X004cDZLWjNvbkhJaklYRUpnS3JIenYtY1NYRkdCUTBLS0tQdw?oc=5",
       "publishedAt": "2026-12-15T10:20:57.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5ZksyU0hBS3dNOUhBN2x5Q0dETFpaeDNsUlprRExZLXR2bTZqSTFwQVhLQVFkVUdZenl2bEdadGVxLXNaclhkbFoxTTlsb0x4NlZYUm4xZ3FHUUNnWXlGdHZDUFIwdw?oc=5",
+      "title": "从30米深沟垫出“温暖通道” - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5ZksyU0hBS3dNOUhBN2x5Q0dETFpaeDNsUlprRExZLXR2bTZqSTFwQVhLQVFkVUdZenl2bEdadGVxLXNaclhkbFoxTTlsb0x4NlZYUm4xZ3FHUUNnWXlGdHZDUFIwdw?oc=5",
+      "publishedAt": "2026-12-19T12:53:23.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwaTZBRnlpbVZqY1FPaFAxckF2TnlLMzNrcnFJZGtCUFF1Ym9ia2h2cFU1RTh3Ny1CTGFqZFNNQlh4TlNaQVEyZkxTS0tJN2FFc2tmQWlKYzdTNi1Z?oc=5",
+      "title": "6.3 Astra 模型推断字迹 #codex #chatgpt #6.3astra #文明 #科技 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwaTZBRnlpbVZqY1FPaFAxckF2TnlLMzNrcnFJZGtCUFF1Ym9ia2h2cFU1RTh3Ny1CTGFqZFNNQlh4TlNaQVEyZkxTS0tJN2FFc2tmQWlKYzdTNi1Z?oc=5",
+      "publishedAt": "2026-12-13T08:00:38.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -3850,6 +3906,14 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2RzRoS3BlVnZDdmZtRVJWWTduUnNBRGoxckhlMG9WRmtsNkt5SElXemZGRE1IbUt5b2xsaEVPSzZWLTJHeFZsT29HS2E1WnVkb0tiTmFSNEVjU2hXWll4UDRTZ1pJUQ?oc=5",
+      "title": "记者探访老君坡镇谢家岔村安置点，板房周边道路加紧铺设，受灾群众正陆续入住。 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2RzRoS3BlVnZDdmZtRVJWWTduUnNBRGoxckhlMG9WRmtsNkt5SElXemZGRE1IbUt5b2xsaEVPSzZWLTJHeFZsT29HS2E1WnVkb0tiTmFSNEVjU2hXWll4UDRTZ1pJUQ?oc=5",
+      "publishedAt": "2026-12-19T13:16:52.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkNUVRamZLejVZZmVKMkJleERfLVhlWFdwMm1GRWtJak9HRXZnLTg0Zm43R2J6QXprVWxWZFM0Uy1OU203UE55STM1a1QwX3RacWF6RGR1dUtTOFBBYVE?oc=5",
       "title": "带温度显示的保温杯怎样更换电池 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkNUVRamZLejVZZmVKMkJleERfLVhlWFdwMm1GRWtJak9HRXZnLTg0Zm43R2J6QXprVWxWZFM0Uy1OU203UE55STM1a1QwX3RacWF6RGR1dUtTOFBBYVE?oc=5",
@@ -3858,10 +3922,26 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uSGVLUkRiVFdRM2VmckdhUy1OYU83alJ5OTlLUkwzS1FqbFFjbHRscXBOTnNreXZ0QTBVRExPY0NQMlQxQWdGQzc0TV81VDRjX3o2UHFmMWllbkRTYXpfWkQyeGo0UQ?oc=5",
+      "title": "季家葆和河南队的绯闻 季家葆和河南队的绯闻 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uSGVLUkRiVFdRM2VmckdhUy1OYU83alJ5OTlLUkwzS1FqbFFjbHRscXBOTnNreXZ0QTBVRExPY0NQMlQxQWdGQzc0TV81VDRjX3o2UHFmMWllbkRTYXpfWkQyeGo0UQ?oc=5",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE5adW9md0NXVFoyMWN0cm1CeHIxMDBjVDNDRFAxWkNYVklZS0RvNUItc0dDM2Eya0lvREFZTW1rUUdiQ0xyeTJWQWNjWFl1WmhaaFl1dUhFYmhtVjV4NHA0dUNhMnQ1QQ?oc=5",
       "title": "国医名师周德安逝世 - 抖音精选",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5adW9md0NXVFoyMWN0cm1CeHIxMDBjVDNDRFAxWkNYVklZS0RvNUItc0dDM2Eya0lvREFZTW1rUUdiQ0xyeTJWQWNjWFl1WmhaaFl1dUhFYmhtVjV4NHA0dUNhMnQ1QQ?oc=5",
       "publishedAt": "2026-12-18T07:35:10.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wT2dUQURNd3N2WVd0SlR2YXhvY3Nia1BIVHJVcENLZEt0QlpuM2t4UEMwZ0xzalcwZ0djdzVLWWhmTExWeGljTFhOdF9lamhSTFVlLXA5VElhOXYwVWJyWDRUa2R6QQ?oc=5",
+      "title": "李泓：科技创新驱动企业高水平发展李泓：科技创新驱动企业高水平发展（甘肃省广电总台全媒体记者： 肖瑜渊魏军杨文君封面设计：李茂） - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wT2dUQURNd3N2WVd0SlR2YXhvY3Nia1BIVHJVcENLZEt0QlpuM2t4UEMwZ0xzalcwZ0djdzVLWWhmTExWeGljTFhOdF9lamhSTFVlLXA5VElhOXYwVWJyWDRUa2R6QQ?oc=5",
+      "publishedAt": "2026-12-19T11:05:55.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -3878,6 +3958,22 @@
       "title": "RAP battle，交警VS酒驾！ 这场battle，胜负早有定论，只是想把酒驾的危害给你掰清楚！#嘻哈 #rap #舞台 #现场氛围太燃了#AIGC - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xSFMyWFVvWE5WSjdVTGpUTjhGVGk1ZzRNZlN0azVYa0hNeDlQMTBLMldsTGRVWEt2M0ZvcG5VTVFCRUZTV1ZwSDlUekxIemdGRmpwcktPVnhBVVdh?oc=5",
       "publishedAt": "2026-12-15T08:00:01.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVpuQ0xTMGljdURkUW96bHdBdDFzS0hMX3ZXSEM2ZzZMTC1iNHNWc1M0RnhzN0VOd2RnS25nTi0wQ1BOU1dtMU9ILWZjUThqSEwxZHN3ZkRKOEg5cjJuTFluXzN0dTNYaVJhaV9KZlRPRzNUV1hOVEJLVmJOVXU4MTBHNWt0RldWUVNVSzM5elpVYU44RHItQ2lkQldZNVJCUzZVVE40TQ?oc=5",
+      "title": "〔:〕/.Hui的主页 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVpuQ0xTMGljdURkUW96bHdBdDFzS0hMX3ZXSEM2ZzZMTC1iNHNWc1M0RnhzN0VOd2RnS25nTi0wQ1BOU1dtMU9ILWZjUThqSEwxZHN3ZkRKOEg5cjJuTFluXzN0dTNYaVJhaV9KZlRPRzNUV1hOVEJLVmJOVXU4MTBHNWt0RldWUVNVSzM5elpVYU44RHItQ2lkQldZNVJCUzZVVE40TQ?oc=5",
+      "publishedAt": "2026-12-19T01:16:42.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSHlORWRJYWFqS3FyekFodDJOekVEZ3ZVbWlUNnZ2aDl0NXVQdVlpR1JMeHVUblc4VVludFNwS3hqYllKRHpKWFZwNmpvZkVRLXJibjZKbGJnN29aRmc?oc=5",
+      "title": "泡泡咕是哪个平台的女主播 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSHlORWRJYWFqS3FyekFodDJOekVEZ3ZVbWlUNnZ2aDl0NXVQdVlpR1JMeHVUblc4VVludFNwS3hqYllKRHpKWFZwNmpvZkVRLXJibjZKbGJnN29aRmc?oc=5",
+      "publishedAt": "2026-12-14T18:36:56.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -3918,6 +4014,14 @@
       "title": "适合旅行的vlog背景音乐日语 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53dVFlN1FLMGFKNTlEQUFQU0lySUl3YW5PVVhlaWRCeTFvVGo2MGlycHE4cElId1ZTQVdUZHdKV1FNQjQwZ2ZHZ3hVYWt3MmlONEdiQjlXclBTcWQ5T3c?oc=5",
       "publishedAt": "2024-04-30T01:05:03.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nSFBvYk5ZM1FPa3lVUWtOZWI1LUxoQjViUW1rNUZmLUlLb3NuZmFYbDJvbWk0bnJ6U01uX1Zfb1NCVlVMVDZlUm5Ld1lOaktXM2RUalZPQ1drZk9nWG05UlA5SEcwZw?oc=5",
+      "title": "《红灯记》演唱者：和妮娜，韩雪和妮娜 （锁子姐） - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nSFBvYk5ZM1FPa3lVUWtOZWI1LUxoQjViUW1rNUZmLUlLb3NuZmFYbDJvbWk0bnJ6U01uX1Zfb1NCVlVMVDZlUm5Ld1lOaktXM2RUalZPQ1drZk9nWG05UlA5SEcwZw?oc=5",
+      "publishedAt": "2026-12-17T22:27:15.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -3966,6 +4070,22 @@
       "title": "冬月/ 这四姐妹又出来享受舌尖上的快乐啦#自助餐里的幸福时光#快乐就是一起吃吃喝喝#美食相伴快乐无限 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ON2hLNF93ci1WczdJdnFjeXdDcVpkeTJIMHJSUzRMazU3YkQ5MU96T3UwTmtHRGpEVVpnMXdBbzZQQTUzc1ktcWhSeVVsWGpjVXREYlgwdm14OVc3?oc=5",
       "publishedAt": "2026-12-17T08:00:56.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DeU9HZXZ3ZllvMEJNZTlSS24xcWlfS1hWX0pJajJZaUpxdUZUTXVoM0Z2Tmh5SmszVEk1V2JtMTgteVhiRmMza3BHeWU5OW5hSGF3eWZBMXl4OTJ4?oc=5",
+      "title": "雪地大片ai帮我拍好了别人的朋友圈已经晒出了踩雪的脚印，我这里还只刮着干冷的风，想问下，你的城市已经下雪了吗？ - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DeU9HZXZ3ZllvMEJNZTlSS24xcWlfS1hWX0pJajJZaUpxdUZUTXVoM0Z2Tmh5SmszVEk1V2JtMTgteVhiRmMza3BHeWU5OW5hSGF3eWZBMXl4OTJ4?oc=5",
+      "publishedAt": "2026-12-16T08:00:19.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZV0s0cmx0SEVQUmRGV3NLQVF2RkVOdGpZNUxTZXlOeUtvRTA0aXQxdktkQW03UW9HOGxnS0NTUTBfUzNnbFlFbW5zUXdwT1VfR3l0OHdMYzA1eFZR?oc=5",
+      "title": "来喽来喽后续 我们会继续给宝子门更新视屏 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZV0s0cmx0SEVQUmRGV3NLQVF2RkVOdGpZNUxTZXlOeUtvRTA0aXQxdktkQW03UW9HOGxnS0NTUTBfUzNnbFlFbW5zUXdwT1VfR3l0OHdMYzA1eFZR?oc=5",
+      "publishedAt": "2026-12-17T08:00:48.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -4022,6 +4142,22 @@
       "title": "离开家，辞掉工作，扎进陌生的地方去找自由！你敢不敢，亲手跳出自己的舒适圈？#辞职后的生活#大理旅居#寻找自己 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0ySFRrY2Vodjh5WVpPcktGcVQ0aHBQaUxoalp1dXRzSkU5OURqX2ZtVzFhWV9PTjJibDNTQTVBelhndU03VEZPdFZpbktVSTJwbDFTNzVQRHREUFlQ?oc=5",
       "publishedAt": "2026-12-17T08:00:44.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTFBienp2M1B3VHM2ck9EbHQ3M2R4TExBeUdjaUJNUlFGYnNNZVIzMXZrRFVoQ3JsUExiTXcwVXNBZDF1NUFadzBmLWJaa0xDU0REX2xUWXo1ZjB4eXRqTGlqQkhMeE0wUQ?oc=5",
+      "title": "疆疆，我们“梨”尚往来越来越亲。太原市民接下“爱心接力棒”，新晋两地双向奔赴的故事让人感动，“等了两天，特意来买”。 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBienp2M1B3VHM2ck9EbHQ3M2R4TExBeUdjaUJNUlFGYnNNZVIzMXZrRFVoQ3JsUExiTXcwVXNBZDF1NUFadzBmLWJaa0xDU0REX2xUWXo1ZjB4eXRqTGlqQkhMeE0wUQ?oc=5",
+      "publishedAt": "2026-12-19T16:09:06.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xd0N1TUtNSFNFVThyQk9iUGtkOENjRTI4LVY5ZnhERnhVRmtXUHJxMUZ6bUFkeF8yOU1xY1p2cGJNYWFuMlRlbVhDQ2V3NkdCSUVXSlI0YTlhV0VBd0lZSy1lSWJvUQ?oc=5",
+      "title": "疆疆，我们“梨”尚往来越来越亲。千里联动，在太原定居的库尔勒人，品尝到常师傅从家乡带来的甜蜜。 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xd0N1TUtNSFNFVThyQk9iUGtkOENjRTI4LVY5ZnhERnhVRmtXUHJxMUZ6bUFkeF8yOU1xY1p2cGJNYWFuMlRlbVhDQ2V3NkdCSUVXSlI0YTlhV0VBd0lZSy1lSWJvUQ?oc=5",
+      "publishedAt": "2026-12-19T16:35:46.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
@@ -4114,14 +4250,6 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
-      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUE2RExZNkNiQjJvV0dYTFI0YnlZYlQ0YmtJRkViakpCd3k5WEpvUkg4MzRHRDlvYy01bHh4UkJwQXppMFJTQUhIN29TeUxRY2lISVFlYV9BalVUMWZRNHJXZnhNNzFnZ1lmUmo1bWdDeTJYTzBxZ2hBWEc4VGFQU3lnTGxRU1NGWDJR?oc=5",
-      "title": "鹰138潭7013鑫9磊8门51业。的主页 - 抖音",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUE2RExZNkNiQjJvV0dYTFI0YnlZYlQ0YmtJRkViakpCd3k5WEpvUkg4MzRHRDlvYy01bHh4UkJwQXppMFJTQUhIN29TeUxRY2lISVFlYV9BalVUMWZRNHJXZnhNNzFnZ1lmUmo1bWdDeTJYTzBxZ2hBWEc4VGFQU3lnTGxRU1NGWDJR?oc=5",
-      "publishedAt": "2026-12-13T02:40:26.000Z",
-      "sourceId": "gnews-douyin",
-      "sourceName": "Google 新闻（抖音）"
-    },
-    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NeUY4X0ktZDI1NG1aMG55STJoZUhkcnpXQW5PTTBXaUFYUVM5aXRyZ29hdm10ZVVtSjg3NWVwVHVMc3M2eDhyOWdfUmpQVkExVzNVdi1FbDBWUUxhano4Z2R4WVpRQQ?oc=5",
       "title": "最狠特工郑耀先:被同志枪击，整个军统为他与死神博弈!!! - 抖音精选",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NeUY4X0ktZDI1NG1aMG55STJoZUhkcnpXQW5PTTBXaUFYUVM5aXRyZ29hdm10ZVVtSjg3NWVwVHVMc3M2eDhyOWdfUmpQVkExVzNVdi1FbDBWUUxhano4Z2R4WVpRQQ?oc=5",
@@ -4162,6 +4290,14 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tRFYwXzB0WGU0N1dhYmZDbVBELXZWWUNjUEVxQVlDTGxETHgtU0wyNkN1VGd4WVhzSlR2UEN6WHdIXzZ6RjFScFFDaFAyQWhWV2o2bjBaeTFrVkkxWllNSXZqSVlLUQ?oc=5",
+      "title": "现场人好多 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tRFYwXzB0WGU0N1dhYmZDbVBELXZWWUNjUEVxQVlDTGxETHgtU0wyNkN1VGd4WVhzSlR2UEN6WHdIXzZ6RjFScFFDaFAyQWhWV2o2bjBaeTFrVkkxWllNSXZqSVlLUQ?oc=5",
+      "publishedAt": "2026-12-19T09:51:38.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yS0Fjd3U3bVlJRVdvc1k4MnVlUFV3SVZ2dmExUld4QmRIX2ozbHowQ0pYYjNITjVvd0pkeGRGX0c2T3QxeElDbUR4WDhlNXdTd3p6bnQ0a1pTS0ln?oc=5",
       "title": "乡村路上的风景下雪了 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yS0Fjd3U3bVlJRVdvc1k4MnVlUFV3SVZ2dmExUld4QmRIX2ozbHowQ0pYYjNITjVvd0pkeGRGX0c2T3QxeElDbUR4WDhlNXdTd3p6bnQ0a1pTS0ln?oc=5",
@@ -4178,6 +4314,14 @@
       "sourceName": "Google 新闻（抖音）"
     },
     {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WQ29OSEJ2cU5DbVlBRHc3N3o5V2o3bUZzU0MwOVktaFl5Z0haeWJobENWUXhoYXVkRTN4ZHZvZmgxRGlRZTZCQjhmTlBkamJJREstOGo4NkNDV09lZTRYeHp2QUVMdw?oc=5",
+      "title": "2026这一年又快过去了 好坏都得微笑面对了 - 抖音精选",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WQ29OSEJ2cU5DbVlBRHc3N3o5V2o3bUZzU0MwOVktaFl5Z0haeWJobENWUXhoYXVkRTN4ZHZvZmgxRGlRZTZCQjhmTlBkamJJREstOGo4NkNDV09lZTRYeHp2QUVMdw?oc=5",
+      "publishedAt": "2026-12-19T10:13:50.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
       "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UTkFtbE9qeHMteWs4WUhISGFoNjUwOEdRRVVubXdUaEsyd1N0QWtDT1dHX25lUTJNTXQySjFrRTdDeXRXdVFsXzkzUkEyaGtGenFieVdlY0tBcTMzX3c?oc=5",
       "title": "吉隆坡机场吸烟区在哪 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UTkFtbE9qeHMteWs4WUhISGFoNjUwOEdRRVVubXdUaEsyd1N0QWtDT1dHX25lUTJNTXQySjFrRTdDeXRXdVFsXzkzUkEyaGtGenFieVdlY0tBcTMzX3c?oc=5",
@@ -4190,6 +4334,14 @@
       "title": "黑闰润关注了谁 - 抖音",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1TFMzbjFSX29lQW1JVlhNSnl6bWZNaU1sU3U2aG8wWVZCY3ZtbzdaZnJGaWpvY0huMF9BRlUxNG9jOElBQmxUZGdVdDlub3lFMVpGQmFkM1FDX3M0c3c?oc=5",
       "publishedAt": "2024-04-22T20:20:40.000Z",
+      "sourceId": "gnews-douyin",
+      "sourceName": "Google 新闻（抖音）"
+    },
+    {
+      "id": "gnews-douyin:https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DaGM5UFhXN2JQR1owWjJSUXlGM1paX05hUjhLcUhhd0pkR0dVR1dCZUZHWmctdFpKZlpFcl9NQkhZTzM4aWdUMkxNUkpxeS1obTFYcGQ1a1VRMGV5Ymc?oc=5",
+      "title": "吊龙是牛的哪个部分 - 抖音",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DaGM5UFhXN2JQR1owWjJSUXlGM1paX05hUjhLcUhhd0pkR0dVR1dCZUZHWmctdFpKZlpFcl9NQkhZTzM4aWdUMkxNUkpxeS1obTFYcGQ1a1VRMGV5Ymc?oc=5",
+      "publishedAt": "2023-10-07T12:27:00.000Z",
       "sourceId": "gnews-douyin",
       "sourceName": "Google 新闻（抖音）"
     },
